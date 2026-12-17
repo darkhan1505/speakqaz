@@ -30,6 +30,7 @@ interface Message {
   praise?: string;
   quick?: string[];
   help?: boolean;
+  answer?: boolean;
 }
 
 const topics = ["intro", "family", "school", "cafe", "travel"] as const;
@@ -98,6 +99,16 @@ function PronunciationCheck({ target, canRecord }: { target: string; canRecord: 
 function Bubble({ message, onCorrection, onRepeat }: { message: Message; onCorrection: (m: Message) => void; onRepeat: () => void }) {
   const { t } = useI18n();
   const user = message.role === "user";
+  if (message.answer) {
+    return (
+      <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }} className="flex flex-col items-start">
+        <div className="max-w-[88%] rounded-3xl rounded-bl-lg border border-primary/30 bg-primary-soft px-4 py-3">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-primary">{t("tutor.aidosAnswer")}</p>
+          <p className="mt-1 text-[16.5px] leading-snug text-foreground">{message.text}</p>
+        </div>
+      </motion.div>
+    );
+  }
   return (
     <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }} className={cn("flex flex-col gap-1.5", user ? "items-end" : "items-start")}>
       <div className={cn("max-w-[82%] rounded-3xl px-4 py-3 text-[17px] leading-snug", user ? "rounded-br-lg bg-primary font-bold text-primary-foreground shadow-soft" : "card-soft rounded-bl-lg font-bold")}>{message.text}</div>
@@ -242,6 +253,7 @@ function SpeakInner() {
         qc.invalidateQueries({ queryKey: queryKeys.quota });
         const tips = Array.isArray(res.pronunciationTips) ? res.pronunciationTips : res.pronunciationTips ? [res.pronunciationTips] : [];
         setMessages((prev) => prev.map((m) => (m.id === userId ? { ...m, correction: res.correction, praise: res.praiseKz, help: res.mode === "help" } : m)));
+        if (res.intent === "question_to_aidos" && res.answerKz) push({ role: "ai", text: res.answerKz, answer: true });
         push({ role: "ai", text: res.reply, tips, kk: res.replyKk, hint: res.hintEn, quick: res.quickReplies });
         if (voiceRef.current) speak(res.correction?.corrected && res.askRepeat ? `${res.correction.corrected}. ${res.reply}` : res.reply);
       } catch (e) {

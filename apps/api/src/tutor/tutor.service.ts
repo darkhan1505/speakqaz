@@ -137,7 +137,7 @@ export class TutorService {
       this.prisma.tutorMessage.create({
         data: {
           sessionId, role: 'assistant', text: turn.reply, pronunciationTips: turn.pronunciationTips ?? undefined,
-          correction: turn.replyKk ? { replyKk: turn.replyKk, quickReplies: turn.quickReplies ?? null } : undefined,
+          correction: turn.replyKk ? { replyKk: turn.replyKk, quickReplies: turn.quickReplies ?? null, answerKz: turn.answerKz ?? null } : undefined,
         },
       }),
       this.prisma.activity.create({ data: { userId, kind: 'tutor', topic: session.topic, seconds: 45, xp: 0 } }),
@@ -149,6 +149,8 @@ export class TutorService {
       ...(turn.replyKk ? { replyKk: turn.replyKk } : {}),
       ...(turn.hintEn ? { hintEn: turn.hintEn } : {}),
       mode: turn.mode ?? 'dialog',
+      ...(turn.intent && turn.intent !== 'english' ? { intent: turn.intent } : {}),
+      ...(turn.answerKz ? { answerKz: turn.answerKz } : {}),
       ...(turn.praiseKz ? { praiseKz: turn.praiseKz } : {}),
       ...(turn.askRepeat ? { askRepeat: true } : {}),
       ...(turn.quickReplies?.length ? { quickReplies: turn.quickReplies } : {}),

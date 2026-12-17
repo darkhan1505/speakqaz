@@ -136,6 +136,9 @@ export interface TutorReply {
   praiseKz?: string;
   askRepeat?: boolean;
   mode?: "dialog" | "help";
+  intent?: "question_to_aidos" | "answer_in_kazakh" | "translate_request";
+  /** Aidos's Kazakh answer to a question (intent question_to_aidos) */
+  answerKz?: string;
   quickReplies?: string[];
   source?: "rule" | "cache" | "llm";
 }

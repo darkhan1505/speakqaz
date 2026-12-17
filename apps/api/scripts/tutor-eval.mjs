@@ -33,9 +33,11 @@ const has = (re) => (t) => re.test(JSON.stringify(t));
 const corrected = (re) => (t) => !!t.correction && re.test(t.correction.corrected);
 const noCorr = (t) => t.correction === null;
 const type = (ty) => (t) => t.correction?.type === ty;
-const help = (re) => (t) => t.mode === 'help' && t.askRepeat === true && !!t.correction?.translationKz && !!t.correction?.readingKz && re.test(t.correction.corrected);
+const helpIntents = ['answer_in_kazakh', 'translate_request'];
+const help = (re) => (t, last) => t.mode === 'help' && helpIntents.includes(t.intent) && t.askRepeat === true && !!t.correction?.translationKz && !!t.correction?.readingKz && re.test(t.correction.corrected) && t.reply.trim() !== last.trim();
+const question = (t, last) => t.intent === 'question_to_aidos' && t.mode === 'dialog' && t.correction === null && !!t.answerKz && t.answerKz.length > 20 && !/тек ағылшынша|only English|only speak English/i.test(t.answerKz) && !/ағылшынша сөйлеймін деп/i.test(t.answerKz) && t.reply.trim() !== last.trim() && !t.praiseKz;
 const noPraise = (t) => !t.praiseKz;
-const all = (...fs) => (t) => fs.every((f) => f(t));
+const all = (...fs) => (t, last) => fs.every((f) => f(t, last));
 
 // each case: [id, source, text, alternatives, tutorLastLine, check]
 const CASES = [
@@ -70,6 +72,12 @@ const CASES = [
   [29, 'keyboard', 'как сказать спасибо', [], Q_NAME, help(/Thank you/i)],
   [30, 'voice', 'turn on captain', ['turn on captain'], Q_NAME, all(type('unclear'), (t) => !/Kapitan|My name is|Is your name [A-Z]/.test(JSON.stringify(t)), noPraise)],
   [31, 'keyboard', 'please speak in English', [], Q_NAME, all(noCorr, noPraise)],
+  [32, 'voice', 'сен қазақша түсінесің бе?', [], Q_AGE, question],
+  [33, 'keyboard', 'сен казакша тусинесинба?', [], Q_AGE, question],
+  [34, 'keyboard', 'неге is керек?', [], Q_NAME, question],
+  [35, 'voice', 'бұл жерде не істеу керек?', [], Q_FROM, question],
+  [36, 'voice', 'елу сегіз жастамын', [], Q_AGE, help(/58 years old/i)],
+  [37, 'keyboard', 'как сказать казахский язык', [], Q_FROM, all(help(/Kazakh/i), (t) => /К[эе]з[эе]к/.test(t.correction.readingKz))],
 ];
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
@@ -94,7 +102,7 @@ for (const [id, source, text, alts, last, check] of CASES) {
     turn = parsed === undefined ? null : validateTurn(parsed);
     if (!turn) { err = 'bad JSON'; if (process.env.DEBUG_RAW) fs.appendFileSync(path.join(here, 'raw-debug.txt'), '#' + id + ' stop=' + (globalThis.__stop||'') + '\n' + raw + '\n\n'); }
   } catch (e) { err = String(e.message || e).slice(0, 120); }
-  const ok = !!turn && check(turn);
+  const ok = !!turn && check(turn, last);
   rows.push({ id, source, text, ok, err, turn });
   console.log(`${String(id).padStart(2)} ${ok ? 'OK ' : 'BAD'} ${source.padEnd(8)} ${text}  =>  ${turn ? `${turn.reply} | corr: ${turn.correction ? `[${turn.correction.type}] ${turn.correction.corrected}` : '-'}` : err}`);
 }

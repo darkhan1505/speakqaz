@@ -24,6 +24,10 @@ export interface TutorTurn {
   askRepeat?: boolean;
   /** help = the learner asked how to say something (Kazakh/Russian input) */
   mode?: 'dialog' | 'help';
+  /** what a Kazakh/Russian input was: a question to Aidos, an answer, a translation request */
+  intent?: 'english' | 'question_to_aidos' | 'answer_in_kazakh' | 'translate_request';
+  /** Aidos's Kazakh answer to a question (intent question_to_aidos) */
+  answerKz?: string;
   /** Up to 3 tappable English answers. */
   quickReplies?: string[];
 }
