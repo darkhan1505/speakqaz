@@ -154,7 +154,8 @@ function SpeakInner() {
   const [canSpeak, setCanSpeak] = useState(false);
   const [sheet, setSheet] = useState<Message | null>(null);
   const [paywall, setPaywall] = useState<{ resetAt?: string } | null>(null);
-  const [pending, setPending] = useState<{ text: string; alts: string[] } | null>(null);
+  const [pending, setPending] = useState<{ text: string; alts: string[]; auto: boolean } | null>(null);
+  const pendingInput = useRef<HTMLInputElement>(null);
   const qc = useQueryClient();
   const quota = useQuery({ queryKey: queryKeys.quota, queryFn: api.quota });
   const left = quota.data ? Math.max(0, quota.data.limit - quota.data.used) : null;
@@ -240,54 +241,52 @@ function SpeakInner() {
     [push, sessionId, t, thinking, qc, quota.data?.resetAt],
   );
 
+  const micError = (e: "denied" | "no-speech" | "no-mic" | "other") => {
+    if (e === "denied") { toast(t("tutor.allowMic")); setTyping(true); }
+    else if (e === "no-mic") { toast(t("tutor.noMic")); setTyping(true); }
+    else if (e === "no-speech") toast(t("tutor.noVoice"));
+    else toast(t("tutor.micFail"));
+  };
   const startListening = () => {
-    if (thinking || sessionId === null) return;
+    if (thinking || sessionId === null || pending) return;
     if (!rec.supported) {
       toast(t("tutor.noSpeech"));
       setTyping(true);
       return;
     }
     stopSpeaking();
-    rec.start(
-      (text, alts) => setPending({ text, alts }),
-      (e) => {
-        if (e === "no-speech") return;
-        toast(e === "denied" ? t("tutor.micDenied") : t("tutor.noSpeech"));
-        setTyping(true);
-      },
-    );
+    rec.start((text, alts) => setPending({ text, alts, auto: true }), micError);
   };
-  // Hold-to-talk: press & hold, release to stop. A short tap toggles (tap to start, tap to stop).
+  // Main mode: tap to start, tap again (or "Дайын") to stop. Holding the button also works: release after a long press stops.  // Hold-to-talk: press & hold, release to stop. A short tap toggles (tap to start, tap to stop).
   const onDown = () => {
     if (rec.listening) return rec.stop();
     pressRef.current = Date.now();
     startListening();
   };
   const onUp = () => {
-    if (rec.listening && pressRef.current && Date.now() - pressRef.current > 500) rec.stop();
+    if (rec.listening && pressRef.current && Date.now() - pressRef.current > 1500) rec.stop();
     pressRef.current = 0;
   };
 
   // 2 seconds to fix the recognised text before it is sent
   useEffect(() => {
-    if (!pending) return;
+    if (!pending?.auto) return;
     const id = window.setTimeout(() => {
       setPending(null);
       void send(pending.text, "voice", pending.alts);
-    }, 2000);
+    }, 3000);
     return () => window.clearTimeout(id);
   }, [pending, send]);
   const editPending = () => {
     if (!pending) return;
-    setValue(pending.text);
-    setPending(null);
-    setTyping(true);
+    setPending({ ...pending, auto: false });
+    window.setTimeout(() => pendingInput.current?.focus(), 0);
   };
   const sendPendingNow = () => {
     if (!pending) return;
     const p = pending;
     setPending(null);
-    void send(p.text, "voice", p.alts);
+    void send(p.text, p.alts.length ? "voice" : "keyboard", p.alts);
   };
   const lastAi = [...messages].reverse().find((m) => m.role === "ai");
   const quick = !thinking && !pending && !rec.listening && lastAi?.quick?.length ? lastAi.quick : [];
@@ -335,16 +334,6 @@ function SpeakInner() {
                 <p className="mt-1 text-[15px] font-semibold leading-snug text-muted-foreground">{t("m.aidosText")}</p>
               </div>
             )}
-            {pending && (
-              <div className="flex flex-col items-end gap-2">
-                <div className="max-w-[82%] rounded-3xl rounded-br-lg border-2 border-primary/30 bg-primary-soft px-4 py-3 text-[16px] font-bold text-primary">{pending.text}</div>
-                <div className="flex gap-2">
-                  <button type="button" onClick={editPending} className="h-10 rounded-full border border-border bg-card px-4 text-[13.5px] font-bold">{t("tutor.edit")}</button>
-                  <button type="button" onClick={sendPendingNow} className="h-10 rounded-full bg-primary px-4 text-[13.5px] font-bold text-primary-foreground">{t("tutor.sendNow")}</button>
-                </div>
-              </div>
-            )}
-            {rec.listening && <div className="flex justify-end"><div className="max-w-[82%] rounded-3xl rounded-br-lg border-2 border-primary/30 bg-primary-soft px-4 py-3 text-[16px] text-primary">{rec.interim || "…"}</div></div>}
             {thinking && (
               <div className="flex" role="status" aria-label={t("tutor.thinking")}>
                 <div className="card-soft flex items-center gap-1.5 rounded-3xl rounded-bl-lg px-4 py-4">
@@ -365,7 +354,25 @@ function SpeakInner() {
             ))}
           </div>
         )}
-        {typing ? (
+        {pending ? (
+          <div className="space-y-3" aria-live="polite">
+            <div className="relative overflow-hidden rounded-2xl border-2 border-primary/30 bg-primary-soft">
+              <input
+                ref={pendingInput}
+                value={pending.text}
+                onChange={(e) => setPending({ text: e.target.value, alts: [], auto: false })}
+                onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); sendPendingNow(); } }}
+                lang="en" autoComplete="off" aria-label={t("tutor.placeholder")}
+                className="h-14 w-full bg-transparent px-4 text-[17px] font-bold text-primary outline-none"
+              />
+              {pending.auto && <motion.div className="absolute bottom-0 left-0 h-1 bg-primary" initial={{ width: "0%" }} animate={{ width: "100%" }} transition={{ duration: 3, ease: "linear" }} />}
+            </div>
+            <div className="flex gap-2">
+              <button type="button" onClick={editPending} className="h-12 flex-1 rounded-full border border-border bg-card text-[15px] font-bold">{t("tutor.edit")}</button>
+              <button type="button" onClick={sendPendingNow} disabled={!pending.text.trim()} className="h-12 flex-1 rounded-full bg-primary text-[15px] font-bold text-primary-foreground disabled:opacity-40">{pending.auto ? t("tutor.sendNow") + " ↑" : t("tutor.sendNow")}</button>
+            </div>
+          </div>
+        ) : typing ? (
           <form className="flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); send(value); }}>
             <button type="button" onClick={() => setTyping(false)} aria-label={t("m.closeKeyboard")} className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-primary-soft text-primary"><Mic className="h-5 w-5" /></button>
             <input value={value} onChange={(e) => setValue(e.target.value)} disabled={busy || disabled} placeholder={t("tutor.placeholder")} aria-label={t("tutor.placeholder")} lang="en" autoComplete="off" autoFocus className="h-12 min-w-0 flex-1 rounded-full border border-border bg-card px-4 text-[16px] outline-none focus:border-primary" />
@@ -375,6 +382,9 @@ function SpeakInner() {
           <div className="flex items-center justify-between">
             <span className="w-12" />
             <div className="flex flex-col items-center">
+              {rec.listening && (
+                <p aria-live="polite" className="mb-2 min-h-[44px] max-w-[260px] text-center text-[16px] font-semibold leading-snug text-muted-foreground">{rec.interim || "…"}</p>
+              )}
               <div className="relative grid h-[84px] w-[84px] place-items-center">
                 {rec.listening && (
                   <>
@@ -400,8 +410,16 @@ function SpeakInner() {
                 </motion.button>
               </div>
               <div className="mt-1 h-6 text-center text-[13px] text-muted-foreground">
-                {rec.listening ? <Waveform /> : thinking ? t("tutor.thinking") : t("m.holdToTalk")}
+                {rec.listening ? (
+                  <span className="font-bold text-destructive">{Math.floor(rec.seconds / 60)}:{String(rec.seconds % 60).padStart(2, "0")}</span>
+                ) : thinking ? t("tutor.thinking") : t("tutor.tapHint")}
               </div>
+              {rec.listening && (
+                <>
+                  <p className="mt-1 text-center text-[14px] font-bold text-foreground/80">{t("tutor.listening")}</p>
+                  <button type="button" onClick={() => rec.stop()} className="mt-2 h-12 rounded-full bg-primary px-8 text-[16px] font-extrabold text-primary-foreground">{t("tutor.doneBtn")}</button>
+                </>
+              )}
             </div>
             <button type="button" onClick={() => setTyping(true)} aria-label={t("m.typeMessage")} className="grid h-12 w-12 place-items-center rounded-full border border-border bg-card"><Keyboard className="h-5 w-5" /></button>
           </div>

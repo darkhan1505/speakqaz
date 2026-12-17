@@ -27,67 +27,165 @@ function getCtor(): SRCtor | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export type RecognizerError = "denied" | "no-speech" | "other";
+export type RecognizerError = "denied" | "no-speech" | "no-mic" | "other";
 
-/** Speech-to-text via the browser Web Speech API (en-US). `supported` is false when unavailable. */
+/** Tunables for slow speech with long pauses. */
+export const SILENCE_AFTER_SPEECH_MS = 6000; // auto-stop after this much silence once something was recognised
+export const SILENCE_AT_START_MS = 10000; // auto-stop if nothing at all was said
+export const MAX_RECORDING_MS = 45000; // hard limit of one recording
+
+/**
+ * Speech-to-text via the browser Web Speech API (en-US), built for slow speakers:
+ * - continuous + interim results + 3 alternatives;
+ * - when the browser ends recognition by itself (short pause, Android Chrome ignores `continuous`),
+ *   it is silently restarted and the text is concatenated;
+ * - the recording stops only on stop() ("Дайын"), after 6 s of silence following speech,
+ *   after 10 s with no speech at all, or at 45 s.
+ * The browser's own start/stop beep (Android Chrome) cannot be switched off from a web page.
+ */
 export function useRecognizer() {
   const [supported, setSupported] = useState(false);
   const [listening, setListening] = useState(false);
   const [interim, setInterim] = useState("");
+  const [seconds, setSeconds] = useState(0);
   const recRef = useRef<SpeechRecognitionLike | null>(null);
+  const stopRef = useRef<(() => void) | null>(null);
+  const abortRef = useRef<(() => void) | null>(null);
 
   useEffect(() => {
     setSupported(!!getCtor()); // eslint-disable-line react-hooks/set-state-in-effect -- browser capability check after mount
-    return () => recRef.current?.abort();
+    return () => abortRef.current?.();
   }, []);
 
   const start = useCallback((onFinal: (text: string, alternatives: string[]) => void, onError?: (e: RecognizerError) => void) => {
     const Ctor = getCtor();
     if (!Ctor) return false;
-    const rec = new Ctor();
-    rec.lang = "en-US";
-    rec.interimResults = true;
-    rec.continuous = false;
-    rec.maxAlternatives = 3;
-    let finalText = "";
-    let altTexts: string[] = [];
-    let failed = false;
-    rec.onresult = (e) => {
-      let live = "";
-      for (let i = e.resultIndex; i < e.results.length; i++) {
-        const r = e.results[i];
-        if (r.isFinal) {
-          finalText += r[0].transcript;
-          altTexts = [r[1]?.transcript, r[2]?.transcript].filter((x): x is string => !!x && x.trim().length > 0);
-        }
-        else live += r[0].transcript;
-      }
-      setInterim((finalText + live).trim());
-    };
-    rec.onerror = (e) => {
-      failed = true;
-      onError?.(e.error === "not-allowed" || e.error === "service-not-allowed" ? "denied" : e.error === "no-speech" ? "no-speech" : "other");
-    };
-    rec.onend = () => {
+    let acc = ""; // text finalised so far (across restarts)
+    let live = ""; // current interim part
+    let alts: string[] = [];
+    let userStopped = false;
+    let finished = false;
+    let fatal: RecognizerError | null = null;
+    const startedAt = Date.now();
+    let lastSpeechAt = 0;
+    let tick: ReturnType<typeof setInterval> | null = null;
+    let restartTimer: ReturnType<typeof setTimeout> | null = null;
+
+    const full = () => `${acc} ${live}`.replace(/\s+/g, " ").trim();
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      if (tick) clearInterval(tick);
+      if (restartTimer) clearTimeout(restartTimer);
+      recRef.current = null;
+      stopRef.current = null;
+      abortRef.current = null;
       setListening(false);
       setInterim("");
-      recRef.current = null;
-      if (!failed && finalText.trim()) onFinal(finalText.trim(), altTexts.map((a) => a.trim()));
+      setSeconds(0);
+      const text = full();
+      if (fatal) onError?.(fatal);
+      else if (text) onFinal(text, alts);
+      else if (!userStopped || Date.now() - startedAt > 1500) onError?.("no-speech");
     };
-    try {
+
+    const launch = () => {
+      if (finished) return;
+      const rec = new Ctor();
+      rec.lang = "en-US";
+      rec.interimResults = true;
+      rec.continuous = true;
+      rec.maxAlternatives = 3;
+      rec.onresult = (e) => {
+        lastSpeechAt = Date.now();
+        live = "";
+        for (let i = e.resultIndex; i < e.results.length; i++) {
+          const r = e.results[i];
+          if (r.isFinal) {
+            acc = `${acc} ${r[0].transcript}`.trim();
+            alts = [r[1]?.transcript, r[2]?.transcript].filter((x): x is string => !!x && x.trim().length > 0);
+          } else live += r[0].transcript;
+        }
+        setInterim(full());
+      };
+      rec.onerror = (e) => {
+        if (e.error === "not-allowed" || e.error === "service-not-allowed") fatal = "denied";
+        else if (e.error === "audio-capture") fatal = "no-mic";
+        else if (e.error === "network" || e.error === "language-not-supported") fatal = "other";
+        // "no-speech" and "aborted" are normal in continuous mode: onend follows and we restart
+      };
+      rec.onend = () => {
+        recRef.current = null;
+        if (!live) {
+          /* nothing pending */
+        } else {
+          // an interim chunk the browser never finalised: keep it
+          acc = `${acc} ${live}`.trim();
+          live = "";
+        }
+        if (userStopped || fatal || Date.now() - startedAt >= MAX_RECORDING_MS) return finish();
+        // the browser stopped by itself (pause): restart silently and keep the text
+        restartTimer = setTimeout(() => {
+          try {
+            launch();
+          } catch {
+            restartTimer = setTimeout(() => {
+              try {
+                launch();
+              } catch {
+                finish();
+              }
+            }, 300);
+          }
+        }, 120);
+      };
       rec.start();
       recRef.current = rec;
-      setListening(true);
-      return true;
+    };
+
+    const stopNow = () => {
+      userStopped = true;
+      try {
+        recRef.current?.stop();
+      } catch {
+        /* ignore */
+      }
+      if (!recRef.current) finish();
+    };
+    stopRef.current = stopNow;
+    abortRef.current = () => {
+      finished = true;
+      if (tick) clearInterval(tick);
+      if (restartTimer) clearTimeout(restartTimer);
+      try {
+        recRef.current?.abort();
+      } catch {
+        /* ignore */
+      }
+    };
+
+    try {
+      launch();
     } catch {
       return false;
     }
+    setListening(true);
+    setInterim("");
+    setSeconds(0);
+    tick = setInterval(() => {
+      const now = Date.now();
+      setSeconds(Math.floor((now - startedAt) / 1000));
+      const hasText = !!full();
+      if (now - startedAt >= MAX_RECORDING_MS) stopNow();
+      else if (hasText && lastSpeechAt && now - lastSpeechAt >= SILENCE_AFTER_SPEECH_MS) stopNow();
+      else if (!hasText && now - startedAt >= SILENCE_AT_START_MS) stopNow();
+    }, 250);
+    return true;
   }, []);
 
-  const stop = useCallback(() => recRef.current?.stop(), []);
-  return { supported, listening, interim, start, stop };
+  const stop = useCallback(() => stopRef.current?.(), []);
+  return { supported, listening, interim, seconds, start, stop };
 }
-
 export function ttsSupported(): boolean {
   return typeof window !== "undefined" && "speechSynthesis" in window;
 }
