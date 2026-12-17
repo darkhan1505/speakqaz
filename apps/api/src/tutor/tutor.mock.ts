@@ -5,6 +5,7 @@ export interface Correction {
   corrected: string;
   explanationKk: string;
   pattern?: string;
+  type?: string;
 }
 
 export interface TutorTurn {
@@ -15,6 +16,12 @@ export interface TutorTurn {
   replyKk?: string;
   /** How to say the learner's Kazakh sentence in simple English (LLM only). */
   hintEn?: string;
+  /** Short Kazakh praise when the sentence was correct (LLM only). */
+  praiseKz?: string;
+  /** Ask the learner to repeat the corrected phrase. */
+  askRepeat?: boolean;
+  /** Up to 3 tappable English answers. */
+  quickReplies?: string[];
 }
 
 export const TOPICS = ['intro', 'cafe', 'travel', 'university', 'school', 'family'] as const;

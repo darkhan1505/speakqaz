@@ -173,8 +173,8 @@ export const api = {
   submitTest: (answers: { questionId: string | number; answer: string }[]) =>
     request<TestResult>("POST", "/test/submit", { answers }),
   startTutor: (topic: string) => request<TutorSession>("POST", "/tutor/sessions", { topic }),
-  sendTutorMessage: (sessionId: string | number, text: string) =>
-    request<TutorReply>("POST", `/tutor/sessions/${sessionId}/messages`, { text }),
+  sendTutorMessage: (sessionId: string | number, text: string, opts: { source?: "voice" | "keyboard"; alternatives?: string[] } = {}) =>
+    request<TutorReply>("POST", `/tutor/sessions/${sessionId}/messages`, { text, ...opts }),
   pronunciation: (target: string, transcript: string) =>
     request<PronunciationResult>("POST", "/tutor/pronunciation", { target, transcript }),
   weeklyReport: () => request<WeeklyReport>("GET", "/reports/weekly"),

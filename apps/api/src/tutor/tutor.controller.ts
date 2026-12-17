@@ -1,7 +1,7 @@
 import { Body, Controller, Get, HttpCode, Param, Post, UseGuards } from '@nestjs/common';
 import { ApiBearerAuth, ApiTags } from '@nestjs/swagger';
 import { Throttle } from '@nestjs/throttler';
-import { IsIn, IsString, MaxLength, MinLength } from 'class-validator';
+import { ArrayMaxSize, IsArray, IsIn, IsOptional, IsString, MaxLength, MinLength } from 'class-validator';
 import { JwtGuard } from '../auth/jwt.guard.js';
 import { AuthUser, CurrentUser } from '../common/current-user.js';
 import { Topic, TOPICS } from './tutor.mock.js';
@@ -12,6 +12,10 @@ export class CreateSessionDto {
 }
 export class MessageDto {
   @IsString() @MinLength(1) @MaxLength(500) text: string;
+  /** voice = output of the (English) speech recognizer, keyboard = typed */
+  @IsOptional() @IsIn(['voice', 'keyboard']) source?: 'voice' | 'keyboard';
+  /** other recognition hypotheses (maxAlternatives) */
+  @IsOptional() @IsArray() @ArrayMaxSize(3) @IsString({ each: true }) @MaxLength(500, { each: true }) alternatives?: string[];
 }
 export class PronunciationDto {
   @IsString() @MinLength(1) @MaxLength(300) target: string;
@@ -43,7 +47,7 @@ export class TutorController {
 
   @Post('sessions/:id/messages')
   message(@CurrentUser() u: AuthUser, @Param('id') id: string, @Body() dto: MessageDto) {
-    return this.tutor.message(u.id, id, dto.text);
+    return this.tutor.message(u.id, id, dto.text, { source: dto.source, alternatives: dto.alternatives });
   }
 
   @Post('pronunciation')

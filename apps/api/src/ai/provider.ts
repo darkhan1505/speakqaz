@@ -8,6 +8,8 @@ export interface CompletionRequest {
   messages: ChatMsg[];
   maxTokens: number;
   json?: boolean;
+  /** Sampling temperature (lower = more deterministic). */
+  temperature?: number;
 }
 
 export interface Completion {

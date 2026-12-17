@@ -16,6 +16,9 @@ export class AnthropicProvider implements AiProvider {
       max_tokens: req.maxTokens,
       system: req.system,
       messages: req.messages,
+      // Newer models reject `temperature` and think by default (hidden thinking eats max_tokens and
+      // truncates the JSON), so thinking is turned off: the tutor needs fast, short, direct answers.
+      thinking: { type: 'disabled' },
     });
     return {
       text: res.content.map((b) => (b.type === 'text' ? b.text : '')).join('').trim(),

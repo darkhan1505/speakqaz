@@ -34,6 +34,7 @@ export interface JsonCall<T> {
   messages: ChatMsg[];
   validate: (v: unknown) => T | null;
   maxTokens?: number;
+  temperature?: number;
   /** When set, results are cached under sha256(provider + normalized(cacheText)). */
   cacheText?: string;
 }
@@ -47,7 +48,7 @@ export interface JsonResult<T> {
 export class AiService {
   private readonly log = new Logger('AI');
   readonly provider: AiProvider = buildProvider();
-  private readonly maxOut = Number(process.env.AI_MAX_OUTPUT_TOKENS) || 450;
+  private readonly maxOut = Number(process.env.AI_MAX_OUTPUT_TOKENS) || 600;
   private readonly priceIn = Number(process.env.AI_PRICE_IN_PER_MTOK) || 1;
   private readonly priceOut = Number(process.env.AI_PRICE_OUT_PER_MTOK) || 5;
   private readonly dailyBudget = Number(process.env.AI_DAILY_BUDGET_USD) || 0; // 0 = unlimited
@@ -150,7 +151,7 @@ export class AiService {
     for (let attempt = 0; attempt < 2; attempt++) {
       let res;
       try {
-        res = await this.provider.complete({ system, messages, maxTokens, json: true });
+        res = await this.provider.complete({ system, messages, maxTokens, json: true, temperature: c.temperature });
       } catch (err) {
         this.log.warn(`${this.provider.name} call failed: ${(err as Error).message}`);
         return null;

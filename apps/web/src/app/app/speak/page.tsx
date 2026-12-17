@@ -27,6 +27,8 @@ interface Message {
   tips?: string[];
   kk?: string;
   hint?: string;
+  praise?: string;
+  quick?: string[];
 }
 
 const topics = ["intro", "family", "school", "cafe", "travel"] as const;
@@ -92,7 +94,7 @@ function PronunciationCheck({ target, canRecord }: { target: string; canRecord: 
   );
 }
 
-function Bubble({ message, onCorrection }: { message: Message; onCorrection: (m: Message) => void }) {
+function Bubble({ message, onCorrection, onRepeat }: { message: Message; onCorrection: (m: Message) => void; onRepeat: () => void }) {
   const { t } = useI18n();
   const user = message.role === "user";
   return (
@@ -105,10 +107,25 @@ function Bubble({ message, onCorrection }: { message: Message; onCorrection: (m:
           <p className="mt-0.5 text-[16px] font-bold">{message.hint}</p>
         </div>
       )}
+      {message.praise && <p className="px-2 text-[14px] font-extrabold text-success">{message.praise}</p>}
       {message.correction && (
-        <button type="button" onClick={() => onCorrection(message)} className="inline-flex h-9 items-center gap-1.5 rounded-full border border-accent/50 bg-accent-soft px-3 text-[12.5px] font-semibold text-accent-foreground">
-          <Sparkles className="h-3.5 w-3.5" /> {t("m.correctionOpen")}
-        </button>
+        <div className="w-full max-w-[88%] rounded-2xl border border-accent/50 bg-accent-soft p-3.5">
+          <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-foreground/70"><Sparkles className="h-3.5 w-3.5 text-accent" /> {t("tutor.correctionTitle")}</p>
+          {message.correction.original && message.correction.type !== "unclear" && (
+            <p className="mt-2 text-[14px] text-muted-foreground line-through decoration-destructive/60">{message.correction.original}</p>
+          )}
+          {message.correction.corrected && <p className="mt-0.5 text-[21px] font-extrabold leading-snug">{message.correction.corrected}</p>}
+          <p className="mt-2 text-[14.5px] leading-snug text-foreground/80">{message.correction.explanationKk}</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {message.correction.corrected && (
+              <button type="button" onClick={() => speak(message.correction!.corrected)} className="inline-flex h-10 items-center gap-1.5 rounded-full border border-border bg-card px-3.5 text-[13.5px] font-bold"><Volume2 className="h-4 w-4" /> {t("tutor.listenCorrect")}</button>
+            )}
+            <button type="button" onClick={onRepeat} className="inline-flex h-10 items-center gap-1.5 rounded-full bg-primary px-3.5 text-[13.5px] font-bold text-primary-foreground"><Mic className="h-4 w-4" /> {t("tutor.repeat")}</button>
+            {message.correction.corrected && (
+              <button type="button" onClick={() => onCorrection(message)} className="inline-flex h-10 items-center rounded-full px-2 text-[13px] font-semibold text-primary underline-offset-2 hover:underline">{t("tutor.checkPron")}</button>
+            )}
+          </div>
+        </div>
       )}
       {message.tips && message.tips.length > 0 && (
         <div className="max-w-[82%] rounded-2xl bg-secondary px-3.5 py-2.5">
@@ -137,6 +154,7 @@ function SpeakInner() {
   const [canSpeak, setCanSpeak] = useState(false);
   const [sheet, setSheet] = useState<Message | null>(null);
   const [paywall, setPaywall] = useState<{ resetAt?: string } | null>(null);
+  const [pending, setPending] = useState<{ text: string; alts: string[] } | null>(null);
   const qc = useQueryClient();
   const quota = useQuery({ queryKey: queryKeys.quota, queryFn: api.quota });
   const left = quota.data ? Math.max(0, quota.data.limit - quota.data.used) : null;
@@ -195,21 +213,19 @@ function SpeakInner() {
   }, [messages, thinking, rec.listening]);
 
   const send = useCallback(
-    async (raw: string) => {
+    async (raw: string, source: "voice" | "keyboard" = "keyboard", alternatives: string[] = []) => {
       const text = raw.trim();
       if (!text || thinking || sessionId === null) return;
       setValue("");
       const userId = push({ role: "user", text });
       setThinking(true);
       try {
-        const res = await api.sendTutorMessage(sessionId, text);
+        const res = await api.sendTutorMessage(sessionId, text, { source, alternatives });
         qc.invalidateQueries({ queryKey: queryKeys.quota });
         const tips = Array.isArray(res.pronunciationTips) ? res.pronunciationTips : res.pronunciationTips ? [res.pronunciationTips] : [];
-        const userMsg: Message = { id: userId, role: "user", text, correction: res.correction };
-        setMessages((prev) => prev.map((m) => (m.id === userId ? { ...m, correction: res.correction } : m)));
-        push({ role: "ai", text: res.reply, tips, kk: res.replyKk, hint: res.hintEn });
-        if (res.correction) setSheet(userMsg);
-        else if (voiceRef.current) speak(res.reply);
+        setMessages((prev) => prev.map((m) => (m.id === userId ? { ...m, correction: res.correction, praise: res.praiseKz } : m)));
+        push({ role: "ai", text: res.reply, tips, kk: res.replyKk, hint: res.hintEn, quick: res.quickReplies });
+        if (voiceRef.current) speak(res.correction?.corrected && res.askRepeat ? `${res.correction.corrected}. ${res.reply}` : res.reply);
       } catch (e) {
         if (e instanceof ApiError && e.status === 429 && e.code === "QUOTA") {
           // the message was not answered: drop it from the thread and show the paywall
@@ -233,7 +249,7 @@ function SpeakInner() {
     }
     stopSpeaking();
     rec.start(
-      (text) => send(text),
+      (text, alts) => setPending({ text, alts }),
       (e) => {
         if (e === "no-speech") return;
         toast(e === "denied" ? t("tutor.micDenied") : t("tutor.noSpeech"));
@@ -252,7 +268,31 @@ function SpeakInner() {
     pressRef.current = 0;
   };
 
-  const busy = thinking || rec.listening;
+  // 2 seconds to fix the recognised text before it is sent
+  useEffect(() => {
+    if (!pending) return;
+    const id = window.setTimeout(() => {
+      setPending(null);
+      void send(pending.text, "voice", pending.alts);
+    }, 2000);
+    return () => window.clearTimeout(id);
+  }, [pending, send]);
+  const editPending = () => {
+    if (!pending) return;
+    setValue(pending.text);
+    setPending(null);
+    setTyping(true);
+  };
+  const sendPendingNow = () => {
+    if (!pending) return;
+    const p = pending;
+    setPending(null);
+    void send(p.text, "voice", p.alts);
+  };
+  const lastAi = [...messages].reverse().find((m) => m.role === "ai");
+  const quick = !thinking && !pending && !rec.listening && lastAi?.quick?.length ? lastAi.quick : [];
+
+  const busy = thinking || rec.listening || !!pending;
   const disabled = thinking || starting || startError;
 
   return (
@@ -287,12 +327,21 @@ function SpeakInner() {
         ) : (
           <>
             {starting && messages.length === 0 && <p className="py-10 text-center text-[14px] text-muted-foreground">{t("common.loadingDemo")}</p>}
-            {messages.map((m) => <Bubble key={m.id} message={m} onCorrection={setSheet} />)}
+            {messages.map((m) => <Bubble key={m.id} message={m} onCorrection={setSheet} onRepeat={startListening} />)}
             {messages.length <= 1 && !starting && !thinking && !rec.listening && (
               <div className="flex flex-col items-center px-6 pt-8 text-center">
                 <AidosFull mood="hi" className="h-60 w-auto" />
                 <p className="mt-3 text-[18px] font-black">{t("m.aidosTitle")}</p>
                 <p className="mt-1 text-[15px] font-semibold leading-snug text-muted-foreground">{t("m.aidosText")}</p>
+              </div>
+            )}
+            {pending && (
+              <div className="flex flex-col items-end gap-2">
+                <div className="max-w-[82%] rounded-3xl rounded-br-lg border-2 border-primary/30 bg-primary-soft px-4 py-3 text-[16px] font-bold text-primary">{pending.text}</div>
+                <div className="flex gap-2">
+                  <button type="button" onClick={editPending} className="h-10 rounded-full border border-border bg-card px-4 text-[13.5px] font-bold">{t("tutor.edit")}</button>
+                  <button type="button" onClick={sendPendingNow} className="h-10 rounded-full bg-primary px-4 text-[13.5px] font-bold text-primary-foreground">{t("tutor.sendNow")}</button>
+                </div>
               </div>
             )}
             {rec.listening && <div className="flex justify-end"><div className="max-w-[82%] rounded-3xl rounded-br-lg border-2 border-primary/30 bg-primary-soft px-4 py-3 text-[16px] text-primary">{rec.interim || "…"}</div></div>}
@@ -309,6 +358,13 @@ function SpeakInner() {
       </div>
 
       <div className="rounded-t-[28px] border-t border-border bg-card px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3">
+        {quick.length > 0 && (
+          <div className="mb-3 flex flex-wrap justify-center gap-2" role="group" aria-label="Quick replies">
+            {quick.map((q) => (
+              <button key={q} type="button" onClick={() => void send(q, "keyboard")} className="h-11 rounded-full border-2 border-primary/30 bg-primary-soft px-5 text-[15px] font-extrabold text-primary active:scale-95">{q}</button>
+            ))}
+          </div>
+        )}
         {typing ? (
           <form className="flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); send(value); }}>
             <button type="button" onClick={() => setTyping(false)} aria-label={t("m.closeKeyboard")} className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-primary-soft text-primary"><Mic className="h-5 w-5" /></button>

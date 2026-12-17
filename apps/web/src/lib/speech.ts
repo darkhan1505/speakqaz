@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 /* Minimal typings for the (prefixed) Web Speech API. */
 interface SRAlternative { transcript: string }
-interface SRResult { isFinal: boolean; 0: SRAlternative; length: number }
+interface SRResult { isFinal: boolean; 0: SRAlternative; 1?: SRAlternative; 2?: SRAlternative; length: number }
 interface SREvent { resultIndex: number; results: ArrayLike<SRResult> }
 interface SRErrorEvent { error: string }
 interface SpeechRecognitionLike {
@@ -41,21 +41,25 @@ export function useRecognizer() {
     return () => recRef.current?.abort();
   }, []);
 
-  const start = useCallback((onFinal: (text: string) => void, onError?: (e: RecognizerError) => void) => {
+  const start = useCallback((onFinal: (text: string, alternatives: string[]) => void, onError?: (e: RecognizerError) => void) => {
     const Ctor = getCtor();
     if (!Ctor) return false;
     const rec = new Ctor();
     rec.lang = "en-US";
     rec.interimResults = true;
     rec.continuous = false;
-    rec.maxAlternatives = 1;
+    rec.maxAlternatives = 3;
     let finalText = "";
+    let altTexts: string[] = [];
     let failed = false;
     rec.onresult = (e) => {
       let live = "";
       for (let i = e.resultIndex; i < e.results.length; i++) {
         const r = e.results[i];
-        if (r.isFinal) finalText += r[0].transcript;
+        if (r.isFinal) {
+          finalText += r[0].transcript;
+          altTexts = [r[1]?.transcript, r[2]?.transcript].filter((x): x is string => !!x && x.trim().length > 0);
+        }
         else live += r[0].transcript;
       }
       setInterim((finalText + live).trim());
@@ -68,7 +72,7 @@ export function useRecognizer() {
       setListening(false);
       setInterim("");
       recRef.current = null;
-      if (!failed && finalText.trim()) onFinal(finalText.trim());
+      if (!failed && finalText.trim()) onFinal(finalText.trim(), altTexts.map((a) => a.trim()));
     };
     try {
       rec.start();
