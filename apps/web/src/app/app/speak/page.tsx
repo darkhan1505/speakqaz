@@ -29,6 +29,7 @@ interface Message {
   hint?: string;
   praise?: string;
   quick?: string[];
+  help?: boolean;
 }
 
 const topics = ["intro", "family", "school", "cafe", "travel"] as const;
@@ -108,7 +109,22 @@ function Bubble({ message, onCorrection, onRepeat }: { message: Message; onCorre
         </div>
       )}
       {message.praise && <p className="px-2 text-[14px] font-extrabold text-success">{message.praise}</p>}
-      {message.correction && (
+      {message.correction && message.help && (
+        <div className="w-full max-w-[88%] rounded-2xl border border-primary/40 bg-primary-soft p-3.5">
+          <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-primary"><Sparkles className="h-3.5 w-3.5" /> {t("tutor.helpTitle")}</p>
+          <p className="mt-2 text-[24px] font-extrabold leading-snug">{message.correction.corrected}</p>
+          {message.correction.translationKz && <p className="mt-1 text-[15px] text-foreground/80">{message.correction.translationKz}</p>}
+          {message.correction.readingKz && (
+            <p className="mt-2 text-[14px] text-muted-foreground"><span className="font-bold">{t("tutor.reading")}:</span> <span className="text-[17px] font-bold text-foreground">{message.correction.readingKz}</span></p>
+          )}
+          {message.correction.explanationKk && <p className="mt-2 text-[14.5px] leading-snug text-foreground/80">{message.correction.explanationKk}</p>}
+          <div className="mt-3 flex flex-wrap gap-2">
+            <button type="button" onClick={() => speak(message.correction!.corrected)} className="inline-flex h-10 items-center gap-1.5 rounded-full border border-border bg-card px-3.5 text-[13.5px] font-bold"><Volume2 className="h-4 w-4" /> {t("tutor.listenCorrect")}</button>
+            <button type="button" onClick={onRepeat} className="inline-flex h-10 items-center gap-1.5 rounded-full bg-primary px-3.5 text-[13.5px] font-bold text-primary-foreground"><Mic className="h-4 w-4" /> {t("tutor.repeat")}</button>
+          </div>
+        </div>
+      )}
+      {message.correction && !message.help && (
         <div className="w-full max-w-[88%] rounded-2xl border border-accent/50 bg-accent-soft p-3.5">
           <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-accent-foreground/70"><Sparkles className="h-3.5 w-3.5 text-accent" /> {t("tutor.correctionTitle")}</p>
           {message.correction.original && message.correction.type !== "unclear" && (
@@ -154,7 +170,8 @@ function SpeakInner() {
   const [canSpeak, setCanSpeak] = useState(false);
   const [sheet, setSheet] = useState<Message | null>(null);
   const [paywall, setPaywall] = useState<{ resetAt?: string } | null>(null);
-  const [pending, setPending] = useState<{ text: string; alts: string[]; auto: boolean } | null>(null);
+  const [pending, setPending] = useState<{ text: string; alts: string[]; auto: boolean; lang: "en" | "kk" } | null>(null);
+  const [micLang, setMicLang] = useState<"en" | "kk">("en");
   const pendingInput = useRef<HTMLInputElement>(null);
   const qc = useQueryClient();
   const quota = useQuery({ queryKey: queryKeys.quota, queryFn: api.quota });
@@ -214,17 +231,17 @@ function SpeakInner() {
   }, [messages, thinking, rec.listening]);
 
   const send = useCallback(
-    async (raw: string, source: "voice" | "keyboard" = "keyboard", alternatives: string[] = []) => {
+    async (raw: string, source: "voice" | "keyboard" = "keyboard", alternatives: string[] = [], lang: "en" | "kk" = "en") => {
       const text = raw.trim();
       if (!text || thinking || sessionId === null) return;
       setValue("");
       const userId = push({ role: "user", text });
       setThinking(true);
       try {
-        const res = await api.sendTutorMessage(sessionId, text, { source, alternatives });
+        const res = await api.sendTutorMessage(sessionId, text, { source, alternatives, lang });
         qc.invalidateQueries({ queryKey: queryKeys.quota });
         const tips = Array.isArray(res.pronunciationTips) ? res.pronunciationTips : res.pronunciationTips ? [res.pronunciationTips] : [];
-        setMessages((prev) => prev.map((m) => (m.id === userId ? { ...m, correction: res.correction, praise: res.praiseKz } : m)));
+        setMessages((prev) => prev.map((m) => (m.id === userId ? { ...m, correction: res.correction, praise: res.praiseKz, help: res.mode === "help" } : m)));
         push({ role: "ai", text: res.reply, tips, kk: res.replyKk, hint: res.hintEn, quick: res.quickReplies });
         if (voiceRef.current) speak(res.correction?.corrected && res.askRepeat ? `${res.correction.corrected}. ${res.reply}` : res.reply);
       } catch (e) {
@@ -241,13 +258,14 @@ function SpeakInner() {
     [push, sessionId, t, thinking, qc, quota.data?.resetAt],
   );
 
-  const micError = (e: "denied" | "no-speech" | "no-mic" | "other") => {
+  const micError = (e: "denied" | "no-speech" | "no-mic" | "lang" | "other") => {
+    if (e === "lang") { toast(t("tutor.kkNoVoice")); setMicLang("en"); setTyping(true); return; }
     if (e === "denied") { toast(t("tutor.allowMic")); setTyping(true); }
     else if (e === "no-mic") { toast(t("tutor.noMic")); setTyping(true); }
     else if (e === "no-speech") toast(t("tutor.noVoice"));
     else toast(t("tutor.micFail"));
   };
-  const startListening = () => {
+  const startListening = (lang: "en" | "kk" = micLang) => {
     if (thinking || sessionId === null || pending) return;
     if (!rec.supported) {
       toast(t("tutor.noSpeech"));
@@ -255,7 +273,7 @@ function SpeakInner() {
       return;
     }
     stopSpeaking();
-    rec.start((text, alts) => setPending({ text, alts, auto: true }), micError);
+    rec.start((text, alts) => setPending({ text, alts, auto: true, lang }), micError, lang === "kk" ? "kk-KZ" : "en-US");
   };
   // Main mode: tap to start, tap again (or "Дайын") to stop. Holding the button also works: release after a long press stops.  // Hold-to-talk: press & hold, release to stop. A short tap toggles (tap to start, tap to stop).
   const onDown = () => {
@@ -273,7 +291,7 @@ function SpeakInner() {
     if (!pending?.auto) return;
     const id = window.setTimeout(() => {
       setPending(null);
-      void send(pending.text, "voice", pending.alts);
+      void send(pending.text, "voice", pending.alts, pending.lang);
     }, 3000);
     return () => window.clearTimeout(id);
   }, [pending, send]);
@@ -286,7 +304,7 @@ function SpeakInner() {
     if (!pending) return;
     const p = pending;
     setPending(null);
-    void send(p.text, p.alts.length ? "voice" : "keyboard", p.alts);
+    void send(p.text, p.alts.length || p.lang === "kk" ? "voice" : "keyboard", p.alts, p.lang);
   };
   const lastAi = [...messages].reverse().find((m) => m.role === "ai");
   const quick = !thinking && !pending && !rec.listening && lastAi?.quick?.length ? lastAi.quick : [];
@@ -326,7 +344,7 @@ function SpeakInner() {
         ) : (
           <>
             {starting && messages.length === 0 && <p className="py-10 text-center text-[14px] text-muted-foreground">{t("common.loadingDemo")}</p>}
-            {messages.map((m) => <Bubble key={m.id} message={m} onCorrection={setSheet} onRepeat={startListening} />)}
+            {messages.map((m) => <Bubble key={m.id} message={m} onCorrection={setSheet} onRepeat={() => { setMicLang("en"); startListening("en"); }} />)}
             {messages.length <= 1 && !starting && !thinking && !rec.listening && (
               <div className="flex flex-col items-center px-6 pt-8 text-center">
                 <AidosFull mood="hi" className="h-60 w-auto" />
@@ -360,7 +378,7 @@ function SpeakInner() {
               <input
                 ref={pendingInput}
                 value={pending.text}
-                onChange={(e) => setPending({ text: e.target.value, alts: [], auto: false })}
+                onChange={(e) => setPending({ text: e.target.value, alts: [], auto: false, lang: pending.lang })}
                 onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); sendPendingNow(); } }}
                 lang="en" autoComplete="off" aria-label={t("tutor.placeholder")}
                 className="h-14 w-full bg-transparent px-4 text-[17px] font-bold text-primary outline-none"
@@ -380,7 +398,11 @@ function SpeakInner() {
           </form>
         ) : (
           <div className="flex items-center justify-between">
-            <span className="w-12" />
+            <div role="group" aria-label={t("tutor.langLabel")} className="flex w-14 flex-col gap-1">
+              {(["en", "kk"] as const).map((l) => (
+                <button key={l} type="button" aria-pressed={micLang === l} disabled={rec.listening} onClick={() => setMicLang(l)} className={cn("h-9 rounded-full text-[13px] font-extrabold", micLang === l ? "bg-primary text-primary-foreground" : "border border-border bg-card text-foreground/70")}>{t(l === "en" ? "tutor.langEn" : "tutor.langKk")}</button>
+              ))}
+            </div>
             <div className="flex flex-col items-center">
               {rec.listening && (
                 <p aria-live="polite" className="mb-2 min-h-[44px] max-w-[260px] text-center text-[16px] font-semibold leading-snug text-muted-foreground">{rec.interim || "…"}</p>

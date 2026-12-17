@@ -14,6 +14,8 @@ export class MessageDto {
   @IsString() @MinLength(1) @MaxLength(500) text: string;
   /** voice = output of the (English) speech recognizer, keyboard = typed */
   @IsOptional() @IsIn(['voice', 'keyboard']) source?: 'voice' | 'keyboard';
+  /** language the speech recognizer was set to */
+  @IsOptional() @IsIn(['en', 'kk']) lang?: 'en' | 'kk';
   /** other recognition hypotheses (maxAlternatives) */
   @IsOptional() @IsArray() @ArrayMaxSize(3) @IsString({ each: true }) @MaxLength(500, { each: true }) alternatives?: string[];
 }
@@ -47,7 +49,7 @@ export class TutorController {
 
   @Post('sessions/:id/messages')
   message(@CurrentUser() u: AuthUser, @Param('id') id: string, @Body() dto: MessageDto) {
-    return this.tutor.message(u.id, id, dto.text, { source: dto.source, alternatives: dto.alternatives });
+    return this.tutor.message(u.id, id, dto.text, { source: dto.source, alternatives: dto.alternatives, lang: dto.lang });
   }
 
   @Post('pronunciation')

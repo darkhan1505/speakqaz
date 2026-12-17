@@ -27,7 +27,7 @@ function getCtor(): SRCtor | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export type RecognizerError = "denied" | "no-speech" | "no-mic" | "other";
+export type RecognizerError = "denied" | "no-speech" | "no-mic" | "lang" | "other";
 
 /** Tunables for slow speech with long pauses. */
 export const SILENCE_AFTER_SPEECH_MS = 6000; // auto-stop after this much silence once something was recognised
@@ -57,7 +57,7 @@ export function useRecognizer() {
     return () => abortRef.current?.();
   }, []);
 
-  const start = useCallback((onFinal: (text: string, alternatives: string[]) => void, onError?: (e: RecognizerError) => void) => {
+  const start = useCallback((onFinal: (text: string, alternatives: string[]) => void, onError?: (e: RecognizerError) => void, lang = "en-US") => {
     const Ctor = getCtor();
     if (!Ctor) return false;
     let acc = ""; // text finalised so far (across restarts)
@@ -92,7 +92,7 @@ export function useRecognizer() {
     const launch = () => {
       if (finished) return;
       const rec = new Ctor();
-      rec.lang = "en-US";
+      rec.lang = lang;
       rec.interimResults = true;
       rec.continuous = true;
       rec.maxAlternatives = 3;
@@ -111,7 +111,8 @@ export function useRecognizer() {
       rec.onerror = (e) => {
         if (e.error === "not-allowed" || e.error === "service-not-allowed") fatal = "denied";
         else if (e.error === "audio-capture") fatal = "no-mic";
-        else if (e.error === "network" || e.error === "language-not-supported") fatal = "other";
+        else if (e.error === "language-not-supported") fatal = "lang";
+        else if (e.error === "network") fatal = "other";
         // "no-speech" and "aborted" are normal in continuous mode: onend follows and we restart
       };
       rec.onend = () => {

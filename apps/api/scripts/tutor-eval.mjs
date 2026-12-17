@@ -33,6 +33,8 @@ const has = (re) => (t) => re.test(JSON.stringify(t));
 const corrected = (re) => (t) => !!t.correction && re.test(t.correction.corrected);
 const noCorr = (t) => t.correction === null;
 const type = (ty) => (t) => t.correction?.type === ty;
+const help = (re) => (t) => t.mode === 'help' && t.askRepeat === true && !!t.correction?.translationKz && !!t.correction?.readingKz && re.test(t.correction.corrected);
+const noPraise = (t) => !t.praiseKz;
 const all = (...fs) => (t) => fs.every((f) => f(t));
 
 // each case: [id, source, text, alternatives, tutorLastLine, check]
@@ -62,6 +64,12 @@ const CASES = [
   [23, 'voice', "I'm from Cook shut ow", ['i am from coke shot ow'], Q_FROM, has(/Kokshetau/)],
   [24, 'voice', 'my name is Darkhan', [], Q_NAME, all(noCorr, (t) => !has(/Is your name/i)(t))],
   [25, 'keyboard', 'Yes', [], 'Is your name Darkhan?', all(noCorr, (t) => !/Is your name/i.test(t.reply))],
+  [26, 'voice', 'ұлым бар деп қалай айтамын?', [], Q_FAM, help(/I have (a|one) son/i)],
+  [27, 'voice', 'Менің атым Дархан', [], Q_NAME, help(/My name is Darkhan/i)],
+  [28, 'voice', 'Кешіріңіз, түсінбедім', [], Q_AGE, help(/Sorry, I (don't|do not) understand/i)],
+  [29, 'keyboard', 'как сказать спасибо', [], Q_NAME, help(/Thank you/i)],
+  [30, 'voice', 'turn on captain', ['turn on captain'], Q_NAME, all(type('unclear'), (t) => !/Kapitan|My name is|Is your name [A-Z]/.test(JSON.stringify(t)), noPraise)],
+  [31, 'keyboard', 'please speak in English', [], Q_NAME, all(noCorr, noPraise)],
 ];
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
@@ -76,7 +84,7 @@ const rows = [];
 const only = process.argv[2] ? process.argv[2].split(',').map(Number) : null;
 for (const [id, source, text, alts, last, check] of CASES) {
   if (only && !only.includes(id)) continue;
-  const content = `Recent chat:\nAidos: ${last}\n\nInput source: ${source}\nLearner (best guess): ${text}${alts.length ? `\nOther recognition guesses: ${alts.join(' | ')}` : ''}`;
+  const content = `Recent chat:\nAidos: ${last}\n\nInput source: ${source}${source === 'voice' && /[а-яәіңғүұқөһ]/i.test(text) ? ' (recognizer: kk)' : ''}\nLearner (best guess): ${text}${alts.length ? `\nOther recognition guesses: ${alts.join(' | ')}` : ''}`;
   let turn = null, raw = '', err = '';
   try {
     const res = await client.messages.create({ model: MODEL, max_tokens: 600, thinking: { type: 'disabled' }, system, messages: [{ role: 'user', content }] });

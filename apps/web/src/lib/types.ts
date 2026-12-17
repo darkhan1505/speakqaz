@@ -121,6 +121,8 @@ export interface Correction {
   explanationKk: string;
   /** grammar | word | name | kazakh_input | unclear (LLM tutor only) */
   type?: string;
+  translationKz?: string;
+  readingKz?: string;
 }
 
 export interface TutorReply {
@@ -133,6 +135,7 @@ export interface TutorReply {
   hintEn?: string;
   praiseKz?: string;
   askRepeat?: boolean;
+  mode?: "dialog" | "help";
   quickReplies?: string[];
   source?: "rule" | "cache" | "llm";
 }

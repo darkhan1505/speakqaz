@@ -6,6 +6,8 @@ export interface Correction {
   explanationKk: string;
   pattern?: string;
   type?: string;
+  translationKz?: string;
+  readingKz?: string;
 }
 
 export interface TutorTurn {
@@ -20,6 +22,8 @@ export interface TutorTurn {
   praiseKz?: string;
   /** Ask the learner to repeat the corrected phrase. */
   askRepeat?: boolean;
+  /** help = the learner asked how to say something (Kazakh/Russian input) */
+  mode?: 'dialog' | 'help';
   /** Up to 3 tappable English answers. */
   quickReplies?: string[];
 }

@@ -73,7 +73,7 @@ export class TutorService {
     };
   }
 
-  async message(userId: string, sessionId: string, text: string, opts: { source?: 'voice' | 'keyboard'; alternatives?: string[] } = {}) {
+  async message(userId: string, sessionId: string, text: string, opts: { source?: 'voice' | 'keyboard'; alternatives?: string[]; lang?: 'en' | 'kk' } = {}) {
     const session = await this.owned(userId, sessionId);
     try {
       await this.quota.assertAvailable(userId);
@@ -108,7 +108,7 @@ export class TutorService {
             system: tutorSystem(session.topic, user.level, allowed),
             messages: [{
               role: 'user',
-              content: `Recent chat:\n${history}\n\nInput source: ${inputSource}\nLearner (best guess): ${text}${alts.length ? `\nOther recognition guesses: ${alts.join(' | ')}` : ''}`,
+              content: `Recent chat:\n${history}\n\nInput source: ${inputSource}${opts.lang === 'kk' ? ' (recognizer: kk)' : ''}\nLearner (best guess): ${text}${alts.length ? `\nOther recognition guesses: ${alts.join(' | ')}` : ''}`,
             }],
             validate: validateTurn,
             cacheText: `${TUTOR_PROMPT_VERSION}|${user.level}|${session.topic}|${allowed.length}|${lastAssistant?.text ?? ''}|${inputSource}|${text}|${alts.join('|')}`,
@@ -148,6 +148,7 @@ export class TutorService {
       reply: turn.reply, correction, source,
       ...(turn.replyKk ? { replyKk: turn.replyKk } : {}),
       ...(turn.hintEn ? { hintEn: turn.hintEn } : {}),
+      mode: turn.mode ?? 'dialog',
       ...(turn.praiseKz ? { praiseKz: turn.praiseKz } : {}),
       ...(turn.askRepeat ? { askRepeat: true } : {}),
       ...(turn.quickReplies?.length ? { quickReplies: turn.quickReplies } : {}),
