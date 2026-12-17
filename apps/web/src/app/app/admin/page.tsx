@@ -17,7 +17,7 @@ import { SubHeader } from "@/components/m/ui";
 
 type Tab = "metrics" | "users" | "lessons";
 const RANGES = [7, 14, 30, 90];
-const pct = (v: number | null | undefined) => (v === null || v === undefined ? "—" : `${Math.round(v * 100)}%`);
+const pct = (v: number | null | undefined) => (v === null || v === undefined ? "-" : `${Math.round(v * 100)}%`);
 const tick = { fontSize: 11, fill: "hsl(215 16% 42%)", fontWeight: 500 };
 const dayTick = (d: string) => d.slice(8);
 

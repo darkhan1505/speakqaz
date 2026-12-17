@@ -6,7 +6,7 @@ export default function LandingPage() {
       <LandingHeader />
       <main>
         <Hero />
-        <div className="lg:mx-auto lg:max-w-[480px]">
+        <div className="lg:mx-auto lg:max-w-[1120px] lg:px-8">
           <Steps />
           <Features />
           <Pricing />

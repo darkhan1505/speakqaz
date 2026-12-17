@@ -27,8 +27,8 @@ export function SubHeader({ title, href, onBack, right }: { title: string; href?
 /** Fixed bottom action area (primary button) that stays inside the phone column. */
 export function ActionBar({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center">
-      <div className={cn("pointer-events-auto w-full max-w-[480px] bg-gradient-to-t from-background via-background/95 to-transparent px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6", className)}>{children}</div>
+    <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center lg:pl-64">
+      <div className={cn("pointer-events-auto w-full max-w-[480px] lg:max-w-[820px] bg-gradient-to-t from-background via-background/95 to-transparent px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6", className)}>{children}</div>
     </div>
   );
 }

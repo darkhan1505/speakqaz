@@ -147,7 +147,7 @@
           "I say my age."
         ],
         "answer": "I say the letters of my name one by one.",
-        "explanationKk": "«Spell» — сөзді әріппен айту. Мысалы: A-L-I."
+        "explanationKk": "«Spell» - сөзді әріппен айту. Мысалы: A-L-I."
       },
       {
         "id": "alphabet-sounds-5",
@@ -160,7 +160,7 @@
           "vowels"
         ],
         "answer": "vowels",
-        "explanationKk": "Дауысты дыбыстар — «vowels», дауыссыздар — «consonants»."
+        "explanationKk": "Дауысты дыбыстар - «vowels», дауыссыздар - «consonants»."
       },
       {
         "id": "alphabet-sounds-6",
@@ -176,7 +176,7 @@
       }
     ],
     "tips": [
-      "Ағылшын әліпбиінде 26 әріп бар, қазақ әліпбиінде — 42. Қазақ тіліндегі ә, ғ, қ, ң, ө, ұ, ү, һ, і сияқты әріптер ағылшын тілінде жоқ.",
+      "Ағылшын әліпбиінде 26 әріп бар, қазақ әліпбиінде - 42. Қазақ тіліндегі ә, ғ, қ, ң, ө, ұ, ү, һ, і сияқты әріптер ағылшын тілінде жоқ.",
       "Ағылшын тілінде жазылуы мен оқылуы көбіне сәйкес келмейді. Сондықтан жаңа сөзді әрдайым дыбыстап, тыңдап жаттаған жөн.",
       "«th» дыбыстары (think, this) қазақ тілінде жоқ: тілдің ұшын тістің арасына қойып айтады. «w» дыбысы ерінді дөңгелектеп айтылады (water, we)."
     ]
@@ -199,7 +199,7 @@
       },
       {
         "en": "My name is",
-        "kk": "Менің атым —",
+        "kk": "Менің атым -",
         "example": "My name is Dana."
       },
       {
@@ -257,8 +257,8 @@
       {
         "id": "greetings-1",
         "type": "choice",
-        "prompt": "How do you say «Менің атым —» in English?",
-        "promptKk": "«Менің атым —» дегенді ағылшынша қалай айтады?",
+        "prompt": "How do you say «Менің атым -» in English?",
+        "promptKk": "«Менің атым -» дегенді ағылшынша қалай айтады?",
         "options": [
           "Thank you",
           "My name is",
@@ -270,14 +270,14 @@
         "id": "greetings-2",
         "type": "fill",
         "prompt": "___ name is Aruzhan.",
-        "promptKk": "Бос орынға дұрыс сөзді қой. «My» — менің.",
+        "promptKk": "Бос орынға дұрыс сөзді қой. «My» - менің.",
         "options": [
           "I",
           "Me",
           "My"
         ],
         "answer": "My",
-        "explanationKk": "«My name is…» — «менің атым…». «I name» деп айтуға болмайды."
+        "explanationKk": "«My name is…» - «менің атым…». «I name» деп айтуға болмайды."
       },
       {
         "id": "greetings-3",
@@ -317,7 +317,7 @@
       {
         "id": "greetings-4",
         "type": "choice",
-        "prompt": "«How are you?» — what is a good answer?",
+        "prompt": "«How are you?» - what is a good answer?",
         "promptKk": "«How are you?» деген сұраққа қандай жауап дұрыс?",
         "options": [
           "I'm fine, thank you.",
@@ -325,7 +325,7 @@
           "Goodbye."
         ],
         "answer": "I'm fine, thank you.",
-        "explanationKk": "«How are you?» — «Қалың қалай?» деген сұрақ. Сондықтан жағдайыңды айтасың."
+        "explanationKk": "«How are you?» - «Қалың қалай?» деген сұрақ. Сондықтан жағдайыңды айтасың."
       },
       {
         "id": "greetings-5",
@@ -354,8 +354,8 @@
     ],
     "tips": [
       "Қазақ тілінде «Қалың қалай?» дейміз, ал ағылшынша «How are you?» деп жауап береміз: «I'm fine, thank you. And you?»",
-      "«Hello» барлық жағдайда айтуға болады, ал «Hi» — достарға арналған қарапайым сәлем.",
-      "«Good morning» — таңертең, «Good evening» — кешке айтылады. «Good night» тек ұйықтар алдында немесе қоштасқанда айтылады."
+      "«Hello» барлық жағдайда айтуға болады, ал «Hi» - достарға арналған қарапайым сәлем.",
+      "«Good morning» - таңертең, «Good evening» - кешке айтылады. «Good night» тек ұйықтар алдында немесе қоштасқанда айтылады."
     ]
   },
   {
@@ -512,7 +512,7 @@
         "id": "introducing-yourself-5",
         "type": "fill",
         "prompt": "She is ___ teacher.",
-        "promptKk": "Ол — мұғалім. Қажетті сөзді таңда.",
+        "promptKk": "Ол - мұғалім. Қажетті сөзді таңда.",
         "options": [
           "a",
           "an",
@@ -535,7 +535,7 @@
       }
     ],
     "tips": [
-      "Қазақша «Мен студентпін» дейміз, ал ағылшынша «I am a student» — «am» сөзін міндетті түрде қосасың. Қазақ тілінде «болу» көмекші етістігі жоқ, ал ағылшын тілінде ол әрқашан керек.",
+      "Қазақша «Мен студентпін» дейміз, ал ағылшынша «I am a student» - «am» сөзін міндетті түрде қосасың. Қазақ тілінде «болу» көмекші етістігі жоқ, ал ағылшын тілінде ол әрқашан керек.",
       "Мамандық пен кәсіптің алдына «a» қоямыз: «I am a teacher». Қазақ тілінде артикль жоқ, сондықтан бұл ерекше назар аударуды қажет етеді.",
       "Жасты айтқанда «I am 20 years old» дейміз. «I have 20 years» деп айтуға болмайды."
     ]
@@ -633,7 +633,7 @@
         "id": "numbers-2",
         "type": "fill",
         "prompt": "Two plus two is ___.",
-        "promptKk": "Екі қосу екі — төрт.",
+        "promptKk": "Екі қосу екі - төрт.",
         "options": [
           "four",
           "ten",
@@ -687,7 +687,7 @@
           "thirteen"
         ],
         "answer": "thirty",
-        "explanationKk": "«Thirty» — 30, «thirteen» — 13. Екпінге назар аудар."
+        "explanationKk": "«Thirty» - 30, «thirteen» - 13. Екпінге назар аудар."
       },
       {
         "id": "numbers-5",
@@ -990,7 +990,7 @@
         "id": "family-2",
         "type": "fill",
         "prompt": "I love my ___ and my father.",
-        "promptKk": "Бос орынды толтыр. Ана — mother.",
+        "promptKk": "Бос орынды толтыр. Ана - mother.",
         "options": [
           "red",
           "mother",
@@ -1050,7 +1050,7 @@
         "id": "family-5",
         "type": "fill",
         "prompt": "This is Aigul. ___ is my sister.",
-        "promptKk": "Бұл — Айгүл. Ол менің қарындасым.",
+        "promptKk": "Бұл - Айгүл. Ол менің қарындасым.",
         "options": [
           "She",
           "He",
@@ -1073,9 +1073,9 @@
       }
     ],
     "tips": [
-      "Қазақ тілінде аға, іні, әпке, қарындас деген бөлек сөздер бар. Ағылшын тілінде «brother» — аға да, іні де, «sister» — әпке де, қарындас та.",
-      "«My, your, his, her» — меншіктеу есімдіктері. Олар зат есімнің алдында тұрады: «my mother», «his brother».",
-      "«He» — ол (ер), «she» — ол (әйел). Қазақ тілінде «ол» бір сөз, ал ағылшын тілінде жынысын айту керек."
+      "Қазақ тілінде аға, іні, әпке, қарындас деген бөлек сөздер бар. Ағылшын тілінде «brother» - аға да, іні де, «sister» - әпке де, қарындас та.",
+      "«My, your, his, her» - меншіктеу есімдіктері. Олар зат есімнің алдында тұрады: «my mother», «his brother».",
+      "«He» - ол (ер), «she» - ол (әйел). Қазақ тілінде «ол» бір сөз, ал ағылшын тілінде жынысын айту керек."
     ]
   },
   {
@@ -1255,8 +1255,8 @@
       }
     ],
     "tips": [
-      "Қазақ тілінде «Мен студентпін» дегенде «болу» етістігі керек емес: жалғау жеткілікті. Ағылшынша «I am a student» — «am» сөзі міндетті. Ол ең жиі жіберілетін қателік: «I student» деп айтуға болмайды.",
-      "«Am» тек «I» үшін, «is» — he/she/it үшін, «are» — you/we/they үшін.",
+      "Қазақ тілінде «Мен студентпін» дегенде «болу» етістігі керек емес: жалғау жеткілікті. Ағылшынша «I am a student» - «am» сөзі міндетті. Ол ең жиі жіберілетін қателік: «I student» деп айтуға болмайды.",
+      "«Am» тек «I» үшін, «is» - he/she/it үшін, «are» - you/we/they үшін.",
       "Болымсыздық үшін «not» қосамыз: «I am not tired», «She is not at home». Қысқаша: «isn't», «aren't»."
     ]
   },
@@ -1441,9 +1441,9 @@
       }
     ],
     "tips": [
-      "Қазақ тілінде артикль жоқ, ал ағылшын тілінде бар. «A» / «an» — «бір», жалпы бір нәрсе туралы: «a book». «The» — белгілі нәрсе: «the book on the desk».",
+      "Қазақ тілінде артикль жоқ, ал ағылшын тілінде бар. «A» / «an» - «бір», жалпы бір нәрсе туралы: «a book». «The» - белгілі нәрсе: «the book on the desk».",
       "«A» дауыссыз дыбыстан басталатын сөздің алдында, «an» дауыстыдан басталатын сөздің алдында тұрады: «a pen», «an eraser».",
-      "«This» — жақындағы нәрсе (бұл), «that» — алыстағы нәрсе (анау)."
+      "«This» - жақындағы нәрсе (бұл), «that» - алыстағы нәрсе (анау)."
     ]
   },
   {
@@ -1622,9 +1622,9 @@
       }
     ],
     "tips": [
-      "Көптеген зат есімнің көпше түрі «-s» жалғауымен жасалады: «cat — cats», «dog — dogs». «S», «sh», «ch», «x» әріптерінен кейін «-es»: «box — boxes».",
-      "Ерекше көпше түрлер: «sheep» — «sheep» (өзгермейді), «fish» — «fish», «mouse» — «mice».",
-      "Қазақ тілінде «екі мысық» дейміз (көпше жалғауы жоқ), ал ағылшынша «two cats» — «-s» міндетті."
+      "Көптеген зат есімнің көпше түрі «-s» жалғауымен жасалады: «cat - cats», «dog - dogs». «S», «sh», «ch», «x» әріптерінен кейін «-es»: «box - boxes».",
+      "Ерекше көпше түрлер: «sheep» - «sheep» (өзгермейді), «fish» - «fish», «mouse» - «mice».",
+      "Қазақ тілінде «екі мысық» дейміз (көпше жалғауы жоқ), ал ағылшынша «two cats» - «-s» міндетті."
     ]
   },
   {
@@ -1779,7 +1779,7 @@
           "I bread eat."
         ],
         "answer": "I eat bread.",
-        "explanationKk": "Ағылшын тілінде тәртіп SVO: бастауыш — етістік — толықтауыш."
+        "explanationKk": "Ағылшын тілінде тәртіп SVO: бастауыш - етістік - толықтауыш."
       },
       {
         "id": "food-5",
@@ -1792,7 +1792,7 @@
           "eat"
         ],
         "answer": "eat",
-        "explanationKk": "Ағылшын сөйлемінде тәртіп: мен — жеймін — алма (I eat an apple). Етістік алма сөзінен бұрын тұрады."
+        "explanationKk": "Ағылшын сөйлемінде тәртіп: мен - жеймін - алма (I eat an apple). Етістік алма сөзінен бұрын тұрады."
       },
       {
         "id": "food-6",
@@ -1808,9 +1808,9 @@
       }
     ],
     "tips": [
-      "Қазақ тілінде «Мен алма жеймін» (SOV: бастауыш — толықтауыш — баяндауыш). Ағылшынша — «I eat an apple» (SVO): етістік толықтауыштан бұрын тұрады.",
+      "Қазақ тілінде «Мен алма жеймін» (SOV: бастауыш - толықтауыш - баяндауыш). Ағылшынша - «I eat an apple» (SVO): етістік толықтауыштан бұрын тұрады.",
       "Саналмайтын заттар (milk, water, bread, rice) алдында «a» қойылмайды және «-s» жалғанбайды: «some water», «a glass of water».",
-      "«I like» — маған ұнайды: «I like tea». «He likes tea» — үшінші жақта етістікке «-s» қосылады."
+      "«I like» - маған ұнайды: «I like tea». «He likes tea» - үшінші жақта етістікке «-s» қосылады."
     ]
   },
   {
@@ -1978,7 +1978,7 @@
           "tooths"
         ],
         "answer": "teeth",
-        "explanationKk": "«Tooth» сөзінің көпше түрі — «teeth» (ерекше түр)."
+        "explanationKk": "«Tooth» сөзінің көпше түрі - «teeth» (ерекше түр)."
       },
       {
         "id": "body-6",
@@ -1994,8 +1994,8 @@
       }
     ],
     "tips": [
-      "Ағылшын тілінде «hand» — білекке дейінгі қол, «arm» — иықтан білекке дейінгі бөлік. Қазақ тілінде екеуін де «қол» дейміз.",
-      "Ерекше көпше: «foot — feet», «tooth — teeth». Оларға «-s» қосылмайды.",
+      "Ағылшын тілінде «hand» - білекке дейінгі қол, «arm» - иықтан білекке дейінгі бөлік. Қазақ тілінде екеуін де «қол» дейміз.",
+      "Ерекше көпше: «foot - feet», «tooth - teeth». Оларға «-s» қосылмайды.",
       "Дене мүшесінің алдында «my / your / his / her» қолданамыз: «My head hurts», «the head» емес."
     ]
   },
@@ -2182,7 +2182,7 @@
     "tips": [
       "Ағылшын тілінде апта күндері мен айлардың аттары әрқашан бас әріппен жазылады: «Monday», «March».",
       "Күннің алдына «on» қосамыз: «on Monday». Айдың алдына «in»: «in March». Қазақ тілінде мұны септік жалғауы атқарады («дүйсенбі күні»), ал ағылшынша жеке сөз керек.",
-      "«Was» — «is»-тің өткен шағы: «Yesterday was Sunday»."
+      "«Was» - «is»-тің өткен шағы: «Yesterday was Sunday»."
     ]
   },
   {
@@ -2337,7 +2337,7 @@
           "7:30"
         ],
         "answer": "8:30",
-        "explanationKk": "«Half past eight» — сегізден жарым сағат өткен, яғни 8:30."
+        "explanationKk": "«Half past eight» - сегізден жарым сағат өткен, яғни 8:30."
       },
       {
         "id": "time-clock-5",
@@ -2366,9 +2366,9 @@
       }
     ],
     "tips": [
-      "Қазақша «Сағат неше?», ағылшынша «What time is it?» — жауап: «It is five o'clock». Бұл жерде де «it is» міндетті.",
-      "Нақты сағаттың алдына «at» қоямыз: «at seven», «at half past two». «Таңертең» — «in the morning», бірақ «түнде» — «at night».",
-      "«Half past eight» — қазақша «сегіз жарым» (8:30). «Quarter past» — он бес минут өткен, «quarter to» — он бес минут қалған."
+      "Қазақша «Сағат неше?», ағылшынша «What time is it?» - жауап: «It is five o'clock». Бұл жерде де «it is» міндетті.",
+      "Нақты сағаттың алдына «at» қоямыз: «at seven», «at half past two». «Таңертең» - «in the morning», бірақ «түнде» - «at night».",
+      "«Half past eight» - қазақша «сегіз жарым» (8:30). «Quarter past» - он бес минут өткен, «quarter to» - он бес минут қалған."
     ]
   },
   {
@@ -2553,9 +2553,9 @@
       }
     ],
     "tips": [
-      "Қазақша етістік соңында тұрады: «Мен мектепке барамын». Ағылшынша: «I go to school» — етістік бастауыштың жанында.",
-      "Үшінші жақта (he, she, it) етістікке «-s» қосамыз: «I go» — «he goes», «I work» — «she works». Бұл қазақ тілінде жоқ ереже, сондықтан жиі ұмытылады.",
-      "«-s» орнына «-es»: go — goes, do — does, watch — watches, study — studies. «Have» — «has»."
+      "Қазақша етістік соңында тұрады: «Мен мектепке барамын». Ағылшынша: «I go to school» - етістік бастауыштың жанында.",
+      "Үшінші жақта (he, she, it) етістікке «-s» қосамыз: «I go» - «he goes», «I work» - «she works». Бұл қазақ тілінде жоқ ереже, сондықтан жиі ұмытылады.",
+      "«-s» орнына «-es»: go - goes, do - does, watch - watches, study - studies. «Have» - «has»."
     ]
   },
   {
@@ -2740,9 +2740,9 @@
       }
     ],
     "tips": [
-      "Қазақша «Бөлмеде диван бар» дейміз. Ағылшынша «There is a sofa in the room» — «there is / there are» құрылымы «бар» дегенді білдіреді.",
-      "«There is» — бір зат үшін, «there are» — екі және одан көп зат үшін: «There are three windows».",
-      "Орын предлогтары: «in» — ішінде (in the room), «on» — үстінде (on the table), «under» — астында, «next to» — қасында. Қазақ тілінде олардың орнына септік жалғауы: «үстелде»."
+      "Қазақша «Бөлмеде диван бар» дейміз. Ағылшынша «There is a sofa in the room» - «there is / there are» құрылымы «бар» дегенді білдіреді.",
+      "«There is» - бір зат үшін, «there are» - екі және одан көп зат үшін: «There are three windows».",
+      "Орын предлогтары: «in» - ішінде (in the room), «on» - үстінде (on the table), «under» - астында, «next to» - қасында. Қазақ тілінде олардың орнына септік жалғауы: «үстелде»."
     ]
   },
   {
@@ -2925,9 +2925,9 @@
       }
     ],
     "tips": [
-      "Қазақ тілінде «Бүгін суық» деп бастауышсыз айтамыз. Ағылшын тілінде бастауыш міндетті: «It is cold today» — «it» ауа райы туралы сөйлемдерде бос бастауыш қызметін атқарады.",
+      "Қазақ тілінде «Бүгін суық» деп бастауышсыз айтамыз. Ағылшын тілінде бастауыш міндетті: «It is cold today» - «it» ауа райы туралы сөйлемдерде бос бастауыш қызметін атқарады.",
       "Жыл мезгілінің алдына «in» қоямыз: «in winter», «in summer».",
-      "Сұрақ: «What is the weather like?» — «Ауа райы қандай?». Жауап: «It is sunny and warm»."
+      "Сұрақ: «What is the weather like?» - «Ауа райы қандай?». Жауап: «It is sunny and warm»."
     ]
   },
   {
@@ -3105,9 +3105,9 @@
       }
     ],
     "tips": [
-      "«Trousers», «shoes», «socks», «glasses» әрқашан көпше түрде тұрады. Қазақша «шалбар» — жекеше, ал ағылшынша «trousers are», «my trousers are black».",
-      "«A pair of» — жұп: «a pair of shoes», «a pair of trousers».",
-      "«Wear» — үстінде киіп жүру (күйі), «put on» — киіп алу (әрекет)."
+      "«Trousers», «shoes», «socks», «glasses» әрқашан көпше түрде тұрады. Қазақша «шалбар» - жекеше, ал ағылшынша «trousers are», «my trousers are black».",
+      "«A pair of» - жұп: «a pair of shoes», «a pair of trousers».",
+      "«Wear» - үстінде киіп жүру (күйі), «put on» - киіп алу (әрекет)."
     ]
   },
   {
@@ -3271,7 +3271,7 @@
           "salad"
         ],
         "answer": "bill",
-        "explanationKk": "«Bill» — төлейтін шот. «Menu» — мәзір."
+        "explanationKk": "«Bill» - төлейтін шот. «Menu» - мәзір."
       },
       {
         "id": "cafe-ordering-6",
@@ -3288,7 +3288,7 @@
     ],
     "tips": [
       "«I want» сәл тікелей естіледі. Кафеде сыпайы түрде «I would like…» (қысқаша «I'd like…») дейміз: «I'd like a tea, please».",
-      "Сұрақта «Would you like…?» — ұсыныс: «Would you like some water?» — жауап: «Yes, please» немесе «No, thank you».",
+      "Сұрақта «Would you like…?» - ұсыныс: «Would you like some water?» - жауап: «Yes, please» немесе «No, thank you».",
       "«Please» сөзін ұмытпа: «Can I have a coffee, please?»"
     ]
   },
@@ -3474,9 +3474,9 @@
       }
     ],
     "tips": [
-      "Қазақша «Ол бойшаң» деп айтамыз. Ағылшынша «He is tall» — «is» қосу міндетті. Бұл жерде «to be» ұмытылмасын.",
+      "Қазақша «Ол бойшаң» деп айтамыз. Ағылшынша «He is tall» - «is» қосу міндетті. Бұл жерде «to be» ұмытылмасын.",
       "Сын есім зат есімнің алдында: «a tall man», «a kind teacher». Артикльді де ұмытпа: «He is a kind man».",
-      "Сыртқы келбетін сұрау: «What does he look like?» — «Ол қандай көрінеді?». «What is he like?» — мінезі қандай екенін сұрайды."
+      "Сыртқы келбетін сұрау: «What does he look like?» - «Ол қандай көрінеді?». «What is he like?» - мінезі қандай екенін сұрайды."
     ]
   },
   {
@@ -3660,7 +3660,7 @@
       }
     ],
     "tips": [
-      "«Can» — істей алу. «Can» сөзінен кейін етістік өзгермейді, «to» қосылмайды: «I can swim», «She can swim» («cans» емес).",
+      "«Can» - істей алу. «Can» сөзінен кейін етістік өзгермейді, «to» қосылмайды: «I can swim», «She can swim» («cans» емес).",
       "«Like + етістік-ing»: «I like playing football». Қазақшада «Мен футбол ойнағанды ұнатамын».",
       "Болымсыз түрі: «I do not like…» немесе «She does not like…». «Does» болғанда етістікке «-s» қосылмайды: «She does not like», «She does not likes» емес."
     ]
@@ -3818,7 +3818,7 @@
           "I play chess on Sunday."
         ],
         "answer": "I play chess on Sunday.",
-        "explanationKk": "Ағылшын тілінде тәртіп: бастауыш — етістік — толықтауыш — уақыт."
+        "explanationKk": "Ағылшын тілінде тәртіп: бастауыш - етістік - толықтауыш - уақыт."
       },
       {
         "id": "hobbies-5",
@@ -3848,7 +3848,7 @@
     ],
     "tips": [
       "Қазақшада «Мен футбол ойнағанды жақсы көремін». Ағылшынша: «I like playing football» немесе «I like to play football». «Like» сөзінен кейін «-ing» немесе «to + етістік» тұрады.",
-      "Ойындарға «play» (play football, play chess), ал музыкалық аспаптарға «play the» (play the guitar) қолданылады. «Dance», «sing», «swim» — өзі жеткілікті.",
+      "Ойындарға «play» (play football, play chess), ал музыкалық аспаптарға «play the» (play the guitar) қолданылады. «Dance», «sing», «swim» - өзі жеткілікті.",
       "Сұрақ: «What do you do in your free time?» Жауап: «I read and play chess.»"
     ]
   },
@@ -3957,7 +3957,7 @@
           "between"
         ],
         "answer": "next",
-        "explanationKk": "«Next to» — тіркес, бөлек айтылмайды."
+        "explanationKk": "«Next to» - тіркес, бөлек айтылмайды."
       },
       {
         "id": "town-places-3",
@@ -4034,8 +4034,8 @@
     ],
     "tips": [
       "Қазақ тілінде орын мен бағытты септік жалғаулары береді: «мектепте» (-те), «мектепке» (-ке). Ағылшын тілінде олардың орнына предлогтар қолданылады: «at school», «to school», «in the park».",
-      "«In» — ішінде (in the park, in the city), «at» — белгілі бір нүктеде (at the bus stop, at school), «to» — бағытқа қарай (go to the market).",
-      "«Next to» — қасында, «opposite» — қарсы жағында, «near» — жақын, «between» — арасында."
+      "«In» - ішінде (in the park, in the city), «at» - белгілі бір нүктеде (at the bus stop, at school), «to» - бағытқа қарай (go to the market).",
+      "«Next to» - қасында, «opposite» - қарсы жағында, «near» - жақын, «between» - арасында."
     ]
   },
   {
@@ -4218,9 +4218,9 @@
       }
     ],
     "tips": [
-      "Сыпайы сұрау: «Excuse me, where is the bank, please?» — «Кешіріңіз, банк қайда?». Қазақша «қайда» сұрағы ағылшынша «where» сөзінен басталады және «is» қосылады.",
-      "«Turn left / right» — бұйрық райы, бастауыш керек емес. Қазақ тілінде де «Солға бұрылыңыз». Етістік тура осылай бастапқы түрінде тұрады.",
-      "«Is it far?» — «Алыс па?». Жауап: «No, it's five minutes on foot.» («Жаяу бес минут»)."
+      "Сыпайы сұрау: «Excuse me, where is the bank, please?» - «Кешіріңіз, банк қайда?». Қазақша «қайда» сұрағы ағылшынша «where» сөзінен басталады және «is» қосылады.",
+      "«Turn left / right» - бұйрық райы, бастауыш керек емес. Қазақ тілінде де «Солға бұрылыңыз». Етістік тура осылай бастапқы түрінде тұрады.",
+      "«Is it far?» - «Алыс па?». Жауап: «No, it's five minutes on foot.» («Жаяу бес минут»)."
     ]
   },
   {
@@ -4395,7 +4395,7 @@
     ],
     "tips": [
       "Қайталау: «I am / you are / he is». Қазақ тілінде «болу» көмекші етістігі жоқ, ағылшын тілінде әрқашан бар.",
-      "Қайталау: «He works», «She goes» — үшінші жақта «-s». Көпше: «cats», «boxes».",
+      "Қайталау: «He works», «She goes» - үшінші жақта «-s». Көпше: «cats», «boxes».",
       "Қайталау: тәртіп SVO («I eat bread»), «a / an / the» артикльдері, «in / on / at» предлогтары."
     ]
   },
@@ -4581,8 +4581,8 @@
     ],
     "tips": [
       "Бағаны сұрау: «How much is this?» (бір зат), «How much are these?» (көп зат). Қазақша «Бұл қанша тұрады?» дегенмен бірдей.",
-      "«How much» — саналмайтын заттарға мен бағаға, «how many» — саналатын заттарға: «How many apples?»",
-      "«This/these» — жақын, «that/those» — алыс. «This shirt», «these shoes»."
+      "«How much» - саналмайтын заттарға мен бағаға, «how many» - саналатын заттарға: «How many apples?»",
+      "«This/these» - жақын, «that/those» - алыс. «This shirt», «these shoes»."
     ]
   },
   {
@@ -4683,7 +4683,7 @@
         "id": "jobs-work-2",
         "type": "fill",
         "prompt": "She is ___ engineer.",
-        "promptKk": "Ол — инженер.",
+        "promptKk": "Ол - инженер.",
         "options": [
           "a",
           "the",
@@ -4738,7 +4738,7 @@
           "Where is your job?"
         ],
         "answer": "What do you do?",
-        "explanationKk": "«What do you do?» — «Не жұмыс істейсің?» дегенді білдіреді."
+        "explanationKk": "«What do you do?» - «Не жұмыс істейсің?» дегенді білдіреді."
       },
       {
         "id": "jobs-work-5",
@@ -4767,8 +4767,8 @@
     ],
     "tips": [
       "Мамандықты айтқанда «a/an» қояды: «I am a doctor», «He is an engineer». Қазақша «Мен дәрігермін» дегенде артикль жоқ, сондықтан оны ұмытпа.",
-      "Жұмыс орнында: «I work in a bank / at a school / for a company». Қазақ тілінде «банкте жұмыс істеймін» — септік жалғауы, ағылшынша — предлог.",
-      "Сұрақ: «What do you do?» немесе «What is your job?» — «Сіз немен айналысасыз?». «Do you do?» деп айтпа."
+      "Жұмыс орнында: «I work in a bank / at a school / for a company». Қазақ тілінде «банкте жұмыс істеймін» - септік жалғауы, ағылшынша - предлог.",
+      "Сұрақ: «What do you do?» немесе «What is your job?» - «Сіз немен айналысасыз?». «Do you do?» деп айтпа."
     ]
   },
   {
@@ -4954,7 +4954,7 @@
     "tips": [
       "Қазір болып жатқан әрекет: «to be» + етістік + -ing. «I am reading», «She is reading», «They are reading». Қазақша «Мен оқып жатырмын» (-ып жатыр) құрылымына ұқсас.",
       "«Am/is/are» міндетті. «I reading» деп айтуға болмайды.",
-      "Емле: write — writing (e түседі), run — running (n екі есе), sit — sitting."
+      "Емле: write - writing (e түседі), run - running (n екі есе), sit - sitting."
     ]
   },
   {
@@ -5062,7 +5062,7 @@
           "cleans"
         ],
         "answer": "cleaned",
-        "explanationKk": "Кеше — өткен шақ, сондықтан «-ed»."
+        "explanationKk": "Кеше - өткен шақ, сондықтан «-ed»."
       },
       {
         "id": "past-regular-3",
@@ -5139,8 +5139,8 @@
       }
     ],
     "tips": [
-      "Өткен шақты жасау үшін ережелі етістікке «-ed» қосамыз: «walk — walked», «play — played». Барлық жақта бірдей: «I walked», «he walked», «they walked». Яғни өткен шақта үшінші жақтағы «-s» жоқ.",
-      "Емле: «-e» мен біткен сөзге тек «-d»: «live — lived». Дауыссызға біткен «-y» → «-ied»: «study — studied».",
+      "Өткен шақты жасау үшін ережелі етістікке «-ed» қосамыз: «walk - walked», «play - played». Барлық жақта бірдей: «I walked», «he walked», «they walked». Яғни өткен шақта үшінші жақтағы «-s» жоқ.",
+      "Емле: «-e» мен біткен сөзге тек «-d»: «live - lived». Дауыссызға біткен «-y» → «-ied»: «study - studied».",
       "Сұрақ пен болымсыз: «did» көмектесіп, етістік бастапқы түрге оралады: «Did you walk?», «I did not walk»."
     ]
   },
@@ -5155,72 +5155,72 @@
     "durationMin": 10,
     "vocabulary": [
       {
-        "en": "Go — went",
+        "en": "Go - went",
         "kk": "Бару",
         "example": "We went to the cinema."
       },
       {
-        "en": "Eat — ate",
+        "en": "Eat - ate",
         "kk": "Жеу",
         "example": "I ate rice for lunch."
       },
       {
-        "en": "See — saw",
+        "en": "See - saw",
         "kk": "Көру",
         "example": "I saw my teacher."
       },
       {
-        "en": "Have — had",
+        "en": "Have - had",
         "kk": "Болу / бар болу",
         "example": "We had a good time."
       },
       {
-        "en": "Buy — bought",
+        "en": "Buy - bought",
         "kk": "Сатып алу",
         "example": "She bought a dress."
       },
       {
-        "en": "Come — came",
+        "en": "Come - came",
         "kk": "Келу",
         "example": "He came home late."
       },
       {
-        "en": "Make — made",
+        "en": "Make - made",
         "kk": "Жасау",
         "example": "Mom made a cake."
       },
       {
-        "en": "Take — took",
+        "en": "Take - took",
         "kk": "Алу",
         "example": "I took a taxi."
       },
       {
-        "en": "Write — wrote",
+        "en": "Write - wrote",
         "kk": "Жазу",
         "example": "He wrote a message."
       },
       {
-        "en": "Drink — drank",
+        "en": "Drink - drank",
         "kk": "Ішу",
         "example": "I drank water."
       },
       {
-        "en": "Give — gave",
+        "en": "Give - gave",
         "kk": "Беру",
         "example": "She gave me a book."
       },
       {
-        "en": "Get — got",
+        "en": "Get - got",
         "kk": "Алу / жету",
         "example": "I got a letter."
       },
       {
-        "en": "Be — was/were",
+        "en": "Be - was/were",
         "kk": "Болу",
         "example": "I was at home."
       },
       {
-        "en": "Sleep — slept",
+        "en": "Sleep - slept",
         "kk": "Ұйықтау",
         "example": "The baby slept well."
       }
@@ -5232,11 +5232,11 @@
         "prompt": "How do you say «Бару» in English?",
         "promptKk": "«Бару» дегенді ағылшынша қалай айтады?",
         "options": [
-          "See — saw",
-          "Go — went",
-          "Eat — ate"
+          "See - saw",
+          "Go - went",
+          "Eat - ate"
         ],
-        "answer": "Go — went"
+        "answer": "Go - went"
       },
       {
         "id": "past-irregular-2",
@@ -5249,7 +5249,7 @@
           "went"
         ],
         "answer": "went",
-        "explanationKk": "«Go» етістігінің өткен шағы — «went»."
+        "explanationKk": "«Go» етістігінің өткен шағы - «went»."
       },
       {
         "id": "past-irregular-3",
@@ -5258,32 +5258,32 @@
         "promptKk": "Сөздерді аудармасымен сәйкестендір",
         "pairs": [
           {
-            "left": "See — saw",
+            "left": "See - saw",
             "right": "Көру"
           },
           {
-            "left": "Have — had",
+            "left": "Have - had",
             "right": "Болу / бар болу"
           },
           {
-            "left": "Buy — bought",
+            "left": "Buy - bought",
             "right": "Сатып алу"
           },
           {
-            "left": "Come — came",
+            "left": "Come - came",
             "right": "Келу"
           },
           {
-            "left": "Make — made",
+            "left": "Make - made",
             "right": "Жасау"
           }
         ],
         "answer": {
-          "See — saw": "Көру",
-          "Have — had": "Болу / бар болу",
-          "Buy — bought": "Сатып алу",
-          "Come — came": "Келу",
-          "Make — made": "Жасау"
+          "See - saw": "Көру",
+          "Have - had": "Болу / бар болу",
+          "Buy - bought": "Сатып алу",
+          "Come - came": "Келу",
+          "Make - made": "Жасау"
         }
       },
       {
@@ -5314,8 +5314,8 @@
       {
         "id": "past-irregular-6",
         "type": "choice",
-        "prompt": "What does «Take — took» mean?",
-        "promptKk": "«Take — took» қазақша не білдіреді?",
+        "prompt": "What does «Take - took» mean?",
+        "promptKk": "«Take - took» қазақша не білдіреді?",
         "options": [
           "Алу",
           "Ішу",
@@ -5325,9 +5325,9 @@
       }
     ],
     "tips": [
-      "Көптеген жиі қолданылатын етістіктердің өткен шағы ерекше: «go — went», «eat — ate». Оларды жаттап алу керек.",
-      "«Was» — «I, he, she, it» үшін, «were» — «you, we, they» үшін: «I was at home», «They were at school».",
-      "Өткен шақта сұрақ/болымсыз «did» арқылы: «I didn't go», «Did you go?» — «went» емес, «go»."
+      "Көптеген жиі қолданылатын етістіктердің өткен шағы ерекше: «go - went», «eat - ate». Оларды жаттап алу керек.",
+      "«Was» - «I, he, she, it» үшін, «were» - «you, we, they» үшін: «I was at home», «They were at school».",
+      "Өткен шақта сұрақ/болымсыз «did» арқылы: «I didn't go», «Did you go?» - «went» емес, «go»."
     ]
   },
   {
@@ -5510,9 +5510,9 @@
       }
     ],
     "tips": [
-      "«Luggage» және «baggage» — саналмайтын зат есім: «my luggage is heavy», «luggages» деп айтпа. «A piece of luggage» немесе «two suitcases» дейміз.",
-      "Сұрақтар: «Where is gate 5?», «What time is the flight?» — қазақша «қайда», «қашан» сұрақтары жасалады, бірақ ағылшынша «is» қосылады.",
-      "Алдағы сапар: «I am flying to London tomorrow» — Present Continuous жақын болашақ үшін қолданылады."
+      "«Luggage» және «baggage» - саналмайтын зат есім: «my luggage is heavy», «luggages» деп айтпа. «A piece of luggage» немесе «two suitcases» дейміз.",
+      "Сұрақтар: «Where is gate 5?», «What time is the flight?» - қазақша «қайда», «қашан» сұрақтары жасалады, бірақ ағылшынша «is» қосылады.",
+      "Алдағы сапар: «I am flying to London tomorrow» - Present Continuous жақын болашақ үшін қолданылады."
     ]
   },
   {
@@ -5671,8 +5671,8 @@
       {
         "id": "hotel-booking-5",
         "type": "fill",
-        "prompt": "Is there free Wi-Fi? — Yes, there ___.",
-        "promptKk": "Тегін Wi-Fi бар ма? — Иә, бар.",
+        "prompt": "Is there free Wi-Fi? - Yes, there ___.",
+        "promptKk": "Тегін Wi-Fi бар ма? - Иә, бар.",
         "options": [
           "are",
           "does",
@@ -5695,9 +5695,9 @@
       }
     ],
     "tips": [
-      "Сыпайы сұрау: «Do you have a room available?» — «Бос бөлмеңіз бар ма?». Қазақ тілінде «бар ма?» — ағылшынша «do you have…?».",
-      "«Stay for three nights» — «for» уақыт ұзақтығын көрсетеді. «At the hotel» — қонақүйде.",
-      "«There is» / «Is there…?»: «Is there a pool?» — «Бассейн бар ма?». Жауап: «Yes, there is» / «No, there isn't»."
+      "Сыпайы сұрау: «Do you have a room available?» - «Бос бөлмеңіз бар ма?». Қазақ тілінде «бар ма?» - ағылшынша «do you have…?».",
+      "«Stay for three nights» - «for» уақыт ұзақтығын көрсетеді. «At the hotel» - қонақүйде.",
+      "«There is» / «Is there…?»: «Is there a pool?» - «Бассейн бар ма?». Жауап: «Yes, there is» / «No, there isn't»."
     ]
   },
   {
@@ -5865,7 +5865,7 @@
           "are"
         ],
         "answer": "should",
-        "explanationKk": "«Should» — кеңес бергенде; кейін етістік бастапқы түрінде тұрады."
+        "explanationKk": "«Should» - кеңес бергенде; кейін етістік бастапқы түрінде тұрады."
       },
       {
         "id": "doctor-health-6",
@@ -5881,8 +5881,8 @@
       }
     ],
     "tips": [
-      "«I have a headache» — «Менің басым ауырады». Қазақша «бас» ауырады, ағылшынша «мен бас ауруына ие боламын» (have a headache). «Have» қолданылады, «to be» емес.",
-      "«My head hurts» (етістік) мен «I have a headache» (зат есім) — екеуі де дұрыс.",
+      "«I have a headache» - «Менің басым ауырады». Қазақша «бас» ауырады, ағылшынша «мен бас ауруына ие боламын» (have a headache). «Have» қолданылады, «to be» емес.",
+      "«My head hurts» (етістік) мен «I have a headache» (зат есім) - екеуі де дұрыс.",
       "Кеңес беру: «You should rest» («демалуың керек»), «You should drink water». «Should» кейін етістік бастапқы түрінде: «should rest»."
     ]
   },
@@ -5991,7 +5991,7 @@
           "say"
         ],
         "answer": "speak",
-        "explanationKk": "«Speak to» — біреумен сөйлесу."
+        "explanationKk": "«Speak to» - біреумен сөйлесу."
       },
       {
         "id": "phone-calls-3",
@@ -6039,7 +6039,7 @@
           "Speaking."
         ],
         "answer": "Speaking.",
-        "explanationKk": "«Speaking» — «мен тыңдап тұрмын, Данамын»."
+        "explanationKk": "«Speaking» - «мен тыңдап тұрмын, Данамын»."
       },
       {
         "id": "phone-calls-5",
@@ -6069,8 +6069,8 @@
     ],
     "tips": [
       "Қоңырауда: «Hello, can I speak to Dana, please?» Жауап: «Speaking» (мен тыңдап тұрмын). Өзіңді «I am Dana» емес, «This is Dana» деп таныстырасың.",
-      "«Will» — болашақ шақ: «I will call you». Кейін етістік бастапқы түрінде, барлық жақта бірдей: «I will», «he will».",
-      "«Hold on» және «Wait a moment» — «күте тұр». «Can you repeat that, please?» — қайталап жіберіңізші."
+      "«Will» - болашақ шақ: «I will call you». Кейін етістік бастапқы түрінде, барлық жақта бірдей: «I will», «he will».",
+      "«Hold on» және «Wait a moment» - «күте тұр». «Can you repeat that, please?» - қайталап жіберіңізші."
     ]
   },
   {
@@ -6254,8 +6254,8 @@
       }
     ],
     "tips": [
-      "«Going to» — алдын ала жоспарланған іс: «I am going to visit my aunt». «Am/is/are» міндетті. Қазақша «барамын» деген «бармақпын» (жоспар) мағынасына ұқсайды.",
-      "«Will» — сол сәтте шешілген іс немесе болжам: «I think it will rain». Кейін етістік бастапқы түрінде: «he will go», «he will goes» емес.",
+      "«Going to» - алдын ала жоспарланған іс: «I am going to visit my aunt». «Am/is/are» міндетті. Қазақша «барамын» деген «бармақпын» (жоспар) мағынасына ұқсайды.",
+      "«Will» - сол сәтте шешілген іс немесе болжам: «I think it will rain». Кейін етістік бастапқы түрінде: «he will go», «he will goes» емес.",
       "Уақыт көрсеткіштері: tomorrow, next week, next year, soon. «Next week» алдында предлог қойылмайды: «next week», «in next week» емес."
     ]
   },
@@ -6412,7 +6412,7 @@
           "My sister is young than me."
         ],
         "answer": "My sister is younger than me.",
-        "explanationKk": "«Young» қысқа сын есім: young — younger."
+        "explanationKk": "«Young» қысқа сын есім: young - younger."
       },
       {
         "id": "comparisons-5",
@@ -6442,8 +6442,8 @@
     ],
     "tips": [
       "Қазақ тілінде салыстыру шығыс септігі арқылы: «Ол менен ұзын». Ағылшынша «than» қолданылады: «He is taller than me».",
-      "Қысқа сын есімге «-er»: tall — taller. Ұзын сын есімге «more»: expensive — more expensive. «More taller» деп айтуға болмайды.",
-      "Ерекше: good — better, bad — worse. Емле: big — bigger, happy — happier."
+      "Қысқа сын есімге «-er»: tall - taller. Ұзын сын есімге «more»: expensive - more expensive. «More taller» деп айтуға болмайды.",
+      "Ерекше: good - better, bad - worse. Емле: big - bigger, happy - happier."
     ]
   },
   {
@@ -6544,7 +6544,7 @@
         "id": "superlatives-2",
         "type": "fill",
         "prompt": "Everest is ___ highest mountain in the world.",
-        "promptKk": "Эверест — әлемдегі ең биік тау.",
+        "promptKk": "Эверест - әлемдегі ең биік тау.",
         "options": [
           "an",
           "the",
@@ -6605,14 +6605,14 @@
         "id": "superlatives-5",
         "type": "fill",
         "prompt": "She is the ___ student in our class.",
-        "promptKk": "Ол — сыныптағы ең жақсы оқушы.",
+        "promptKk": "Ол - сыныптағы ең жақсы оқушы.",
         "options": [
           "best",
           "better",
           "good"
         ],
         "answer": "best",
-        "explanationKk": "«Good» — «better» — «the best»."
+        "explanationKk": "«Good» - «better» - «the best»."
       },
       {
         "id": "superlatives-6",
@@ -6629,7 +6629,7 @@
     ],
     "tips": [
       "«Ең» дегенді қазақша сын есімнің алдына қосамыз. Ағылшынша «the + сын есім + -est»: «the tallest». «The» міндетті.",
-      "Ұзын сын есімге «the most»: «the most beautiful». Ерекше: good — the best, bad — the worst.",
+      "Ұзын сын есімге «the most»: «the most beautiful». Ерекше: good - the best, bad - the worst.",
       "«In» + орын, «of» + топ: «the biggest city in Kazakhstan», «the best of all»."
     ]
   },
@@ -6738,7 +6738,7 @@
           "Are"
         ],
         "answer": "Could",
-        "explanationKk": "«Could you…?» — сыпайы өтініш."
+        "explanationKk": "«Could you…?» - сыпайы өтініш."
       },
       {
         "id": "polite-requests-3",
@@ -6798,7 +6798,7 @@
           "like"
         ],
         "answer": "like",
-        "explanationKk": "«Would you like…?» — ұсыныс."
+        "explanationKk": "«Would you like…?» - ұсыныс."
       },
       {
         "id": "polite-requests-6",
@@ -6814,9 +6814,9 @@
       }
     ],
     "tips": [
-      "«Can I…?» — рұқсат сұрау, «Could you…?» — сыпайырақ өтініш. Қазақша «…ма едіңіз?» сияқты.",
+      "«Can I…?» - рұқсат сұрау, «Could you…?» - сыпайырақ өтініш. Қазақша «…ма едіңіз?» сияқты.",
       "Бұл құрылымдардан кейін етістік бастапқы түрінде тұрады: «Can I sit», «Could you help». «To» қосылмайды.",
-      "«Let's» — бірге істейік деген ұсыныс: «Let's go!». Қысқасы «let us»."
+      "«Let's» - бірге істейік деген ұсыныс: «Let's go!». Қысқасы «let us»."
     ]
   },
   {
@@ -6924,7 +6924,7 @@
           "many"
         ],
         "answer": "many",
-        "explanationKk": "Алма — саналады, сондықтан «many»."
+        "explanationKk": "Алма - саналады, сондықтан «many»."
       },
       {
         "id": "quantities-3",
@@ -7001,8 +7001,8 @@
       }
     ],
     "tips": [
-      "Ағылшын тілінде зат есім саналатын (apple — apples) және саналмайтын (water, bread, money) болып бөлінеді. Қазақ тілінде мұндай бөліну жоқ.",
-      "«Many» — саналатынға: «many apples». «Much» — саналмайтынға: «much water». Сұрақ: «How many apples?», «How much water?»",
+      "Ағылшын тілінде зат есім саналатын (apple - apples) және саналмайтын (water, bread, money) болып бөлінеді. Қазақ тілінде мұндай бөліну жоқ.",
+      "«Many» - саналатынға: «many apples». «Much» - саналмайтынға: «much water». Сұрақ: «How many apples?», «How much water?»",
       "Сұрақта және болымсызда «any»: «Do you have any milk?», «I don't have any money». Бекітуде «some»: «I have some milk»."
     ]
   },
@@ -7364,7 +7364,7 @@
     "tips": [
       "Қайталау: «to be» (I am, he is), «he works» (-s), көпше (-s), артикльдер (a/an/the), предлогтар (in/on/at).",
       "Қайталау: өткен шақ (-ed, went), болашақ (will, going to), салыстыру (-er, more, the -est).",
-      "Қайталау: сөйлем тәртібі — SVO («I eat bread»), «did» болса етістік бастапқы түрінде."
+      "Қайталау: сөйлем тәртібі - SVO («I eat bread»), «did» болса етістік бастапқы түрінде."
     ]
   }
 ]

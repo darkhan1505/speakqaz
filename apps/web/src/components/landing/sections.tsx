@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, Check, Flame, Languages, Mic, Sparkles, Target, TrendingUp, Users } from "lucide-react";
+import { ArrowRight, Check, Flame, Languages, Mic, Sparkles, Target, Users } from "lucide-react";
 import { useI18n } from "@/i18n";
 import { cn } from "@/lib/utils";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -105,18 +105,18 @@ export function Steps() {
   const { t, dict } = useI18n();
   const items = dict.landing.steps.items as Item[];
   return (
-    <section id="how" className="px-5 py-8">
+    <section id="how" className="px-5 py-8 lg:py-14">
       <Reveal>
         <p className={eyebrow}>{t("landing.steps.eyebrow")}</p>
         <h2 className={h2}>{t("landing.steps.title")}</h2>
       </Reveal>
-      <ol className="relative mt-6 space-y-5">
-        <span className="absolute bottom-6 left-[17px] top-6 w-0.5 bg-border" aria-hidden="true" />
+      <ol className="relative mt-6 space-y-5 lg:grid lg:grid-cols-3 lg:gap-5 lg:space-y-0">
+        <span className="absolute bottom-6 left-[17px] top-6 w-0.5 bg-border lg:hidden" aria-hidden="true" />
         {items.map((it, i) => (
           <Reveal key={it.title} delay={i * 0.06}>
-            <li className="relative flex gap-4">
+            <li className="relative flex gap-4 lg:h-full lg:flex-col lg:gap-3">
               <span className="relative z-10 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-accent text-[15px] font-black text-accent-foreground ring-4 ring-background">{i + 1}</span>
-              <div className="card-soft flex-1 rounded-2xl p-4">
+              <div className="card-soft flex-1 rounded-2xl p-4 lg:p-6">
                 <h3 className="text-[17px] font-black">{it.title}</h3>
                 <p className="mt-1 text-[15px] font-semibold leading-relaxed text-muted-foreground">{it.text}</p>
               </div>
@@ -128,18 +128,18 @@ export function Steps() {
   );
 }
 
-const featureIcons = [Mic, Languages, Target, TrendingUp, Flame, Users];
+const featureIcons = [Mic, Languages, Target, Flame, Users];
 const featureTints = ["bg-primary-soft text-primary", "bg-accent/25 text-accent-foreground", "bg-sky text-[hsl(200_80%_28%)]", "bg-fox/15 text-fox", "bg-accent/25 text-accent-foreground", "bg-primary-soft text-primary"];
 export function Features() {
   const { t, dict } = useI18n();
   const items = dict.landing.features.items as Item[];
   return (
-    <section id="features" className="px-5 py-8">
+    <section id="features" className="px-5 py-8 lg:py-14">
       <Reveal>
         <p className={eyebrow}>{t("landing.features.eyebrow")}</p>
         <h2 className={h2}>{t("landing.features.title")}</h2>
       </Reveal>
-      <div className="mt-6 grid grid-cols-2 gap-3">
+      <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-5">
         {items.map((it, i) => {
           const Icon = featureIcons[i % featureIcons.length];
           return (
@@ -157,32 +157,71 @@ export function Features() {
   );
 }
 
+/** Куда ведёт «Бізбен байланысу». Задаётся через NEXT_PUBLIC_CONTACT_EMAIL при сборке. */
+const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
+const contactHref = CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}?subject=SpeakQaz` : "/auth";
+
+type OrgPlan = { name: string; price: string; hint: string; sub: string; who: string; features: string[] };
+
 export function Pricing() {
   const { t, dict } = useI18n();
   const p = dict.landing.pricing;
-  const plans = [
-    { ...p.free, dark: false, badge: false },
-    { ...p.pro, dark: true, badge: true },
+  const orgs: (OrgPlan & { badge: boolean })[] = [
+    { ...(p.group as OrgPlan), badge: true },
+    { ...(p.region as OrgPlan), badge: false },
   ];
+  const personal = p.personal as { name: string; options: { period: string; price: string; save: string }[]; hint: string; features: string[] };
+  const featureList = (items: string[], dark: boolean) => (
+    <ul className="mt-4 space-y-2">
+      {items.map((f) => <li key={f} className="flex items-start gap-2 text-[15px] font-bold"><Check className={cn("mt-0.5 h-4 w-4 shrink-0", dark ? "text-accent" : "text-primary")} strokeWidth={3.5} /> {f}</li>)}
+    </ul>
+  );
   return (
-    <section id="pricing" className="px-5 py-8">
+    <section id="pricing" className="px-5 py-8 lg:py-14">
       <Reveal>
         <p className={eyebrow}>{t("landing.pricing.eyebrow")}</p>
         <h2 className={h2}>{t("landing.pricing.title")}</h2>
       </Reveal>
-      <div className="mt-6 space-y-3">
-        {plans.map((pl) => (
+      <Reveal>
+        <div className="card-ink mt-5 flex flex-col items-start gap-4 rounded-3xl p-5 lg:flex-row lg:items-center lg:justify-between lg:p-7">
+          <p className="text-[20px] font-black leading-snug text-balance lg:max-w-[640px] lg:text-[26px]">{t("landing.pricing.pilot")}</p>
+          <Link href="/auth" className={cn(bigButtonClass("ink"), "h-[52px] w-full text-[16px] lg:w-auto lg:min-w-[220px] lg:px-8")}>{t("landing.pricing.pilotCta")}</Link>
+        </div>
+      </Reveal>
+      <div className="mt-5 space-y-3 lg:grid lg:grid-cols-3 lg:gap-5 lg:space-y-0">
+        <Reveal>
+          <div className="card-soft h-full rounded-3xl p-5">
+            <h3 className="text-[20px] font-black">{personal.name}</h3>
+            <ul className="mt-3 divide-y divide-border">
+              {personal.options.map((o) => (
+                <li key={o.period} className="flex items-center justify-between gap-3 py-2.5">
+                  <span className="text-[15px] font-bold text-muted-foreground">{o.period}</span>
+                  <span className="text-right">
+                    <span className="block text-[22px] font-black leading-none">{o.price}</span>
+                    {o.save && <span className="mt-1 inline-block rounded-full bg-accent px-2 py-0.5 text-[11px] font-bold text-accent-foreground">{o.save}</span>}
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 rounded-xl bg-primary-soft px-3 py-2 text-[13.5px] font-bold text-primary">{personal.hint}</p>
+            {featureList(personal.features, false)}
+            <Link href="/auth" className={cn(bigButtonClass("dark"), "mt-5 h-[52px] text-[16px]")}>{t("landing.pricing.pilotCta")}</Link>
+          </div>
+        </Reveal>
+        {orgs.map((pl) => (
           <Reveal key={pl.name}>
-            <div className={cn("rounded-3xl p-5", pl.dark ? "card-ink" : "card-soft")}>
+            <div className={cn("flex h-full flex-col rounded-3xl p-5", pl.badge ? "card-ink" : "card-soft")}>
               <div className="flex items-start justify-between">
                 <h3 className="text-[20px] font-black">{pl.name}</h3>
                 {pl.badge && <span className="rounded-full bg-accent px-2.5 py-1 text-[11px] font-bold text-accent-foreground">{p.popular}</span>}
               </div>
-              <p className="mt-2 text-[34px] font-black leading-none">{pl.price} <span className="text-[13px] font-medium opacity-80">{pl.hint}</span></p>
-              <ul className="mt-4 space-y-2">
-                {pl.features.map((f) => <li key={f} className="flex items-start gap-2 text-[15px] font-bold"><Check className={cn("mt-0.5 h-4 w-4 shrink-0", pl.dark ? "text-accent" : "text-primary")} strokeWidth={3.5} /> {f}</li>)}
-              </ul>
-              <Link href="/auth" className={cn(bigButtonClass(pl.dark ? "ink" : "dark"), "mt-5 h-[52px] text-[16px]")}>{pl.cta}</Link>
+              <p className="mt-2 text-[34px] font-black leading-none">{pl.price}</p>
+              <p className="mt-1.5 text-[14px] font-bold opacity-80">{pl.hint}</p>
+              {pl.sub && <p className="mt-1 text-[14px] font-black text-accent">{pl.sub}</p>}
+              <p className="mt-4 text-[12px] font-extrabold uppercase tracking-wide opacity-70">{p.forWho}</p>
+              <p className="mt-1 text-[15px] font-bold leading-snug">{pl.who}</p>
+              {featureList(pl.features, pl.badge)}
+              <div className="mt-auto pt-5"><a href={contactHref} className={cn(bigButtonClass(pl.badge ? "light" : "dark"), "h-[52px] text-[16px]")}>{p.contact}</a></div>
             </div>
           </Reveal>
         ))}
@@ -190,12 +229,11 @@ export function Pricing() {
     </section>
   );
 }
-
 export function Faq() {
   const { t, dict } = useI18n();
   const items = dict.landing.faq.items as { q: string; a: string }[];
   return (
-    <section id="faq" className="px-5 py-8">
+    <section id="faq" className="px-5 py-8 lg:mx-auto lg:max-w-[820px] lg:py-14">
       <p className={eyebrow}>{t("landing.faq.eyebrow")}</p>
       <h2 className={h2}>{t("landing.faq.title")}</h2>
       <Accordion type="single" collapsible className="card-soft mt-5 rounded-2xl px-4">

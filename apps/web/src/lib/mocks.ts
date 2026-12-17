@@ -33,15 +33,15 @@ const details: Record<number, LessonDetail> = {
   1: {
     id: 1, title: "Greetings", titleKk: "Сәлемдесу", topic: "greetings", level: "A1", durationMin: 8,
     vocabulary: [
-      v("Hello", "Сәлем", "Привет", "👋", "/həˈləʊ/"), v("My name is", "Менің атым —", "Меня зовут —", "🙋", "/maɪ neɪm ɪz/"),
+      v("Hello", "Сәлем", "Привет", "👋", "/həˈləʊ/"), v("My name is", "Менің атым -", "Меня зовут -", "🙋", "/maɪ neɪm ɪz/"),
       v("Good morning", "Қайырлы таң", "Доброе утро", "🌅", "/ɡʊd ˈmɔːnɪŋ/"), v("Goodbye", "Сау бол", "Пока", "👋", "/ɡʊdˈbaɪ/"),
       v("Thank you", "Рақмет", "Спасибо", "🙏", "/ˈθæŋk juː/"), v("Nice to meet you", "Танысқаныма қуаныштымын", "Приятно познакомиться", "🤝", "/naɪs tə miːt juː/"),
     ],
     exercises: [
-      { id: "1-1", type: "choice", prompt: "How do you say «Сәлем» in English?", promptKk: "«Сәлем» дегенді ағылшынша қалай айтады?", options: ["Hello", "Goodbye", "Thank you"], answer: "Hello", explanationKk: "«Hello» — кез келген адаммен амандасқанда қолданылады." },
-      { id: "1-2", type: "fill", prompt: "___ name is Aruzhan.", promptKk: "Бос орынға дұрыс сөзді қой", options: ["My", "I", "Me"], answer: "My", explanationKk: "«My» — менің дегенді білдіретін тәуелдік сөз." },
+      { id: "1-1", type: "choice", prompt: "How do you say «Сәлем» in English?", promptKk: "«Сәлем» дегенді ағылшынша қалай айтады?", options: ["Hello", "Goodbye", "Thank you"], answer: "Hello", explanationKk: "«Hello» - кез келген адаммен амандасқанда қолданылады." },
+      { id: "1-2", type: "fill", prompt: "___ name is Aruzhan.", promptKk: "Бос орынға дұрыс сөзді қой", options: ["My", "I", "Me"], answer: "My", explanationKk: "«My» - менің дегенді білдіретін тәуелдік сөз." },
       { id: "1-3", type: "match", prompt: "Match the words", promptKk: "Сөздерді аудармасымен сәйкестендір", pairs: [{ left: "Hello", right: "Сәлем" }, { left: "Goodbye", right: "Сау бол" }, { left: "Thank you", right: "Рақмет" }, { left: "Good morning", right: "Қайырлы таң" }] },
-      { id: "1-4", type: "choice", prompt: "What do you say to a friend when you leave?", promptKk: "Досыңмен қоштасқанда не дейсің?", options: ["Good morning", "Goodbye", "My name is"], answer: "Goodbye", explanationKk: "«Goodbye» — қоштасу кезінде айтылады." },
+      { id: "1-4", type: "choice", prompt: "What do you say to a friend when you leave?", promptKk: "Досыңмен қоштасқанда не дейсің?", options: ["Good morning", "Goodbye", "My name is"], answer: "Goodbye", explanationKk: "«Goodbye» - қоштасу кезінде айтылады." },
     ],
   },
   2: {
@@ -51,7 +51,7 @@ const details: Record<number, LessonDetail> = {
       v("Brother", "Аға / іні", "Брат", "👦", "/ˈbrʌðə/"), v("Grandmother", "Әже", "Бабушка", "👵", "/ˈɡrænmʌðə/"), v("Family", "Отбасы", "Семья", "👨‍👩‍👧", "/ˈfæməli/"),
     ],
     exercises: [
-      { id: "2-1", type: "choice", prompt: "How do you say «Әже» in English?", promptKk: "«Әже» дегенді ағылшынша қалай айтады?", options: ["Grandmother", "Mother", "Sister"], answer: "Grandmother", explanationKk: "«Grandmother» — әже. «Grand» қосымшасы үлкен буынды білдіреді." },
+      { id: "2-1", type: "choice", prompt: "How do you say «Әже» in English?", promptKk: "«Әже» дегенді ағылшынша қалай айтады?", options: ["Grandmother", "Mother", "Sister"], answer: "Grandmother", explanationKk: "«Grandmother» - әже. «Grand» қосымшасы үлкен буынды білдіреді." },
       { id: "2-2", type: "fill", prompt: "This is my ___. She is my mother.", promptKk: "Бос орынға дұрыс сөзді қой", options: ["family", "father", "brother"], answer: "family", explanationKk: "Сөйлемде отбасы туралы айтылып тұр, сондықтан «family» сәйкес келеді." },
       { id: "2-3", type: "match", prompt: "Match the family members", promptKk: "Отбасы мүшелерін сәйкестендір", pairs: [{ left: "Father", right: "Әке" }, { left: "Sister", right: "Әпке" }, { left: "Brother", right: "Аға" }, { left: "Mother", right: "Ана" }] },
       { id: "2-4", type: "choice", prompt: "How do you say «Менің отбасым үлкен»?", promptKk: "«Менің отбасым үлкен» қалай айтылады?", options: ["My family is big.", "My family big.", "I family is big."], answer: "My family is big.", explanationKk: "Ағылшынша сөйлемде «is» етістігі міндетті түрде керек." },
@@ -64,8 +64,8 @@ const details: Record<number, LessonDetail> = {
       v("Yellow", "Сары", "Жёлтый", "🟡", "/ˈjeləʊ/"), v("White", "Ақ", "Белый", "⚪", "/waɪt/"), v("Black", "Қара", "Чёрный", "⚫", "/blæk/"),
     ],
     exercises: [
-      { id: "3-1", type: "choice", prompt: "What colour is a banana?", promptKk: "Банан қандай түсті?", options: ["Yellow", "Blue", "Black"], answer: "Yellow", explanationKk: "Банан сары — banana is yellow." },
-      { id: "3-2", type: "fill", prompt: "The apple is ___.", promptKk: "Алма қызыл. Бос орынды толтыр", options: ["red", "green", "white"], answer: "red", explanationKk: "Қызыл — red." },
+      { id: "3-1", type: "choice", prompt: "What colour is a banana?", promptKk: "Банан қандай түсті?", options: ["Yellow", "Blue", "Black"], answer: "Yellow", explanationKk: "Банан сары - banana is yellow." },
+      { id: "3-2", type: "fill", prompt: "The apple is ___.", promptKk: "Алма қызыл. Бос орынды толтыр", options: ["red", "green", "white"], answer: "red", explanationKk: "Қызыл - red." },
       { id: "3-3", type: "match", prompt: "Match the colours", promptKk: "Түстерді сәйкестендір", pairs: [{ left: "Green", right: "Жасыл" }, { left: "White", right: "Ақ" }, { left: "Black", right: "Қара" }, { left: "Blue", right: "Көк" }] },
     ],
   },
@@ -76,8 +76,8 @@ const details: Record<number, LessonDetail> = {
       v("Bag", "Сөмке", "Рюкзак", "🎒", "/bæɡ/"), v("Notebook", "Дәптер", "Тетрадь", "📓", "/ˈnəʊtbʊk/"), v("Ruler", "Сызғыш", "Линейка", "📏", "/ˈruːlə/"),
     ],
     exercises: [
-      { id: "4-1", type: "choice", prompt: "How do you say «Дәптер» in English?", promptKk: "«Дәптер» дегенді ағылшынша қалай айтады?", options: ["Notebook", "Book", "Bag"], answer: "Notebook", explanationKk: "«Notebook» — дәптер, ал «book» — кітап." },
-      { id: "4-2", type: "fill", prompt: "I have a ___ in my bag.", promptKk: "Сөмкеде қарындаш бар", options: ["pencil", "book", "ruler"], answer: "pencil", explanationKk: "«Pencil» — қарындаш." },
+      { id: "4-1", type: "choice", prompt: "How do you say «Дәптер» in English?", promptKk: "«Дәптер» дегенді ағылшынша қалай айтады?", options: ["Notebook", "Book", "Bag"], answer: "Notebook", explanationKk: "«Notebook» - дәптер, ал «book» - кітап." },
+      { id: "4-2", type: "fill", prompt: "I have a ___ in my bag.", promptKk: "Сөмкеде қарындаш бар", options: ["pencil", "book", "ruler"], answer: "pencil", explanationKk: "«Pencil» - қарындаш." },
       { id: "4-3", type: "match", prompt: "Match the school things", promptKk: "Мектеп заттарын сәйкестендір", pairs: [{ left: "Book", right: "Кітап" }, { left: "Pen", right: "Қалам" }, { left: "Bag", right: "Сөмке" }, { left: "Ruler", right: "Сызғыш" }] },
       { id: "4-4", type: "choice", prompt: "What do you say when the teacher comes in?", promptKk: "Мұғалім кіргенде не дейсің?", options: ["Good morning, teacher!", "Goodbye, teacher!", "My name is teacher."], answer: "Good morning, teacher!", explanationKk: "Сабақ басында «Good morning» деп амандасады." },
     ],
@@ -285,7 +285,7 @@ export async function mockRequest<T>(method: Method, path: string, body?: unknow
     s.spoken += 1;
     s.minutesToday += 1;
     save();
-    const res: TutorReply = { reply, correction, pronunciationTips: sess.turns === 1 ? ["Айтылуы: water — /ˈwɔːtə/"] : null };
+    const res: TutorReply = { reply, correction, pronunciationTips: sess.turns === 1 ? ["Айтылуы: water - /ˈwɔːtə/"] : null };
     return ok(res);
   }
   if (method === "POST" && path === "/tutor/pronunciation") {
@@ -306,7 +306,7 @@ export async function mockRequest<T>(method: Method, path: string, body?: unknow
       minutesSpoken: weekly().reduce((a, d) => a + d.minutes, 0), sessions: s.sessions, topics: s.topics,
       mistakesTop: Object.entries(s.mistakes).sort((a, z) => z[1] - a[1]).slice(0, 3).map(([text, count]) => ({ text, count })),
       xp: weekly().reduce((a, d) => a + d.xp, 0), streak: s.user.streak,
-      summaryKk: `${s.user.name} осы аптада ${s.sessions} рет AI тәлімгермен сөйлесті. Ең жиі қате — етістіктің қолданылуы, бірақ әр әңгімеде нәтиже жақсарып келеді.`,
+      summaryKk: `${s.user.name} осы аптада ${s.sessions} рет AI тәлімгермен сөйлесті. Ең жиі қате - етістіктің қолданылуы, бірақ әр әңгімеде нәтиже жақсарып келеді.`,
     };
     return ok(res);
   }

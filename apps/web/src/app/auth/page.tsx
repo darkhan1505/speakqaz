@@ -59,17 +59,17 @@ function AuthForm() {
   }
 
   return (
-    <div className="flex min-h-dvh flex-col pb-[max(1.5rem,env(safe-area-inset-bottom))]">
-      <div className="card-ink relative overflow-hidden rounded-b-[36px] px-5 pb-8 pt-safe">
+    <div data-desktop-shell className="flex min-h-dvh flex-col pb-[max(1.5rem,env(safe-area-inset-bottom))] lg:grid lg:grid-cols-2 lg:pb-0">
+      <div className="card-ink relative overflow-hidden rounded-b-[36px] px-5 pb-8 pt-safe lg:rounded-none lg:px-16 lg:pb-16 lg:pt-10">
         <div className="-ml-2 flex h-14 items-center gap-1">
           <Link href="/" aria-label={t("auth.backHome")} className="grid h-11 w-11 place-items-center rounded-full active:bg-white/10"><ArrowLeft className="h-5 w-5" /></Link>
           <Wordmark tone="invert" />
         </div>
-        <AidosHead mood="happy" className="absolute right-3 top-14 h-[98px] w-[92px] rotate-6 drop-shadow-[0_8px_14px_rgba(0,0,0,0.3)]" />
-        <h1 className="mt-4 max-w-[240px] text-[30px] font-black leading-tight tracking-tight">{t("auth.title")}</h1>
-        <p className="mt-2 max-w-[260px] text-[15px] font-semibold text-ink-foreground/80">{t("auth.subtitle")}</p>
+        <AidosHead mood="happy" className="absolute right-3 top-14 h-[98px] w-[92px] rotate-6 lg:right-16 lg:top-1/3 lg:h-[240px] lg:w-[224px] drop-shadow-[0_8px_14px_rgba(0,0,0,0.3)]" />
+        <h1 className="mt-4 max-w-[240px] text-[30px] font-black leading-tight tracking-tight lg:mt-24 lg:max-w-[420px] lg:text-[52px]">{t("auth.title")}</h1>
+        <p className="mt-2 max-w-[260px] text-[15px] font-semibold text-ink-foreground/80 lg:mt-4 lg:max-w-[380px] lg:text-[19px]">{t("auth.subtitle")}</p>
       </div>
-      <div className="flex flex-1 flex-col px-5 pt-6">
+      <div className="flex flex-1 flex-col px-5 pt-6 lg:mx-auto lg:w-full lg:max-w-[440px] lg:justify-center lg:px-0 lg:pt-0">
         <div className="flex rounded-[20px] bg-secondary p-1.5" role="tablist">
           {(["login", "signup"] as const).map((m) => (
             <button key={m} type="button" role="tab" aria-selected={mode === m} onClick={() => { setMode(m); setError(""); }}

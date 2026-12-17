@@ -70,8 +70,8 @@ export default function CertificatePage() {
         )}
       </div>
       {earned && (
-        <div className="fixed inset-x-0 bottom-0 z-40 flex justify-center print:hidden">
-          <div className="w-full max-w-[480px] bg-gradient-to-t from-background via-background/95 to-transparent px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6">
+        <div className="fixed inset-x-0 bottom-0 z-40 flex justify-center lg:pl-64 print:hidden">
+          <div className="w-full max-w-[480px] lg:max-w-[820px] bg-gradient-to-t from-background via-background/95 to-transparent px-5 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6">
             <BigButton onClick={() => window.print()}><Printer className="h-5 w-5" /> Басып шығару</BigButton>
           </div>
         </div>

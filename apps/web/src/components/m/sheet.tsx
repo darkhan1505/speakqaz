@@ -22,7 +22,7 @@ export function Sheet({
   return (
     <AnimatePresence>
       {open && (
-        <div className="fixed inset-0 z-50 flex justify-center">
+        <div className="fixed inset-0 z-50 flex justify-center lg:items-center">
           <motion.div
             className="absolute inset-0 bg-black/40"
             initial={{ opacity: 0 }}
@@ -30,7 +30,7 @@ export function Sheet({
             exit={{ opacity: 0 }}
             onClick={dismissible ? onClose : undefined}
           />
-          <div className="pointer-events-none relative flex w-full max-w-[480px] items-end">
+          <div className="pointer-events-none relative flex w-full max-w-[480px] items-end lg:max-w-[520px] lg:items-center">
             <motion.div
               role="dialog"
               aria-modal="true"
@@ -40,7 +40,7 @@ export function Sheet({
               exit={{ y: "100%" }}
               transition={{ type: "spring", stiffness: 380, damping: 36 }}
               className={cn(
-                "pointer-events-auto max-h-[85dvh] w-full overflow-y-auto rounded-t-[28px] bg-card px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3 shadow-lift",
+                "pointer-events-auto max-h-[85dvh] w-full overflow-y-auto rounded-t-[28px] bg-card px-5 lg:rounded-[28px] lg:px-7 lg:pb-6 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-3 shadow-lift",
                 className,
               )}
             >

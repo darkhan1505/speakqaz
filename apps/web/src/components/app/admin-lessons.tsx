@@ -151,7 +151,7 @@ export function AdminLessons() {
         <AlertDialogContent className="w-[calc(100%-2.5rem)] max-w-[420px] rounded-3xl">
           <AlertDialogHeader>
             <AlertDialogTitle>{t("admin.deleteConfirm")}</AlertDialogTitle>
-            <AlertDialogDescription>{del ? lessonTitle(del, lang) : ""} — {t("admin.deleteNote")}</AlertDialogDescription>
+            <AlertDialogDescription>{del ? lessonTitle(del, lang) : ""} - {t("admin.deleteNote")}</AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter className="gap-2">
             <AlertDialogCancel className="h-12 rounded-full">{t("admin.cancel")}</AlertDialogCancel>

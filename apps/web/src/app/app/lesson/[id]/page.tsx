@@ -55,9 +55,9 @@ function Complete({ lesson, results, id }: { lesson: LessonDetail; results: bool
   const nextOpen = next && (!next.locked || complete.isSuccess) ? next : null;
 
   const stats = [
-    { icon: Zap, label: t("lesson.earned"), value: complete.data ? (complete.data.queued ? "—" : `+${complete.data.xpGained}`) : "…" },
+    { icon: Zap, label: t("lesson.earned"), value: complete.data ? (complete.data.queued ? "-" : `+${complete.data.xpGained}`) : "…" },
     { icon: Target, label: t("lesson.accuracy"), value: `${accuracy}%` },
-    { icon: Clock, label: t("lesson.timeSpent"), value: `${lesson.durationMin ?? "–"} ${t("common.minutes")}` },
+    { icon: Clock, label: t("lesson.timeSpent"), value: `${lesson.durationMin ?? "-"} ${t("common.minutes")}` },
     { icon: Languages, label: t("lesson.newWords"), value: lesson.vocabulary.length },
   ];
   return (

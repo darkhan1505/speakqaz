@@ -292,7 +292,7 @@ function Match({ exercise, onDone, last }: StepProps) {
 
   const explain = ok
     ? t("lesson.matchDone")
-    : `${t("m.correctPairs")} ${pairs.map((p) => `${p.left} — ${p.right}`).join("; ")}`;
+    : `${t("m.correctPairs")} ${pairs.map((p) => `${p.left} - ${p.right}`).join("; ")}`;
 
   const reset = () => { setConn({}); setSelL(null); setSelR(null); setChecked(false); };
 
@@ -358,7 +358,7 @@ function VocabCard({ item }: { item: VocabItem }) {
       <motion.div
         role="button"
         tabIndex={0}
-        aria-label={`${item.en} — ${item.kk}`}
+        aria-label={`${item.en} - ${item.kk}`}
         onClick={() => { setFlipped((f) => !f); if (!flipped) speak(item.en); }}
         onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") setFlipped((f) => !f); }}
         animate={{ rotateY: flipped ? 180 : 0 }}

@@ -50,7 +50,7 @@ export class ReportsService {
     const summaryKk =
       llm ||
       `${user.name} осы аптада ${minutesSpoken} минут ағылшынша сөйледі, ${sessions} сөйлесу сабағына қатысты және ${xp} XP жинады. ` +
-        `Қатарынан ${user.streak} күн оқып жатыр – бұл керемет! ` +
+        `Қатарынан ${user.streak} күн оқып жатыр - бұл керемет! ` +
         (mistakesTop[0] ? `Келесі аптада мына тақырыпты қайталаңыздар: ${mistakesTop[0].pattern}.` : 'Осылай жалғастыра беріңіздер!');
 
     return { minutesSpoken, sessions, topics, mistakesTop, xp, streak: user.streak, summaryKk };
