@@ -94,7 +94,7 @@ export default function TestPage() {
   const q = list[index];
 
   return (
-    <div className="min-h-dvh">
+    <div className="min-h-dvh narrow-page">
       <SubHeader title={t("test.title")} onBack={() => (phase === "quiz" && index > 0 ? setIndex(index - 1) : router.push("/app/practice"))} />
       {phase === "intro" && (
         <div className="px-5 pb-40 pt-10 text-center">

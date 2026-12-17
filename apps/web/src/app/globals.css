@@ -183,8 +183,8 @@
 }
 /* the landing hero is wider than the phone column on desktop */
 @media (min-width: 1024px) {
-  .phone-frame:has([data-wide-hero]),
-  .phone-frame:has([data-desktop-shell]) { max-width: none; box-shadow: none; }
+  .phone-frame { max-width: none; box-shadow: none; }
+  .narrow-page { max-width: 480px; margin-inline: auto; }
 }
 @utility pt-safe { padding-top: env(safe-area-inset-top); }
 @utility pb-safe { padding-bottom: env(safe-area-inset-bottom); }
