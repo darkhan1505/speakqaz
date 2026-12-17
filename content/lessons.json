@@ -1,0 +1,7370 @@
+[
+  {
+    "id": "alphabet-sounds",
+    "slug": "alphabet-sounds",
+    "title": "The Alphabet and Sounds",
+    "titleKk": "Әліпби және дыбыстар",
+    "topic": "alphabet",
+    "level": "A1",
+    "order": 1,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Alphabet",
+        "kk": "Әліпби",
+        "example": "The English alphabet has 26 letters."
+      },
+      {
+        "en": "Letter",
+        "kk": "Әріп",
+        "example": "A is the first letter."
+      },
+      {
+        "en": "Vowel",
+        "kk": "Дауысты дыбыс",
+        "example": "A, E, I, O and U are vowels."
+      },
+      {
+        "en": "Consonant",
+        "kk": "Дауыссыз дыбыс",
+        "example": "B, C and D are consonants."
+      },
+      {
+        "en": "Sound",
+        "kk": "Дыбыс",
+        "example": "This word has three sounds."
+      },
+      {
+        "en": "Word",
+        "kk": "Сөз",
+        "example": "I know this word."
+      },
+      {
+        "en": "Spell",
+        "kk": "Әріптеп айту",
+        "example": "Can you spell your name?"
+      },
+      {
+        "en": "Repeat",
+        "kk": "Қайталау",
+        "example": "Please repeat the word."
+      },
+      {
+        "en": "Listen",
+        "kk": "Тыңдау",
+        "example": "Listen and repeat."
+      },
+      {
+        "en": "Read",
+        "kk": "Оқу",
+        "example": "I read English every day."
+      },
+      {
+        "en": "Write",
+        "kk": "Жазу",
+        "example": "Write your name here."
+      },
+      {
+        "en": "Please",
+        "kk": "Өтінемін",
+        "example": "Please speak slowly."
+      },
+      {
+        "en": "Again",
+        "kk": "Қайта",
+        "example": "Say it again, please."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "alphabet-sounds-1",
+        "type": "choice",
+        "prompt": "How do you say «Әліпби» in English?",
+        "promptKk": "«Әліпби» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Letter",
+          "Vowel",
+          "Alphabet"
+        ],
+        "answer": "Alphabet"
+      },
+      {
+        "id": "alphabet-sounds-2",
+        "type": "fill",
+        "prompt": "The English alphabet has ___ letters.",
+        "promptKk": "Ағылшын әліпбиінде неше әріп бар?",
+        "options": [
+          "26",
+          "33",
+          "42"
+        ],
+        "answer": "26",
+        "explanationKk": "Ағылшын әліпбиінде 26 әріп бар, ал қазақ әліпбиінде 42."
+      },
+      {
+        "id": "alphabet-sounds-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Letter",
+            "right": "Әріп"
+          },
+          {
+            "left": "Vowel",
+            "right": "Дауысты дыбыс"
+          },
+          {
+            "left": "Consonant",
+            "right": "Дауыссыз дыбыс"
+          },
+          {
+            "left": "Sound",
+            "right": "Дыбыс"
+          },
+          {
+            "left": "Word",
+            "right": "Сөз"
+          }
+        ],
+        "answer": {
+          "Letter": "Әріп",
+          "Vowel": "Дауысты дыбыс",
+          "Consonant": "Дауыссыз дыбыс",
+          "Sound": "Дыбыс",
+          "Word": "Сөз"
+        }
+      },
+      {
+        "id": "alphabet-sounds-4",
+        "type": "choice",
+        "prompt": "The teacher says: «Please spell your name.» What do you do?",
+        "promptKk": "Мұғалім «Please spell your name» деді. Не істейсің?",
+        "options": [
+          "I say goodbye.",
+          "I say the letters of my name one by one.",
+          "I say my age."
+        ],
+        "answer": "I say the letters of my name one by one.",
+        "explanationKk": "«Spell» — сөзді әріппен айту. Мысалы: A-L-I."
+      },
+      {
+        "id": "alphabet-sounds-5",
+        "type": "fill",
+        "prompt": "A, E, I, O, U are ___.",
+        "promptKk": "A, E, I, O, U қандай дыбыстар?",
+        "options": [
+          "consonants",
+          "words",
+          "vowels"
+        ],
+        "answer": "vowels",
+        "explanationKk": "Дауысты дыбыстар — «vowels», дауыссыздар — «consonants»."
+      },
+      {
+        "id": "alphabet-sounds-6",
+        "type": "choice",
+        "prompt": "What does «Spell» mean?",
+        "promptKk": "«Spell» қазақша не білдіреді?",
+        "options": [
+          "Жазу",
+          "Әріптеп айту",
+          "Тыңдау"
+        ],
+        "answer": "Әріптеп айту"
+      }
+    ],
+    "tips": [
+      "Ағылшын әліпбиінде 26 әріп бар, қазақ әліпбиінде — 42. Қазақ тіліндегі ә, ғ, қ, ң, ө, ұ, ү, һ, і сияқты әріптер ағылшын тілінде жоқ.",
+      "Ағылшын тілінде жазылуы мен оқылуы көбіне сәйкес келмейді. Сондықтан жаңа сөзді әрдайым дыбыстап, тыңдап жаттаған жөн.",
+      "«th» дыбыстары (think, this) қазақ тілінде жоқ: тілдің ұшын тістің арасына қойып айтады. «w» дыбысы ерінді дөңгелектеп айтылады (water, we)."
+    ]
+  },
+  {
+    "id": "greetings",
+    "slug": "greetings",
+    "title": "Greetings",
+    "titleKk": "Сәлемдесу",
+    "topic": "greetings",
+    "level": "A1",
+    "order": 2,
+    "durationMin": 8,
+    "videoUrl": "https://www.youtube.com/embed/tVlcKp3bWH8",
+    "vocabulary": [
+      {
+        "en": "Hello",
+        "kk": "Сәлем",
+        "example": "Hello, I am Aruzhan."
+      },
+      {
+        "en": "My name is",
+        "kk": "Менің атым —",
+        "example": "My name is Dana."
+      },
+      {
+        "en": "Good morning",
+        "kk": "Қайырлы таң",
+        "example": "Good morning, teacher!"
+      },
+      {
+        "en": "Goodbye",
+        "kk": "Сау бол",
+        "example": "Goodbye, my friend!"
+      },
+      {
+        "en": "Thank you",
+        "kk": "Рақмет",
+        "example": "Thank you, mom."
+      },
+      {
+        "en": "Nice to meet you",
+        "kk": "Танысқаныма қуаныштымын",
+        "example": "Nice to meet you, Ali."
+      },
+      {
+        "en": "How are you?",
+        "kk": "Қалың қалай?",
+        "example": "Hello, Dana! How are you?"
+      },
+      {
+        "en": "I'm fine",
+        "kk": "Жақсымын",
+        "example": "I'm fine, thank you."
+      },
+      {
+        "en": "Good evening",
+        "kk": "Қайырлы кеш",
+        "example": "Good evening, Mr. Brown."
+      },
+      {
+        "en": "See you later",
+        "kk": "Кейін кездескенше",
+        "example": "Bye! See you later."
+      },
+      {
+        "en": "Please",
+        "kk": "Өтінемін",
+        "example": "Sit down, please."
+      },
+      {
+        "en": "Sorry",
+        "kk": "Кешіріңіз",
+        "example": "Sorry, I am late."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "greetings-1",
+        "type": "choice",
+        "prompt": "How do you say «Менің атым —» in English?",
+        "promptKk": "«Менің атым —» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Thank you",
+          "My name is",
+          "Goodbye"
+        ],
+        "answer": "My name is"
+      },
+      {
+        "id": "greetings-2",
+        "type": "fill",
+        "prompt": "___ name is Aruzhan.",
+        "promptKk": "Бос орынға дұрыс сөзді қой. «My» — менің.",
+        "options": [
+          "I",
+          "Me",
+          "My"
+        ],
+        "answer": "My",
+        "explanationKk": "«My name is…» — «менің атым…». «I name» деп айтуға болмайды."
+      },
+      {
+        "id": "greetings-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Good morning",
+            "right": "Қайырлы таң"
+          },
+          {
+            "left": "Goodbye",
+            "right": "Сау бол"
+          },
+          {
+            "left": "Thank you",
+            "right": "Рақмет"
+          },
+          {
+            "left": "Nice to meet you",
+            "right": "Танысқаныма қуаныштымын"
+          },
+          {
+            "left": "How are you?",
+            "right": "Қалың қалай?"
+          }
+        ],
+        "answer": {
+          "Good morning": "Қайырлы таң",
+          "Goodbye": "Сау бол",
+          "Thank you": "Рақмет",
+          "Nice to meet you": "Танысқаныма қуаныштымын",
+          "How are you?": "Қалың қалай?"
+        }
+      },
+      {
+        "id": "greetings-4",
+        "type": "choice",
+        "prompt": "«How are you?» — what is a good answer?",
+        "promptKk": "«How are you?» деген сұраққа қандай жауап дұрыс?",
+        "options": [
+          "I'm fine, thank you.",
+          "My name is Ali.",
+          "Goodbye."
+        ],
+        "answer": "I'm fine, thank you.",
+        "explanationKk": "«How are you?» — «Қалың қалай?» деген сұрақ. Сондықтан жағдайыңды айтасың."
+      },
+      {
+        "id": "greetings-5",
+        "type": "choice",
+        "prompt": "What do you say to a friend when you leave?",
+        "promptKk": "Досыңмен қоштасқанда не дейсің?",
+        "options": [
+          "My name is",
+          "Good morning",
+          "Goodbye"
+        ],
+        "answer": "Goodbye"
+      },
+      {
+        "id": "greetings-6",
+        "type": "choice",
+        "prompt": "What does «I'm fine» mean?",
+        "promptKk": "«I'm fine» қазақша не білдіреді?",
+        "options": [
+          "Жақсымын",
+          "Өтінемін",
+          "Сәлем"
+        ],
+        "answer": "Жақсымын"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде «Қалың қалай?» дейміз, ал ағылшынша «How are you?» деп жауап береміз: «I'm fine, thank you. And you?»",
+      "«Hello» барлық жағдайда айтуға болады, ал «Hi» — достарға арналған қарапайым сәлем.",
+      "«Good morning» — таңертең, «Good evening» — кешке айтылады. «Good night» тек ұйықтар алдында немесе қоштасқанда айтылады."
+    ]
+  },
+  {
+    "id": "introducing-yourself",
+    "slug": "introducing-yourself",
+    "title": "Introducing Yourself",
+    "titleKk": "Өзіңді таныстыру",
+    "topic": "introductions",
+    "level": "A1",
+    "order": 3,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Name",
+        "kk": "Аты",
+        "example": "My name is Aigerim."
+      },
+      {
+        "en": "Surname",
+        "kk": "Тегі",
+        "example": "My surname is Nurlan."
+      },
+      {
+        "en": "Age",
+        "kk": "Жас",
+        "example": "My age is twenty-five."
+      },
+      {
+        "en": "Years old",
+        "kk": "Жаста",
+        "example": "I am thirty years old."
+      },
+      {
+        "en": "Country",
+        "kk": "Ел",
+        "example": "I am from Kazakhstan."
+      },
+      {
+        "en": "City",
+        "kk": "Қала",
+        "example": "I live in a big city."
+      },
+      {
+        "en": "Live",
+        "kk": "Тұру",
+        "example": "I live in Astana."
+      },
+      {
+        "en": "Speak",
+        "kk": "Сөйлеу",
+        "example": "I speak Kazakh and Russian."
+      },
+      {
+        "en": "Language",
+        "kk": "Тіл",
+        "example": "English is a useful language."
+      },
+      {
+        "en": "Student",
+        "kk": "Студент",
+        "example": "I am a student."
+      },
+      {
+        "en": "Teacher",
+        "kk": "Мұғалім",
+        "example": "My teacher is kind."
+      },
+      {
+        "en": "Where",
+        "kk": "Қайда",
+        "example": "Where are you from?"
+      },
+      {
+        "en": "Meet",
+        "kk": "Танысу / кездесу",
+        "example": "I meet new people at work."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "introducing-yourself-1",
+        "type": "choice",
+        "prompt": "How do you say «Жас» in English?",
+        "promptKk": "«Жас» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Age",
+          "City",
+          "Live"
+        ],
+        "answer": "Age"
+      },
+      {
+        "id": "introducing-yourself-2",
+        "type": "fill",
+        "prompt": "I ___ from Kazakhstan.",
+        "promptKk": "Мен Қазақстаннанмын. Бос орынды толтыр.",
+        "options": [
+          "are",
+          "am",
+          "is"
+        ],
+        "answer": "am",
+        "explanationKk": "«I» сөзімен әрқашан «am» қолданылады."
+      },
+      {
+        "id": "introducing-yourself-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Years old",
+            "right": "Жаста"
+          },
+          {
+            "left": "Country",
+            "right": "Ел"
+          },
+          {
+            "left": "City",
+            "right": "Қала"
+          },
+          {
+            "left": "Live",
+            "right": "Тұру"
+          },
+          {
+            "left": "Speak",
+            "right": "Сөйлеу"
+          }
+        ],
+        "answer": {
+          "Years old": "Жаста",
+          "Country": "Ел",
+          "City": "Қала",
+          "Live": "Тұру",
+          "Speak": "Сөйлеу"
+        }
+      },
+      {
+        "id": "introducing-yourself-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "I have twenty years.",
+          "I twenty years old.",
+          "I am twenty years old."
+        ],
+        "answer": "I am twenty years old.",
+        "explanationKk": "Ағылшынша жасты «to be» арқылы айтамыз: I am 20. «Have» қолданылмайды."
+      },
+      {
+        "id": "introducing-yourself-5",
+        "type": "fill",
+        "prompt": "She is ___ teacher.",
+        "promptKk": "Ол — мұғалім. Қажетті сөзді таңда.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": "a",
+        "explanationKk": "Мамандықтың алдында «a» тұрады. «Teacher» дауыссыз дыбыстан басталады, сондықтан «an» емес."
+      },
+      {
+        "id": "introducing-yourself-6",
+        "type": "choice",
+        "prompt": "What does «Language» mean?",
+        "promptKk": "«Language» қазақша не білдіреді?",
+        "options": [
+          "Танысу / кездесу",
+          "Тегі",
+          "Тіл"
+        ],
+        "answer": "Тіл"
+      }
+    ],
+    "tips": [
+      "Қазақша «Мен студентпін» дейміз, ал ағылшынша «I am a student» — «am» сөзін міндетті түрде қосасың. Қазақ тілінде «болу» көмекші етістігі жоқ, ал ағылшын тілінде ол әрқашан керек.",
+      "Мамандық пен кәсіптің алдына «a» қоямыз: «I am a teacher». Қазақ тілінде артикль жоқ, сондықтан бұл ерекше назар аударуды қажет етеді.",
+      "Жасты айтқанда «I am 20 years old» дейміз. «I have 20 years» деп айтуға болмайды."
+    ]
+  },
+  {
+    "id": "numbers",
+    "slug": "numbers",
+    "title": "Numbers",
+    "titleKk": "Санақ",
+    "topic": "numbers",
+    "level": "A1",
+    "order": 4,
+    "durationMin": 8,
+    "vocabulary": [
+      {
+        "en": "One",
+        "kk": "Бір",
+        "example": "I have one nose."
+      },
+      {
+        "en": "Two",
+        "kk": "Екі",
+        "example": "I have two eyes."
+      },
+      {
+        "en": "Three",
+        "kk": "Үш",
+        "example": "Three cats sleep."
+      },
+      {
+        "en": "Four",
+        "kk": "Төрт",
+        "example": "A table has four legs."
+      },
+      {
+        "en": "Five",
+        "kk": "Бес",
+        "example": "I have five fingers."
+      },
+      {
+        "en": "Six",
+        "kk": "Алты",
+        "example": "There are six chairs."
+      },
+      {
+        "en": "Seven",
+        "kk": "Жеті",
+        "example": "A week has seven days."
+      },
+      {
+        "en": "Eight",
+        "kk": "Сегіз",
+        "example": "School starts at eight."
+      },
+      {
+        "en": "Nine",
+        "kk": "Тоғыз",
+        "example": "I have nine books."
+      },
+      {
+        "en": "Ten",
+        "kk": "Он",
+        "example": "I have ten toes."
+      },
+      {
+        "en": "Twenty",
+        "kk": "Жиырма",
+        "example": "My brother is twenty."
+      },
+      {
+        "en": "Hundred",
+        "kk": "Жүз",
+        "example": "One hundred people came."
+      },
+      {
+        "en": "Zero",
+        "kk": "Нөл",
+        "example": "It is zero degrees."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "numbers-1",
+        "type": "choice",
+        "prompt": "How do you say «Төрт» in English?",
+        "promptKk": "«Төрт» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Eight",
+          "Nine",
+          "Four"
+        ],
+        "answer": "Four"
+      },
+      {
+        "id": "numbers-2",
+        "type": "fill",
+        "prompt": "Two plus two is ___.",
+        "promptKk": "Екі қосу екі — төрт.",
+        "options": [
+          "four",
+          "ten",
+          "one"
+        ],
+        "answer": "four"
+      },
+      {
+        "id": "numbers-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "One",
+            "right": "Бір"
+          },
+          {
+            "left": "Two",
+            "right": "Екі"
+          },
+          {
+            "left": "Three",
+            "right": "Үш"
+          },
+          {
+            "left": "Five",
+            "right": "Бес"
+          },
+          {
+            "left": "Six",
+            "right": "Алты"
+          }
+        ],
+        "answer": {
+          "One": "Бір",
+          "Two": "Екі",
+          "Three": "Үш",
+          "Five": "Бес",
+          "Six": "Алты"
+        }
+      },
+      {
+        "id": "numbers-4",
+        "type": "choice",
+        "prompt": "Which number is 30?",
+        "promptKk": "30 саны қайсысы?",
+        "options": [
+          "three",
+          "thirty",
+          "thirteen"
+        ],
+        "answer": "thirty",
+        "explanationKk": "«Thirty» — 30, «thirteen» — 13. Екпінге назар аудар."
+      },
+      {
+        "id": "numbers-5",
+        "type": "fill",
+        "prompt": "I have three ___.",
+        "promptKk": "Менде үш кітап бар. Қай сөз дұрыс?",
+        "options": [
+          "book",
+          "bookes",
+          "books"
+        ],
+        "answer": "books",
+        "explanationKk": "Бірден артық болса, зат есімге «-s» қосамыз: three books. Қазақша «үш кітап» дегенде көпше жалғау қажет емес, ал ағылшынша қажет."
+      },
+      {
+        "id": "numbers-6",
+        "type": "choice",
+        "prompt": "What does «Ten» mean?",
+        "promptKk": "«Ten» қазақша не білдіреді?",
+        "options": [
+          "Төрт",
+          "Он",
+          "Екі"
+        ],
+        "answer": "Он"
+      }
+    ],
+    "tips": [
+      "«Thirteen» (13) мен «thirty» (30) дыбысталуы жағынан ұқсас. Бірінші сөзде екпін соңында (thir-TEEN), екіншісінде басында (THIR-ty).",
+      "Он бірден он тоғызға дейінгі сандар «-teen» жұрнағымен аяқталады: fourteen, fifteen, sixteen.",
+      "Сан бірден артық болса, зат есім көпше түрде тұрады: «one book», бірақ «two books». Қазақ тілінде сыннан кейін зат есім көпше болмайды («екі кітап»), ал ағылшынша «-s» міндетті."
+    ]
+  },
+  {
+    "id": "colors",
+    "slug": "colors",
+    "title": "Colors",
+    "titleKk": "Түстер",
+    "topic": "colors",
+    "level": "A1",
+    "order": 5,
+    "durationMin": 7,
+    "vocabulary": [
+      {
+        "en": "Red",
+        "kk": "Қызыл",
+        "example": "The apple is red."
+      },
+      {
+        "en": "Blue",
+        "kk": "Көк",
+        "example": "The sky is blue."
+      },
+      {
+        "en": "Green",
+        "kk": "Жасыл",
+        "example": "The grass is green."
+      },
+      {
+        "en": "Yellow",
+        "kk": "Сары",
+        "example": "The banana is yellow."
+      },
+      {
+        "en": "White",
+        "kk": "Ақ",
+        "example": "Snow is white."
+      },
+      {
+        "en": "Black",
+        "kk": "Қара",
+        "example": "The cat is black."
+      },
+      {
+        "en": "Orange",
+        "kk": "Қызғылт сары",
+        "example": "An orange is orange."
+      },
+      {
+        "en": "Pink",
+        "kk": "Қызғылт",
+        "example": "She has a pink bag."
+      },
+      {
+        "en": "Brown",
+        "kk": "Қоңыр",
+        "example": "The bear is brown."
+      },
+      {
+        "en": "Grey",
+        "kk": "Сұр",
+        "example": "The wolf is grey."
+      },
+      {
+        "en": "Purple",
+        "kk": "Күлгін",
+        "example": "I like purple flowers."
+      },
+      {
+        "en": "Favourite",
+        "kk": "Ең жақсы көретін",
+        "example": "My favourite colour is blue."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "colors-1",
+        "type": "choice",
+        "prompt": "How do you say «Ақ» in English?",
+        "promptKk": "«Ақ» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Purple",
+          "White",
+          "Grey"
+        ],
+        "answer": "White"
+      },
+      {
+        "id": "colors-2",
+        "type": "fill",
+        "prompt": "The apple ___ red.",
+        "promptKk": "Алма қызыл. Қай сөз дұрыс?",
+        "options": [
+          "am",
+          "are",
+          "is"
+        ],
+        "answer": "is",
+        "explanationKk": "Ағылшын тілінде «алма қызыл» дегенде «is» қосылады. Қазақ тілінде мұндай сөз жоқ."
+      },
+      {
+        "id": "colors-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Blue",
+            "right": "Көк"
+          },
+          {
+            "left": "Green",
+            "right": "Жасыл"
+          },
+          {
+            "left": "Yellow",
+            "right": "Сары"
+          },
+          {
+            "left": "Black",
+            "right": "Қара"
+          },
+          {
+            "left": "Orange",
+            "right": "Қызғылт сары"
+          }
+        ],
+        "answer": {
+          "Blue": "Көк",
+          "Green": "Жасыл",
+          "Yellow": "Сары",
+          "Black": "Қара",
+          "Orange": "Қызғылт сары"
+        }
+      },
+      {
+        "id": "colors-4",
+        "type": "choice",
+        "prompt": "How do you say «қызыл көлік»?",
+        "promptKk": "«Қызыл көлік» ағылшынша қалай?",
+        "options": [
+          "a red car",
+          "a car red",
+          "red a car"
+        ],
+        "answer": "a red car",
+        "explanationKk": "Сын есім зат есімнен бұрын тұрады."
+      },
+      {
+        "id": "colors-5",
+        "type": "fill",
+        "prompt": "The sky is ___.",
+        "promptKk": "Аспан көк.",
+        "options": [
+          "brown",
+          "blue",
+          "pink"
+        ],
+        "answer": "blue"
+      },
+      {
+        "id": "colors-6",
+        "type": "choice",
+        "prompt": "What does «Purple» mean?",
+        "promptKk": "«Purple» қазақша не білдіреді?",
+        "options": [
+          "Күлгін",
+          "Ақ",
+          "Қызғылт сары"
+        ],
+        "answer": "Күлгін"
+      }
+    ],
+    "tips": [
+      "Ағылшын тілінде сын есім зат есімнің алдында тұрады: «a red car» (қызыл көлік). Қазақ тілінде де осылай: «қызыл көлік».",
+      "Сын есім ешқашан көпше болмайды: «red cars», «reds cars» емес.",
+      "«Is» немесе «are» қажет: «The car is red» (Көлік қызыл). Қазақша «Көлік қызыл» дегенде көмекші етістік жоқ, ағылшынша «is» қосу керек."
+    ]
+  },
+  {
+    "id": "family",
+    "slug": "family",
+    "title": "My Family",
+    "titleKk": "Менің отбасым",
+    "topic": "family",
+    "level": "A1",
+    "order": 6,
+    "durationMin": 9,
+    "vocabulary": [
+      {
+        "en": "Mother",
+        "kk": "Ана",
+        "example": "This is my mother."
+      },
+      {
+        "en": "Father",
+        "kk": "Әке",
+        "example": "My father is tall."
+      },
+      {
+        "en": "Sister",
+        "kk": "Әпке / қарындас",
+        "example": "I have a sister."
+      },
+      {
+        "en": "Brother",
+        "kk": "Аға / іні",
+        "example": "My brother is funny."
+      },
+      {
+        "en": "Grandmother",
+        "kk": "Әже",
+        "example": "I love my grandmother."
+      },
+      {
+        "en": "Grandfather",
+        "kk": "Ата",
+        "example": "My grandfather tells stories."
+      },
+      {
+        "en": "Parents",
+        "kk": "Ата-ана",
+        "example": "My parents work in the city."
+      },
+      {
+        "en": "Son",
+        "kk": "Ұл",
+        "example": "They have a son."
+      },
+      {
+        "en": "Daughter",
+        "kk": "Қыз (перзент)",
+        "example": "Their daughter is six."
+      },
+      {
+        "en": "Husband",
+        "kk": "Күйеу (ері)",
+        "example": "Her husband is a doctor."
+      },
+      {
+        "en": "Wife",
+        "kk": "Әйел",
+        "example": "His wife is a teacher."
+      },
+      {
+        "en": "Family",
+        "kk": "Отбасы",
+        "example": "I love my family."
+      },
+      {
+        "en": "Uncle",
+        "kk": "Нағашы / ағай (әкесінің немесе шешесінің ағасы)",
+        "example": "My uncle lives in Almaty."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "family-1",
+        "type": "choice",
+        "prompt": "How do you say «Ата» in English?",
+        "promptKk": "«Ата» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Grandfather",
+          "Family",
+          "Uncle"
+        ],
+        "answer": "Grandfather"
+      },
+      {
+        "id": "family-2",
+        "type": "fill",
+        "prompt": "I love my ___ and my father.",
+        "promptKk": "Бос орынды толтыр. Ана — mother.",
+        "options": [
+          "red",
+          "mother",
+          "table"
+        ],
+        "answer": "mother"
+      },
+      {
+        "id": "family-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Sister",
+            "right": "Әпке / қарындас"
+          },
+          {
+            "left": "Brother",
+            "right": "Аға / іні"
+          },
+          {
+            "left": "Grandmother",
+            "right": "Әже"
+          },
+          {
+            "left": "Parents",
+            "right": "Ата-ана"
+          },
+          {
+            "left": "Son",
+            "right": "Ұл"
+          }
+        ],
+        "answer": {
+          "Sister": "Әпке / қарындас",
+          "Brother": "Аға / іні",
+          "Grandmother": "Әже",
+          "Parents": "Ата-ана",
+          "Son": "Ұл"
+        }
+      },
+      {
+        "id": "family-4",
+        "type": "choice",
+        "prompt": "How do you say «Менің отбасым үлкен»?",
+        "promptKk": "«Менің отбасым үлкен» қалай айтылады?",
+        "options": [
+          "My family big.",
+          "I family is big.",
+          "My family is big."
+        ],
+        "answer": "My family is big.",
+        "explanationKk": "Ағылшын сөйлемінде «is» міндетті, ал «I» емес, «my» (менің) қолданылады."
+      },
+      {
+        "id": "family-5",
+        "type": "fill",
+        "prompt": "This is Aigul. ___ is my sister.",
+        "promptKk": "Бұл — Айгүл. Ол менің қарындасым.",
+        "options": [
+          "She",
+          "He",
+          "It"
+        ],
+        "answer": "She",
+        "explanationKk": "Әйел адам туралы «she» айтамыз, ер адамға «he»."
+      },
+      {
+        "id": "family-6",
+        "type": "choice",
+        "prompt": "What does «Family» mean?",
+        "promptKk": "«Family» қазақша не білдіреді?",
+        "options": [
+          "Ата",
+          "Ұл",
+          "Отбасы"
+        ],
+        "answer": "Отбасы"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде аға, іні, әпке, қарындас деген бөлек сөздер бар. Ағылшын тілінде «brother» — аға да, іні де, «sister» — әпке де, қарындас та.",
+      "«My, your, his, her» — меншіктеу есімдіктері. Олар зат есімнің алдында тұрады: «my mother», «his brother».",
+      "«He» — ол (ер), «she» — ол (әйел). Қазақ тілінде «ол» бір сөз, ал ағылшын тілінде жынысын айту керек."
+    ]
+  },
+  {
+    "id": "pronouns-to-be",
+    "slug": "pronouns-to-be",
+    "title": "I am, You are, He is",
+    "titleKk": "Есімдіктер және «to be»",
+    "topic": "to be",
+    "level": "A1",
+    "order": 7,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "I",
+        "kk": "Мен",
+        "example": "I am a student."
+      },
+      {
+        "en": "You",
+        "kk": "Сен / Сіз",
+        "example": "You are my friend."
+      },
+      {
+        "en": "He",
+        "kk": "Ол (ер)",
+        "example": "He is a doctor."
+      },
+      {
+        "en": "She",
+        "kk": "Ол (әйел)",
+        "example": "She is a nurse."
+      },
+      {
+        "en": "It",
+        "kk": "Ол (зат, жануар)",
+        "example": "It is a cat."
+      },
+      {
+        "en": "We",
+        "kk": "Біз",
+        "example": "We are at home."
+      },
+      {
+        "en": "They",
+        "kk": "Олар",
+        "example": "They are in the park."
+      },
+      {
+        "en": "Am",
+        "kk": "Болу (мен)",
+        "example": "I am happy."
+      },
+      {
+        "en": "Is",
+        "kk": "Болу (ол)",
+        "example": "She is tired."
+      },
+      {
+        "en": "Are",
+        "kk": "Болу (сен, біз, олар)",
+        "example": "We are ready."
+      },
+      {
+        "en": "Not",
+        "kk": "Емес",
+        "example": "I am not hungry."
+      },
+      {
+        "en": "Happy",
+        "kk": "Қуанышты",
+        "example": "The children are happy."
+      },
+      {
+        "en": "Tired",
+        "kk": "Шаршаған",
+        "example": "He is tired today."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "pronouns-to-be-1",
+        "type": "choice",
+        "prompt": "How do you say «Олар» in English?",
+        "promptKk": "«Олар» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "I",
+          "You",
+          "They"
+        ],
+        "answer": "They"
+      },
+      {
+        "id": "pronouns-to-be-2",
+        "type": "fill",
+        "prompt": "I ___ a student.",
+        "promptKk": "Мен студентпін.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": "am",
+        "explanationKk": "«I» сөзімен тек «am» қолданылады."
+      },
+      {
+        "id": "pronouns-to-be-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "I",
+            "right": "Мен"
+          },
+          {
+            "left": "You",
+            "right": "Сен / Сіз"
+          },
+          {
+            "left": "He",
+            "right": "Ол (ер)"
+          },
+          {
+            "left": "She",
+            "right": "Ол (әйел)"
+          },
+          {
+            "left": "It",
+            "right": "Ол (зат, жануар)"
+          }
+        ],
+        "answer": {
+          "I": "Мен",
+          "You": "Сен / Сіз",
+          "He": "Ол (ер)",
+          "She": "Ол (әйел)",
+          "It": "Ол (зат, жануар)"
+        }
+      },
+      {
+        "id": "pronouns-to-be-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "She are happy.",
+          "She is happy.",
+          "She happy."
+        ],
+        "answer": "She is happy.",
+        "explanationKk": "Ағылшын сөйлемінде «is/am/are» болуы керек. Қазақша «Ол қуанышты» дегенде бөлек сөз жоқ."
+      },
+      {
+        "id": "pronouns-to-be-5",
+        "type": "fill",
+        "prompt": "They ___ at school.",
+        "promptKk": "Олар мектепте.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": "are",
+        "explanationKk": "«They» (олар) көпше, сондықтан «are»."
+      },
+      {
+        "id": "pronouns-to-be-6",
+        "type": "choice",
+        "prompt": "What does «Tired» mean?",
+        "promptKk": "«Tired» қазақша не білдіреді?",
+        "options": [
+          "Болу (сен, біз, олар)",
+          "Шаршаған",
+          "Болу (мен)"
+        ],
+        "answer": "Шаршаған"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде «Мен студентпін» дегенде «болу» етістігі керек емес: жалғау жеткілікті. Ағылшынша «I am a student» — «am» сөзі міндетті. Ол ең жиі жіберілетін қателік: «I student» деп айтуға болмайды.",
+      "«Am» тек «I» үшін, «is» — he/she/it үшін, «are» — you/we/they үшін.",
+      "Болымсыздық үшін «not» қосамыз: «I am not tired», «She is not at home». Қысқаша: «isn't», «aren't»."
+    ]
+  },
+  {
+    "id": "school-bag",
+    "slug": "school-bag",
+    "title": "My School Bag",
+    "titleKk": "Менің сөмкем",
+    "topic": "school",
+    "level": "A1",
+    "order": 8,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Book",
+        "kk": "Кітап",
+        "example": "I read a book."
+      },
+      {
+        "en": "Pen",
+        "kk": "Қалам",
+        "example": "I have a blue pen."
+      },
+      {
+        "en": "Pencil",
+        "kk": "Қарындаш",
+        "example": "This is my pencil."
+      },
+      {
+        "en": "Bag",
+        "kk": "Сөмке",
+        "example": "My bag is red."
+      },
+      {
+        "en": "Notebook",
+        "kk": "Дәптер",
+        "example": "Open your notebook."
+      },
+      {
+        "en": "Ruler",
+        "kk": "Сызғыш",
+        "example": "I draw with a ruler."
+      },
+      {
+        "en": "Eraser",
+        "kk": "Өшіргіш",
+        "example": "Can I use your eraser?"
+      },
+      {
+        "en": "Desk",
+        "kk": "Парта / жазу үстелі",
+        "example": "My desk is near the window."
+      },
+      {
+        "en": "Chair",
+        "kk": "Орындық",
+        "example": "Sit on the chair."
+      },
+      {
+        "en": "Phone",
+        "kk": "Телефон",
+        "example": "My phone is in my bag."
+      },
+      {
+        "en": "Laptop",
+        "kk": "Ноутбук",
+        "example": "He has a new laptop."
+      },
+      {
+        "en": "Dictionary",
+        "kk": "Сөздік",
+        "example": "I use a dictionary."
+      },
+      {
+        "en": "This",
+        "kk": "Бұл",
+        "example": "This is my pen."
+      },
+      {
+        "en": "That",
+        "kk": "Анау",
+        "example": "That is your bag."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "school-bag-1",
+        "type": "choice",
+        "prompt": "How do you say «Парта / жазу үстелі» in English?",
+        "promptKk": "«Парта / жазу үстелі» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Pencil",
+          "Desk",
+          "Pen"
+        ],
+        "answer": "Desk"
+      },
+      {
+        "id": "school-bag-2",
+        "type": "fill",
+        "prompt": "I have ___ eraser.",
+        "promptKk": "Менде өшіргіш бар. Қай артикль дұрыс?",
+        "options": [
+          "a",
+          "two",
+          "an"
+        ],
+        "answer": "an",
+        "explanationKk": "«Eraser» дауыстыдан (e) басталады, сондықтан «an»."
+      },
+      {
+        "id": "school-bag-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Pencil",
+            "right": "Қарындаш"
+          },
+          {
+            "left": "Bag",
+            "right": "Сөмке"
+          },
+          {
+            "left": "Notebook",
+            "right": "Дәптер"
+          },
+          {
+            "left": "Ruler",
+            "right": "Сызғыш"
+          },
+          {
+            "left": "Eraser",
+            "right": "Өшіргіш"
+          }
+        ],
+        "answer": {
+          "Pencil": "Қарындаш",
+          "Bag": "Сөмке",
+          "Notebook": "Дәптер",
+          "Ruler": "Сызғыш",
+          "Eraser": "Өшіргіш"
+        }
+      },
+      {
+        "id": "school-bag-4",
+        "type": "choice",
+        "prompt": "What do you say when the teacher comes in?",
+        "promptKk": "Мұғалім кіргенде не дейсің?",
+        "options": [
+          "Good morning, teacher!",
+          "Goodbye, teacher!",
+          "My name is teacher."
+        ],
+        "answer": "Good morning, teacher!"
+      },
+      {
+        "id": "school-bag-5",
+        "type": "fill",
+        "prompt": "___ is my pen. (near me)",
+        "promptKk": "Бұл менің қалам. (қасымда тұр)",
+        "options": [
+          "It are",
+          "This",
+          "That"
+        ],
+        "answer": "This",
+        "explanationKk": "Жақын нәрсеге «this», алыс нәрсеге «that» айтылады."
+      },
+      {
+        "id": "school-bag-6",
+        "type": "choice",
+        "prompt": "What does «Book» mean?",
+        "promptKk": "«Book» қазақша не білдіреді?",
+        "options": [
+          "Кітап",
+          "Телефон",
+          "Сөздік"
+        ],
+        "answer": "Кітап"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде артикль жоқ, ал ағылшын тілінде бар. «A» / «an» — «бір», жалпы бір нәрсе туралы: «a book». «The» — белгілі нәрсе: «the book on the desk».",
+      "«A» дауыссыз дыбыстан басталатын сөздің алдында, «an» дауыстыдан басталатын сөздің алдында тұрады: «a pen», «an eraser».",
+      "«This» — жақындағы нәрсе (бұл), «that» — алыстағы нәрсе (анау)."
+    ]
+  },
+  {
+    "id": "animals",
+    "slug": "animals",
+    "title": "Animals",
+    "titleKk": "Жануарлар",
+    "topic": "animals",
+    "level": "A1",
+    "order": 9,
+    "durationMin": 8,
+    "vocabulary": [
+      {
+        "en": "Cat",
+        "kk": "Мысық",
+        "example": "The cat is small."
+      },
+      {
+        "en": "Dog",
+        "kk": "Ит",
+        "example": "The dog can run."
+      },
+      {
+        "en": "Bird",
+        "kk": "Құс",
+        "example": "The bird can fly."
+      },
+      {
+        "en": "Horse",
+        "kk": "Жылқы",
+        "example": "The horse is fast."
+      },
+      {
+        "en": "Cow",
+        "kk": "Сиыр",
+        "example": "The cow gives milk."
+      },
+      {
+        "en": "Fish",
+        "kk": "Балық",
+        "example": "The fish can swim."
+      },
+      {
+        "en": "Sheep",
+        "kk": "Қой",
+        "example": "The sheep eat grass."
+      },
+      {
+        "en": "Camel",
+        "kk": "Түйе",
+        "example": "The camel lives in the desert."
+      },
+      {
+        "en": "Wolf",
+        "kk": "Қасқыр",
+        "example": "The wolf is a wild animal."
+      },
+      {
+        "en": "Rabbit",
+        "kk": "Қоян",
+        "example": "The rabbit likes carrots."
+      },
+      {
+        "en": "Eagle",
+        "kk": "Бүркіт",
+        "example": "The eagle is a big bird."
+      },
+      {
+        "en": "Pet",
+        "kk": "Үй жануары",
+        "example": "I have a pet cat."
+      },
+      {
+        "en": "Farm",
+        "kk": "Ферма",
+        "example": "My uncle lives on a farm."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "animals-1",
+        "type": "choice",
+        "prompt": "How do you say «Қасқыр» in English?",
+        "promptKk": "«Қасқыр» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Wolf",
+          "Cow",
+          "Fish"
+        ],
+        "answer": "Wolf"
+      },
+      {
+        "id": "animals-2",
+        "type": "fill",
+        "prompt": "A ___ says «meow».",
+        "promptKk": "Мияулайтын жануар қайсы?",
+        "options": [
+          "fish",
+          "cat",
+          "cow"
+        ],
+        "answer": "cat"
+      },
+      {
+        "id": "animals-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Horse",
+            "right": "Жылқы"
+          },
+          {
+            "left": "Cow",
+            "right": "Сиыр"
+          },
+          {
+            "left": "Fish",
+            "right": "Балық"
+          },
+          {
+            "left": "Sheep",
+            "right": "Қой"
+          },
+          {
+            "left": "Camel",
+            "right": "Түйе"
+          }
+        ],
+        "answer": {
+          "Horse": "Жылқы",
+          "Cow": "Сиыр",
+          "Fish": "Балық",
+          "Sheep": "Қой",
+          "Camel": "Түйе"
+        }
+      },
+      {
+        "id": "animals-4",
+        "type": "choice",
+        "prompt": "What is the plural of «sheep»?",
+        "promptKk": "«Sheep» сөзінің көпше түрі қандай?",
+        "options": [
+          "sheeps",
+          "sheepes",
+          "sheep"
+        ],
+        "answer": "sheep",
+        "explanationKk": "«Sheep» көпше түрде де өзгермейді: one sheep, two sheep."
+      },
+      {
+        "id": "animals-5",
+        "type": "fill",
+        "prompt": "I have two ___.",
+        "promptKk": "Менде екі мысық бар.",
+        "options": [
+          "cats",
+          "cat",
+          "cates"
+        ],
+        "answer": "cats",
+        "explanationKk": "Екіден көп болса, зат есімге «-s» қосылады."
+      },
+      {
+        "id": "animals-6",
+        "type": "choice",
+        "prompt": "What does «Dog» mean?",
+        "promptKk": "«Dog» қазақша не білдіреді?",
+        "options": [
+          "Үй жануары",
+          "Мысық",
+          "Ит"
+        ],
+        "answer": "Ит"
+      }
+    ],
+    "tips": [
+      "Көптеген зат есімнің көпше түрі «-s» жалғауымен жасалады: «cat — cats», «dog — dogs». «S», «sh», «ch», «x» әріптерінен кейін «-es»: «box — boxes».",
+      "Ерекше көпше түрлер: «sheep» — «sheep» (өзгермейді), «fish» — «fish», «mouse» — «mice».",
+      "Қазақ тілінде «екі мысық» дейміз (көпше жалғауы жоқ), ал ағылшынша «two cats» — «-s» міндетті."
+    ]
+  },
+  {
+    "id": "food",
+    "slug": "food",
+    "title": "Food",
+    "titleKk": "Тағам",
+    "topic": "food",
+    "level": "A1",
+    "order": 10,
+    "durationMin": 9,
+    "vocabulary": [
+      {
+        "en": "Apple",
+        "kk": "Алма",
+        "example": "I eat an apple."
+      },
+      {
+        "en": "Bread",
+        "kk": "Нан",
+        "example": "I like bread."
+      },
+      {
+        "en": "Milk",
+        "kk": "Сүт",
+        "example": "I drink milk."
+      },
+      {
+        "en": "Water",
+        "kk": "Су",
+        "example": "Water is good for you."
+      },
+      {
+        "en": "Cake",
+        "kk": "Торт",
+        "example": "The cake is sweet."
+      },
+      {
+        "en": "Egg",
+        "kk": "Жұмыртқа",
+        "example": "I eat an egg for breakfast."
+      },
+      {
+        "en": "Meat",
+        "kk": "Ет",
+        "example": "We eat meat on Sunday."
+      },
+      {
+        "en": "Rice",
+        "kk": "Күріш",
+        "example": "I like rice with chicken."
+      },
+      {
+        "en": "Soup",
+        "kk": "Көже / сорпа",
+        "example": "The soup is hot."
+      },
+      {
+        "en": "Tea",
+        "kk": "Шай",
+        "example": "I drink tea in the evening."
+      },
+      {
+        "en": "Cheese",
+        "kk": "Ірімшік",
+        "example": "I put cheese on bread."
+      },
+      {
+        "en": "Potato",
+        "kk": "Картоп",
+        "example": "She cooks potatoes."
+      },
+      {
+        "en": "Breakfast",
+        "kk": "Таңғы ас",
+        "example": "I eat breakfast at seven."
+      },
+      {
+        "en": "Hungry",
+        "kk": "Аш",
+        "example": "I am hungry."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "food-1",
+        "type": "choice",
+        "prompt": "How do you say «Шай» in English?",
+        "promptKk": "«Шай» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Egg",
+          "Meat",
+          "Tea"
+        ],
+        "answer": "Tea"
+      },
+      {
+        "id": "food-2",
+        "type": "fill",
+        "prompt": "I drink ___ in the morning.",
+        "promptKk": "Таңертең сүт ішемін.",
+        "options": [
+          "milk",
+          "bread",
+          "cake"
+        ],
+        "answer": "milk"
+      },
+      {
+        "id": "food-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Apple",
+            "right": "Алма"
+          },
+          {
+            "left": "Bread",
+            "right": "Нан"
+          },
+          {
+            "left": "Water",
+            "right": "Су"
+          },
+          {
+            "left": "Cake",
+            "right": "Торт"
+          },
+          {
+            "left": "Egg",
+            "right": "Жұмыртқа"
+          }
+        ],
+        "answer": {
+          "Apple": "Алма",
+          "Bread": "Нан",
+          "Water": "Су",
+          "Cake": "Торт",
+          "Egg": "Жұмыртқа"
+        }
+      },
+      {
+        "id": "food-4",
+        "type": "choice",
+        "prompt": "Which sentence has the correct word order?",
+        "promptKk": "Қай сөйлемде сөз тәртібі дұрыс?",
+        "options": [
+          "Eat I bread.",
+          "I eat bread.",
+          "I bread eat."
+        ],
+        "answer": "I eat bread.",
+        "explanationKk": "Ағылшын тілінде тәртіп SVO: бастауыш — етістік — толықтауыш."
+      },
+      {
+        "id": "food-5",
+        "type": "fill",
+        "prompt": "I ___ an apple.",
+        "promptKk": "Мен алма жеймін.",
+        "options": [
+          "apple",
+          "am",
+          "eat"
+        ],
+        "answer": "eat",
+        "explanationKk": "Ағылшын сөйлемінде тәртіп: мен — жеймін — алма (I eat an apple). Етістік алма сөзінен бұрын тұрады."
+      },
+      {
+        "id": "food-6",
+        "type": "choice",
+        "prompt": "What does «Milk» mean?",
+        "promptKk": "«Milk» қазақша не білдіреді?",
+        "options": [
+          "Нан",
+          "Сүт",
+          "Аш"
+        ],
+        "answer": "Сүт"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде «Мен алма жеймін» (SOV: бастауыш — толықтауыш — баяндауыш). Ағылшынша — «I eat an apple» (SVO): етістік толықтауыштан бұрын тұрады.",
+      "Саналмайтын заттар (milk, water, bread, rice) алдында «a» қойылмайды және «-s» жалғанбайды: «some water», «a glass of water».",
+      "«I like» — маған ұнайды: «I like tea». «He likes tea» — үшінші жақта етістікке «-s» қосылады."
+    ]
+  },
+  {
+    "id": "body",
+    "slug": "body",
+    "title": "My Body",
+    "titleKk": "Менің денем",
+    "topic": "body",
+    "level": "A1",
+    "order": 11,
+    "durationMin": 9,
+    "vocabulary": [
+      {
+        "en": "Head",
+        "kk": "Бас",
+        "example": "My head is round."
+      },
+      {
+        "en": "Eye",
+        "kk": "Көз",
+        "example": "I have two eyes."
+      },
+      {
+        "en": "Ear",
+        "kk": "Құлақ",
+        "example": "I hear with my ears."
+      },
+      {
+        "en": "Hand",
+        "kk": "Қол",
+        "example": "Clap your hands!"
+      },
+      {
+        "en": "Leg",
+        "kk": "Аяқ (балтыр)",
+        "example": "My legs are strong."
+      },
+      {
+        "en": "Nose",
+        "kk": "Мұрын",
+        "example": "I smell with my nose."
+      },
+      {
+        "en": "Mouth",
+        "kk": "Ауыз",
+        "example": "Open your mouth."
+      },
+      {
+        "en": "Arm",
+        "kk": "Қол (иыққа дейін)",
+        "example": "He has a strong arm."
+      },
+      {
+        "en": "Foot",
+        "kk": "Табан / аяқ басы",
+        "example": "My foot hurts."
+      },
+      {
+        "en": "Hair",
+        "kk": "Шаш",
+        "example": "She has long hair."
+      },
+      {
+        "en": "Face",
+        "kk": "Бет",
+        "example": "Wash your face."
+      },
+      {
+        "en": "Finger",
+        "kk": "Саусақ",
+        "example": "I have ten fingers."
+      },
+      {
+        "en": "Tooth",
+        "kk": "Тіс",
+        "example": "I brush my teeth."
+      },
+      {
+        "en": "Back",
+        "kk": "Арқа",
+        "example": "My back hurts."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "body-1",
+        "type": "choice",
+        "prompt": "How do you say «Бет» in English?",
+        "promptKk": "«Бет» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Foot",
+          "Face",
+          "Arm"
+        ],
+        "answer": "Face"
+      },
+      {
+        "id": "body-2",
+        "type": "fill",
+        "prompt": "I see with my ___.",
+        "promptKk": "Біз көзбен көреміз.",
+        "options": [
+          "ears",
+          "legs",
+          "eyes"
+        ],
+        "answer": "eyes"
+      },
+      {
+        "id": "body-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Eye",
+            "right": "Көз"
+          },
+          {
+            "left": "Ear",
+            "right": "Құлақ"
+          },
+          {
+            "left": "Leg",
+            "right": "Аяқ (балтыр)"
+          },
+          {
+            "left": "Nose",
+            "right": "Мұрын"
+          },
+          {
+            "left": "Mouth",
+            "right": "Ауыз"
+          }
+        ],
+        "answer": {
+          "Eye": "Көз",
+          "Ear": "Құлақ",
+          "Leg": "Аяқ (балтыр)",
+          "Nose": "Мұрын",
+          "Mouth": "Ауыз"
+        }
+      },
+      {
+        "id": "body-4",
+        "type": "choice",
+        "prompt": "Which word is correct?",
+        "promptKk": "Қай сөз дұрыс?",
+        "options": [
+          "two feet",
+          "two foots",
+          "two feets"
+        ],
+        "answer": "two feet",
+        "explanationKk": "«Foot» сөзінің көпше түрі «feet»."
+      },
+      {
+        "id": "body-5",
+        "type": "fill",
+        "prompt": "I brush my ___.",
+        "promptKk": "Мен тісімді тазалаймын.",
+        "options": [
+          "tooth",
+          "teeth",
+          "tooths"
+        ],
+        "answer": "teeth",
+        "explanationKk": "«Tooth» сөзінің көпше түрі — «teeth» (ерекше түр)."
+      },
+      {
+        "id": "body-6",
+        "type": "choice",
+        "prompt": "What does «Hand» mean?",
+        "promptKk": "«Hand» қазақша не білдіреді?",
+        "options": [
+          "Қол",
+          "Көз",
+          "Мұрын"
+        ],
+        "answer": "Қол"
+      }
+    ],
+    "tips": [
+      "Ағылшын тілінде «hand» — білекке дейінгі қол, «arm» — иықтан білекке дейінгі бөлік. Қазақ тілінде екеуін де «қол» дейміз.",
+      "Ерекше көпше: «foot — feet», «tooth — teeth». Оларға «-s» қосылмайды.",
+      "Дене мүшесінің алдында «my / your / his / her» қолданамыз: «My head hurts», «the head» емес."
+    ]
+  },
+  {
+    "id": "days-months",
+    "slug": "days-months",
+    "title": "Days and Months",
+    "titleKk": "Апта күндері мен айлар",
+    "topic": "days and months",
+    "level": "A1",
+    "order": 12,
+    "durationMin": 9,
+    "vocabulary": [
+      {
+        "en": "Monday",
+        "kk": "Дүйсенбі",
+        "example": "I have English on Monday."
+      },
+      {
+        "en": "Tuesday",
+        "kk": "Сейсенбі",
+        "example": "We play football on Tuesday."
+      },
+      {
+        "en": "Wednesday",
+        "kk": "Сәрсенбі",
+        "example": "Wednesday is the middle of the week."
+      },
+      {
+        "en": "Thursday",
+        "kk": "Бейсенбі",
+        "example": "I go swimming on Thursday."
+      },
+      {
+        "en": "Friday",
+        "kk": "Жұма",
+        "example": "On Friday I meet my friends."
+      },
+      {
+        "en": "Saturday",
+        "kk": "Сенбі",
+        "example": "Saturday is a day off."
+      },
+      {
+        "en": "Sunday",
+        "kk": "Жексенбі",
+        "example": "We visit grandma on Sunday."
+      },
+      {
+        "en": "Week",
+        "kk": "Апта",
+        "example": "There are seven days in a week."
+      },
+      {
+        "en": "Month",
+        "kk": "Ай (уақыт)",
+        "example": "January is the first month."
+      },
+      {
+        "en": "Year",
+        "kk": "Жыл",
+        "example": "There are twelve months in a year."
+      },
+      {
+        "en": "Today",
+        "kk": "Бүгін",
+        "example": "Today is Monday."
+      },
+      {
+        "en": "Tomorrow",
+        "kk": "Ертең",
+        "example": "Tomorrow is Tuesday."
+      },
+      {
+        "en": "Yesterday",
+        "kk": "Кеше",
+        "example": "Yesterday was Sunday."
+      },
+      {
+        "en": "January",
+        "kk": "Қаңтар",
+        "example": "It is cold in January."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "days-months-1",
+        "type": "choice",
+        "prompt": "How do you say «Ертең» in English?",
+        "promptKk": "«Ертең» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Tomorrow",
+          "Year",
+          "Today"
+        ],
+        "answer": "Tomorrow"
+      },
+      {
+        "id": "days-months-2",
+        "type": "fill",
+        "prompt": "I have English ___ Monday.",
+        "promptKk": "Менде дүйсенбі күні ағылшын тілі бар.",
+        "options": [
+          "at",
+          "on",
+          "in"
+        ],
+        "answer": "on",
+        "explanationKk": "Апта күндерінің алдында «on» тұрады."
+      },
+      {
+        "id": "days-months-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Wednesday",
+            "right": "Сәрсенбі"
+          },
+          {
+            "left": "Thursday",
+            "right": "Бейсенбі"
+          },
+          {
+            "left": "Saturday",
+            "right": "Сенбі"
+          },
+          {
+            "left": "Sunday",
+            "right": "Жексенбі"
+          },
+          {
+            "left": "Week",
+            "right": "Апта"
+          }
+        ],
+        "answer": {
+          "Wednesday": "Сәрсенбі",
+          "Thursday": "Бейсенбі",
+          "Saturday": "Сенбі",
+          "Sunday": "Жексенбі",
+          "Week": "Апта"
+        }
+      },
+      {
+        "id": "days-months-4",
+        "type": "choice",
+        "prompt": "What day comes after Friday?",
+        "promptKk": "Жұмадан кейін қай күн келеді?",
+        "options": [
+          "Thursday",
+          "Monday",
+          "Saturday"
+        ],
+        "answer": "Saturday"
+      },
+      {
+        "id": "days-months-5",
+        "type": "fill",
+        "prompt": "My birthday is ___ March.",
+        "promptKk": "Менің туған күнім наурызда.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "in",
+        "explanationKk": "Айдың алдында «in» қолданылады."
+      },
+      {
+        "id": "days-months-6",
+        "type": "choice",
+        "prompt": "What does «Friday» mean?",
+        "promptKk": "«Friday» қазақша не білдіреді?",
+        "options": [
+          "Бейсенбі",
+          "Сенбі",
+          "Жұма"
+        ],
+        "answer": "Жұма"
+      }
+    ],
+    "tips": [
+      "Ағылшын тілінде апта күндері мен айлардың аттары әрқашан бас әріппен жазылады: «Monday», «March».",
+      "Күннің алдына «on» қосамыз: «on Monday». Айдың алдына «in»: «in March». Қазақ тілінде мұны септік жалғауы атқарады («дүйсенбі күні»), ал ағылшынша жеке сөз керек.",
+      "«Was» — «is»-тің өткен шағы: «Yesterday was Sunday»."
+    ]
+  },
+  {
+    "id": "time-clock",
+    "slug": "time-clock",
+    "title": "Telling the Time",
+    "titleKk": "Уақытты айту",
+    "topic": "time",
+    "level": "A1",
+    "order": 13,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Time",
+        "kk": "Уақыт / сағат",
+        "example": "What time is it?"
+      },
+      {
+        "en": "O'clock",
+        "kk": "Тұп-тура сағат",
+        "example": "It is seven o'clock."
+      },
+      {
+        "en": "Half past",
+        "kk": "Жарым",
+        "example": "It is half past eight."
+      },
+      {
+        "en": "Quarter",
+        "kk": "Ширек",
+        "example": "It is a quarter past nine."
+      },
+      {
+        "en": "Minute",
+        "kk": "Минут",
+        "example": "Wait five minutes."
+      },
+      {
+        "en": "Hour",
+        "kk": "Сағат (өлшем)",
+        "example": "The lesson is one hour."
+      },
+      {
+        "en": "Morning",
+        "kk": "Таңертең",
+        "example": "I run in the morning."
+      },
+      {
+        "en": "Afternoon",
+        "kk": "Түстен кейін",
+        "example": "I study in the afternoon."
+      },
+      {
+        "en": "Evening",
+        "kk": "Кеш",
+        "example": "We eat dinner in the evening."
+      },
+      {
+        "en": "Night",
+        "kk": "Түн",
+        "example": "I sleep at night."
+      },
+      {
+        "en": "Noon",
+        "kk": "Түс (12:00)",
+        "example": "We have lunch at noon."
+      },
+      {
+        "en": "Early",
+        "kk": "Ерте",
+        "example": "I get up early."
+      },
+      {
+        "en": "Late",
+        "kk": "Кеш (кешігу)",
+        "example": "Sorry, I am late."
+      },
+      {
+        "en": "Clock",
+        "kk": "Қабырға сағаты",
+        "example": "The clock is on the wall."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "time-clock-1",
+        "type": "choice",
+        "prompt": "How do you say «Кеш (кешігу)» in English?",
+        "promptKk": "«Кеш (кешігу)» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Early",
+          "Clock",
+          "Late"
+        ],
+        "answer": "Late"
+      },
+      {
+        "id": "time-clock-2",
+        "type": "fill",
+        "prompt": "It is seven ___.",
+        "promptKk": "Сағат тура жеті.",
+        "options": [
+          "o'clock",
+          "hour",
+          "time"
+        ],
+        "answer": "o'clock"
+      },
+      {
+        "id": "time-clock-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Time",
+            "right": "Уақыт / сағат"
+          },
+          {
+            "left": "O'clock",
+            "right": "Тұп-тура сағат"
+          },
+          {
+            "left": "Half past",
+            "right": "Жарым"
+          },
+          {
+            "left": "Quarter",
+            "right": "Ширек"
+          },
+          {
+            "left": "Minute",
+            "right": "Минут"
+          }
+        ],
+        "answer": {
+          "Time": "Уақыт / сағат",
+          "O'clock": "Тұп-тура сағат",
+          "Half past": "Жарым",
+          "Quarter": "Ширек",
+          "Minute": "Минут"
+        }
+      },
+      {
+        "id": "time-clock-4",
+        "type": "choice",
+        "prompt": "What time is «half past eight»?",
+        "promptKk": "«Half past eight» қанша уақыт?",
+        "options": [
+          "8:15",
+          "8:30",
+          "7:30"
+        ],
+        "answer": "8:30",
+        "explanationKk": "«Half past eight» — сегізден жарым сағат өткен, яғни 8:30."
+      },
+      {
+        "id": "time-clock-5",
+        "type": "fill",
+        "prompt": "I get up ___ six.",
+        "promptKk": "Мен сағат алтыда тұрамын.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": "at",
+        "explanationKk": "Нақты уақыттың алдына «at» қоямыз."
+      },
+      {
+        "id": "time-clock-6",
+        "type": "choice",
+        "prompt": "What does «Hour» mean?",
+        "promptKk": "«Hour» қазақша не білдіреді?",
+        "options": [
+          "Түн",
+          "Сағат (өлшем)",
+          "Түстен кейін"
+        ],
+        "answer": "Сағат (өлшем)"
+      }
+    ],
+    "tips": [
+      "Қазақша «Сағат неше?», ағылшынша «What time is it?» — жауап: «It is five o'clock». Бұл жерде де «it is» міндетті.",
+      "Нақты сағаттың алдына «at» қоямыз: «at seven», «at half past two». «Таңертең» — «in the morning», бірақ «түнде» — «at night».",
+      "«Half past eight» — қазақша «сегіз жарым» (8:30). «Quarter past» — он бес минут өткен, «quarter to» — он бес минут қалған."
+    ]
+  },
+  {
+    "id": "daily-routine",
+    "slug": "daily-routine",
+    "title": "My Day",
+    "titleKk": "Күн тәртібі",
+    "topic": "daily routine",
+    "level": "A1",
+    "order": 14,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Wake up",
+        "kk": "Ояну",
+        "example": "I wake up at seven."
+      },
+      {
+        "en": "Get up",
+        "kk": "Төсектен тұру",
+        "example": "I get up at half past seven."
+      },
+      {
+        "en": "Brush teeth",
+        "kk": "Тіс тазалау",
+        "example": "I brush my teeth."
+      },
+      {
+        "en": "Eat breakfast",
+        "kk": "Таңғы ас ішу",
+        "example": "I eat breakfast at home."
+      },
+      {
+        "en": "Go to work",
+        "kk": "Жұмысқа бару",
+        "example": "I go to work by bus."
+      },
+      {
+        "en": "Go to school",
+        "kk": "Мектепке бару",
+        "example": "She goes to school at eight."
+      },
+      {
+        "en": "Have lunch",
+        "kk": "Түскі ас ішу",
+        "example": "We have lunch at one."
+      },
+      {
+        "en": "Study",
+        "kk": "Оқу (білім алу)",
+        "example": "He studies English."
+      },
+      {
+        "en": "Do homework",
+        "kk": "Үй тапсырмасын орындау",
+        "example": "I do my homework."
+      },
+      {
+        "en": "Cook dinner",
+        "kk": "Кешкі ас әзірлеу",
+        "example": "Mom cooks dinner."
+      },
+      {
+        "en": "Watch TV",
+        "kk": "Теледидар көру",
+        "example": "We watch TV in the evening."
+      },
+      {
+        "en": "Go to bed",
+        "kk": "Ұйықтауға жату",
+        "example": "I go to bed at ten."
+      },
+      {
+        "en": "Always",
+        "kk": "Әрдайым",
+        "example": "I always drink tea."
+      },
+      {
+        "en": "Usually",
+        "kk": "Әдетте",
+        "example": "I usually walk to work."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "daily-routine-1",
+        "type": "choice",
+        "prompt": "How do you say «Әдетте» in English?",
+        "promptKk": "«Әдетте» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Get up",
+          "Usually",
+          "Wake up"
+        ],
+        "answer": "Usually"
+      },
+      {
+        "id": "daily-routine-2",
+        "type": "fill",
+        "prompt": "I ___ to school at eight.",
+        "promptKk": "Сегізде мектепке барамын.",
+        "options": [
+          "goes",
+          "going",
+          "go"
+        ],
+        "answer": "go",
+        "explanationKk": "«I» сөзімен етістік өзгермейді."
+      },
+      {
+        "id": "daily-routine-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Get up",
+            "right": "Төсектен тұру"
+          },
+          {
+            "left": "Brush teeth",
+            "right": "Тіс тазалау"
+          },
+          {
+            "left": "Eat breakfast",
+            "right": "Таңғы ас ішу"
+          },
+          {
+            "left": "Go to work",
+            "right": "Жұмысқа бару"
+          },
+          {
+            "left": "Go to school",
+            "right": "Мектепке бару"
+          }
+        ],
+        "answer": {
+          "Get up": "Төсектен тұру",
+          "Brush teeth": "Тіс тазалау",
+          "Eat breakfast": "Таңғы ас ішу",
+          "Go to work": "Жұмысқа бару",
+          "Go to school": "Мектепке бару"
+        }
+      },
+      {
+        "id": "daily-routine-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "He works in a bank.",
+          "He work in a bank.",
+          "He working in a bank."
+        ],
+        "answer": "He works in a bank.",
+        "explanationKk": "«He, she, it» сөздерінен кейін етістікке «-s» жалғанады."
+      },
+      {
+        "id": "daily-routine-5",
+        "type": "fill",
+        "prompt": "She ___ TV in the evening.",
+        "promptKk": "Ол кешке теледидар көреді.",
+        "options": [
+          "watching",
+          "watches",
+          "watch"
+        ],
+        "answer": "watches",
+        "explanationKk": "«She» болғандықтан етістікке «-es» қосылады: watches."
+      },
+      {
+        "id": "daily-routine-6",
+        "type": "choice",
+        "prompt": "What does «Have lunch» mean?",
+        "promptKk": "«Have lunch» қазақша не білдіреді?",
+        "options": [
+          "Түскі ас ішу",
+          "Оқу (білім алу)",
+          "Кешкі ас әзірлеу"
+        ],
+        "answer": "Түскі ас ішу"
+      }
+    ],
+    "tips": [
+      "Қазақша етістік соңында тұрады: «Мен мектепке барамын». Ағылшынша: «I go to school» — етістік бастауыштың жанында.",
+      "Үшінші жақта (he, she, it) етістікке «-s» қосамыз: «I go» — «he goes», «I work» — «she works». Бұл қазақ тілінде жоқ ереже, сондықтан жиі ұмытылады.",
+      "«-s» орнына «-es»: go — goes, do — does, watch — watches, study — studies. «Have» — «has»."
+    ]
+  },
+  {
+    "id": "house-rooms",
+    "slug": "house-rooms",
+    "title": "My Home",
+    "titleKk": "Менің үйім",
+    "topic": "home",
+    "level": "A1",
+    "order": 15,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "House",
+        "kk": "Үй",
+        "example": "We live in a big house."
+      },
+      {
+        "en": "Flat",
+        "kk": "Пәтер",
+        "example": "Their flat is on the fifth floor."
+      },
+      {
+        "en": "Room",
+        "kk": "Бөлме",
+        "example": "My room is small."
+      },
+      {
+        "en": "Kitchen",
+        "kk": "Асүй",
+        "example": "Mom is in the kitchen."
+      },
+      {
+        "en": "Bedroom",
+        "kk": "Жатын бөлме",
+        "example": "The bedroom is quiet."
+      },
+      {
+        "en": "Bathroom",
+        "kk": "Жуынатын бөлме",
+        "example": "The bathroom is next to the kitchen."
+      },
+      {
+        "en": "Living room",
+        "kk": "Қонақ бөлме",
+        "example": "We watch TV in the living room."
+      },
+      {
+        "en": "Door",
+        "kk": "Есік",
+        "example": "Please close the door."
+      },
+      {
+        "en": "Window",
+        "kk": "Терезе",
+        "example": "Open the window, please."
+      },
+      {
+        "en": "Table",
+        "kk": "Үстел",
+        "example": "The book is on the table."
+      },
+      {
+        "en": "Bed",
+        "kk": "Кереует",
+        "example": "The bed is soft."
+      },
+      {
+        "en": "Sofa",
+        "kk": "Диван",
+        "example": "The cat sleeps on the sofa."
+      },
+      {
+        "en": "There is",
+        "kk": "Бар (жекеше)",
+        "example": "There is a sofa in the room."
+      },
+      {
+        "en": "There are",
+        "kk": "Бар (көпше)",
+        "example": "There are two chairs."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "house-rooms-1",
+        "type": "choice",
+        "prompt": "How do you say «Үй» in English?",
+        "promptKk": "«Үй» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "House",
+          "Flat",
+          "Room"
+        ],
+        "answer": "House"
+      },
+      {
+        "id": "house-rooms-2",
+        "type": "fill",
+        "prompt": "There ___ a sofa in the room.",
+        "promptKk": "Бөлмеде диван бар.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": "is",
+        "explanationKk": "Бір зат үшін «there is»."
+      },
+      {
+        "id": "house-rooms-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Kitchen",
+            "right": "Асүй"
+          },
+          {
+            "left": "Bedroom",
+            "right": "Жатын бөлме"
+          },
+          {
+            "left": "Bathroom",
+            "right": "Жуынатын бөлме"
+          },
+          {
+            "left": "Living room",
+            "right": "Қонақ бөлме"
+          },
+          {
+            "left": "Window",
+            "right": "Терезе"
+          }
+        ],
+        "answer": {
+          "Kitchen": "Асүй",
+          "Bedroom": "Жатын бөлме",
+          "Bathroom": "Жуынатын бөлме",
+          "Living room": "Қонақ бөлме",
+          "Window": "Терезе"
+        }
+      },
+      {
+        "id": "house-rooms-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "There is two beds.",
+          "There two beds.",
+          "There are two beds."
+        ],
+        "answer": "There are two beds.",
+        "explanationKk": "Көпше түрде «there are» айтылады."
+      },
+      {
+        "id": "house-rooms-5",
+        "type": "fill",
+        "prompt": "The book is ___ the table.",
+        "promptKk": "Кітап үстелдің үстінде жатыр.",
+        "options": [
+          "on",
+          "in",
+          "at"
+        ],
+        "answer": "on",
+        "explanationKk": "Үстінде тұрған нәрсе туралы «on» айтамыз."
+      },
+      {
+        "id": "house-rooms-6",
+        "type": "choice",
+        "prompt": "What does «Door» mean?",
+        "promptKk": "«Door» қазақша не білдіреді?",
+        "options": [
+          "Үстел",
+          "Диван",
+          "Есік"
+        ],
+        "answer": "Есік"
+      }
+    ],
+    "tips": [
+      "Қазақша «Бөлмеде диван бар» дейміз. Ағылшынша «There is a sofa in the room» — «there is / there are» құрылымы «бар» дегенді білдіреді.",
+      "«There is» — бір зат үшін, «there are» — екі және одан көп зат үшін: «There are three windows».",
+      "Орын предлогтары: «in» — ішінде (in the room), «on» — үстінде (on the table), «under» — астында, «next to» — қасында. Қазақ тілінде олардың орнына септік жалғауы: «үстелде»."
+    ]
+  },
+  {
+    "id": "weather",
+    "slug": "weather",
+    "title": "Weather",
+    "titleKk": "Ауа райы",
+    "topic": "weather",
+    "level": "A1",
+    "order": 16,
+    "durationMin": 8,
+    "vocabulary": [
+      {
+        "en": "Sunny",
+        "kk": "Күн ашық",
+        "example": "It is sunny today."
+      },
+      {
+        "en": "Rainy",
+        "kk": "Жаңбырлы",
+        "example": "It is rainy in spring."
+      },
+      {
+        "en": "Cloudy",
+        "kk": "Бұлтты",
+        "example": "The sky is cloudy."
+      },
+      {
+        "en": "Windy",
+        "kk": "Желді",
+        "example": "It is windy outside."
+      },
+      {
+        "en": "Snowy",
+        "kk": "Қарлы",
+        "example": "It is snowy in winter."
+      },
+      {
+        "en": "Cold",
+        "kk": "Суық",
+        "example": "It is cold today."
+      },
+      {
+        "en": "Hot",
+        "kk": "Ыстық",
+        "example": "It is hot in summer."
+      },
+      {
+        "en": "Warm",
+        "kk": "Жылы",
+        "example": "The weather is warm."
+      },
+      {
+        "en": "Spring",
+        "kk": "Көктем",
+        "example": "Flowers grow in spring."
+      },
+      {
+        "en": "Summer",
+        "kk": "Жаз",
+        "example": "We swim in summer."
+      },
+      {
+        "en": "Autumn",
+        "kk": "Күз",
+        "example": "Leaves fall in autumn."
+      },
+      {
+        "en": "Winter",
+        "kk": "Қыс",
+        "example": "It is very cold in winter."
+      },
+      {
+        "en": "Umbrella",
+        "kk": "Қолшатыр",
+        "example": "Take an umbrella."
+      },
+      {
+        "en": "Weather",
+        "kk": "Ауа райы",
+        "example": "What is the weather like?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "weather-1",
+        "type": "choice",
+        "prompt": "How do you say «Жаңбырлы» in English?",
+        "promptKk": "«Жаңбырлы» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Windy",
+          "Snowy",
+          "Rainy"
+        ],
+        "answer": "Rainy"
+      },
+      {
+        "id": "weather-2",
+        "type": "fill",
+        "prompt": "It is ___. Take an umbrella.",
+        "promptKk": "Қолшатыр алу керек. Ауа райы қандай?",
+        "options": [
+          "rainy",
+          "sunny",
+          "hot"
+        ],
+        "answer": "rainy"
+      },
+      {
+        "id": "weather-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Sunny",
+            "right": "Күн ашық"
+          },
+          {
+            "left": "Cloudy",
+            "right": "Бұлтты"
+          },
+          {
+            "left": "Windy",
+            "right": "Желді"
+          },
+          {
+            "left": "Snowy",
+            "right": "Қарлы"
+          },
+          {
+            "left": "Cold",
+            "right": "Суық"
+          }
+        ],
+        "answer": {
+          "Sunny": "Күн ашық",
+          "Cloudy": "Бұлтты",
+          "Windy": "Желді",
+          "Snowy": "Қарлы",
+          "Cold": "Суық"
+        }
+      },
+      {
+        "id": "weather-4",
+        "type": "choice",
+        "prompt": "When do we say «It is snowy»?",
+        "promptKk": "«It is snowy» қашан айтылады?",
+        "options": [
+          "at noon",
+          "in winter",
+          "in summer"
+        ],
+        "answer": "in winter"
+      },
+      {
+        "id": "weather-5",
+        "type": "fill",
+        "prompt": "___ is cold today.",
+        "promptKk": "Бүгін суық.",
+        "options": [
+          "He",
+          "There",
+          "It"
+        ],
+        "answer": "It",
+        "explanationKk": "Ауа райы туралы айтқанда бастауыш ретінде «it» қойылады."
+      },
+      {
+        "id": "weather-6",
+        "type": "choice",
+        "prompt": "What does «Spring» mean?",
+        "promptKk": "«Spring» қазақша не білдіреді?",
+        "options": [
+          "Ауа райы",
+          "Көктем",
+          "Қыс"
+        ],
+        "answer": "Көктем"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде «Бүгін суық» деп бастауышсыз айтамыз. Ағылшын тілінде бастауыш міндетті: «It is cold today» — «it» ауа райы туралы сөйлемдерде бос бастауыш қызметін атқарады.",
+      "Жыл мезгілінің алдына «in» қоямыз: «in winter», «in summer».",
+      "Сұрақ: «What is the weather like?» — «Ауа райы қандай?». Жауап: «It is sunny and warm»."
+    ]
+  },
+  {
+    "id": "clothes",
+    "slug": "clothes",
+    "title": "Clothes",
+    "titleKk": "Киім",
+    "topic": "clothes",
+    "level": "A1",
+    "order": 17,
+    "durationMin": 9,
+    "vocabulary": [
+      {
+        "en": "Shirt",
+        "kk": "Көйлек (жейде)",
+        "example": "He wears a white shirt."
+      },
+      {
+        "en": "Dress",
+        "kk": "Көйлек (әйелдер)",
+        "example": "She has a red dress."
+      },
+      {
+        "en": "Trousers",
+        "kk": "Шалбар",
+        "example": "My trousers are black."
+      },
+      {
+        "en": "Jacket",
+        "kk": "Күртеше",
+        "example": "Put on your jacket."
+      },
+      {
+        "en": "Coat",
+        "kk": "Пальто / қысқы сырт киім",
+        "example": "I wear a coat in winter."
+      },
+      {
+        "en": "Shoes",
+        "kk": "Аяқ киім",
+        "example": "My shoes are new."
+      },
+      {
+        "en": "Hat",
+        "kk": "Бөрік / қалпақ",
+        "example": "The hat is warm."
+      },
+      {
+        "en": "Socks",
+        "kk": "Шұлық",
+        "example": "I need clean socks."
+      },
+      {
+        "en": "T-shirt",
+        "kk": "Футболка",
+        "example": "I like this T-shirt."
+      },
+      {
+        "en": "Scarf",
+        "kk": "Орамал / шарф",
+        "example": "She wears a scarf."
+      },
+      {
+        "en": "Wear",
+        "kk": "Кию",
+        "example": "I wear a jacket today."
+      },
+      {
+        "en": "Put on",
+        "kk": "Киіп алу",
+        "example": "Put on your hat."
+      },
+      {
+        "en": "Size",
+        "kk": "Өлшем",
+        "example": "What size do you wear?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "clothes-1",
+        "type": "choice",
+        "prompt": "How do you say «Күртеше» in English?",
+        "promptKk": "«Күртеше» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "T-shirt",
+          "Jacket",
+          "Socks"
+        ],
+        "answer": "Jacket"
+      },
+      {
+        "id": "clothes-2",
+        "type": "fill",
+        "prompt": "My trousers ___ black.",
+        "promptKk": "Менің шалбарым қара.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": "are",
+        "explanationKk": "«Trousers» әрқашан көпше, сондықтан «are»."
+      },
+      {
+        "id": "clothes-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Dress",
+            "right": "Көйлек (әйелдер)"
+          },
+          {
+            "left": "Trousers",
+            "right": "Шалбар"
+          },
+          {
+            "left": "Coat",
+            "right": "Пальто / қысқы сырт киім"
+          },
+          {
+            "left": "Shoes",
+            "right": "Аяқ киім"
+          },
+          {
+            "left": "Hat",
+            "right": "Бөрік / қалпақ"
+          }
+        ],
+        "answer": {
+          "Dress": "Көйлек (әйелдер)",
+          "Trousers": "Шалбар",
+          "Coat": "Пальто / қысқы сырт киім",
+          "Shoes": "Аяқ киім",
+          "Hat": "Бөрік / қалпақ"
+        }
+      },
+      {
+        "id": "clothes-4",
+        "type": "choice",
+        "prompt": "Which word is for your feet?",
+        "promptKk": "Қай сөз аяққа киіледі?",
+        "options": [
+          "shoes",
+          "hat",
+          "scarf"
+        ],
+        "answer": "shoes"
+      },
+      {
+        "id": "clothes-5",
+        "type": "fill",
+        "prompt": "I ___ a coat in winter.",
+        "promptKk": "Қыста мен пальто киемін.",
+        "options": [
+          "wearing",
+          "wear",
+          "wears"
+        ],
+        "answer": "wear"
+      },
+      {
+        "id": "clothes-6",
+        "type": "choice",
+        "prompt": "What does «Scarf» mean?",
+        "promptKk": "«Scarf» қазақша не білдіреді?",
+        "options": [
+          "Орамал / шарф",
+          "Көйлек (әйелдер)",
+          "Күртеше"
+        ],
+        "answer": "Орамал / шарф"
+      }
+    ],
+    "tips": [
+      "«Trousers», «shoes», «socks», «glasses» әрқашан көпше түрде тұрады. Қазақша «шалбар» — жекеше, ал ағылшынша «trousers are», «my trousers are black».",
+      "«A pair of» — жұп: «a pair of shoes», «a pair of trousers».",
+      "«Wear» — үстінде киіп жүру (күйі), «put on» — киіп алу (әрекет)."
+    ]
+  },
+  {
+    "id": "cafe-ordering",
+    "slug": "cafe-ordering",
+    "title": "At the Café",
+    "titleKk": "Кафеде",
+    "topic": "cafe",
+    "level": "A1",
+    "order": 18,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Menu",
+        "kk": "Мәзір",
+        "example": "Can I see the menu, please?"
+      },
+      {
+        "en": "Order",
+        "kk": "Тапсырыс беру",
+        "example": "I would like to order."
+      },
+      {
+        "en": "Waiter",
+        "kk": "Даяшы (ер)",
+        "example": "The waiter is friendly."
+      },
+      {
+        "en": "Bill",
+        "kk": "Шот",
+        "example": "Can I have the bill, please?"
+      },
+      {
+        "en": "Coffee",
+        "kk": "Кофе",
+        "example": "A coffee, please."
+      },
+      {
+        "en": "Juice",
+        "kk": "Шырын",
+        "example": "I would like orange juice."
+      },
+      {
+        "en": "Sandwich",
+        "kk": "Сэндвич",
+        "example": "A cheese sandwich, please."
+      },
+      {
+        "en": "Salad",
+        "kk": "Салат",
+        "example": "The salad is fresh."
+      },
+      {
+        "en": "Delicious",
+        "kk": "Дәмді",
+        "example": "This soup is delicious."
+      },
+      {
+        "en": "Drink",
+        "kk": "Сусын / ішу",
+        "example": "What would you like to drink?"
+      },
+      {
+        "en": "Would like",
+        "kk": "Қалау (сыпайы)",
+        "example": "I would like some tea."
+      },
+      {
+        "en": "How much",
+        "kk": "Қанша тұрады",
+        "example": "How much is the coffee?"
+      },
+      {
+        "en": "Table for two",
+        "kk": "Екі адамға арналған үстел",
+        "example": "A table for two, please."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "cafe-ordering-1",
+        "type": "choice",
+        "prompt": "How do you say «Кофе» in English?",
+        "promptKk": "«Кофе» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Coffee",
+          "Drink",
+          "Would like"
+        ],
+        "answer": "Coffee"
+      },
+      {
+        "id": "cafe-ordering-2",
+        "type": "fill",
+        "prompt": "I ___ like a tea, please.",
+        "promptKk": "Мен шай алғым келеді (сыпайы).",
+        "options": [
+          "do",
+          "would",
+          "am"
+        ],
+        "answer": "would",
+        "explanationKk": "Сыпайы өтініш: «I would like…»."
+      },
+      {
+        "id": "cafe-ordering-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Waiter",
+            "right": "Даяшы (ер)"
+          },
+          {
+            "left": "Bill",
+            "right": "Шот"
+          },
+          {
+            "left": "Juice",
+            "right": "Шырын"
+          },
+          {
+            "left": "Sandwich",
+            "right": "Сэндвич"
+          },
+          {
+            "left": "Salad",
+            "right": "Салат"
+          }
+        ],
+        "answer": {
+          "Waiter": "Даяшы (ер)",
+          "Bill": "Шот",
+          "Juice": "Шырын",
+          "Sandwich": "Сэндвич",
+          "Salad": "Салат"
+        }
+      },
+      {
+        "id": "cafe-ordering-4",
+        "type": "choice",
+        "prompt": "How do you ask the price?",
+        "promptKk": "Бағасын қалай сұрайсың?",
+        "options": [
+          "How many coffee?",
+          "What time coffee?",
+          "How much is the coffee?"
+        ],
+        "answer": "How much is the coffee?",
+        "explanationKk": "Баға туралы «how much» деп сұраймыз."
+      },
+      {
+        "id": "cafe-ordering-5",
+        "type": "fill",
+        "prompt": "Can I have the ___, please?",
+        "promptKk": "Шотты әкелесіз бе?",
+        "options": [
+          "bill",
+          "menu",
+          "salad"
+        ],
+        "answer": "bill",
+        "explanationKk": "«Bill» — төлейтін шот. «Menu» — мәзір."
+      },
+      {
+        "id": "cafe-ordering-6",
+        "type": "choice",
+        "prompt": "What does «Would like» mean?",
+        "promptKk": "«Would like» қазақша не білдіреді?",
+        "options": [
+          "Шот",
+          "Шырын",
+          "Қалау (сыпайы)"
+        ],
+        "answer": "Қалау (сыпайы)"
+      }
+    ],
+    "tips": [
+      "«I want» сәл тікелей естіледі. Кафеде сыпайы түрде «I would like…» (қысқаша «I'd like…») дейміз: «I'd like a tea, please».",
+      "Сұрақта «Would you like…?» — ұсыныс: «Would you like some water?» — жауап: «Yes, please» немесе «No, thank you».",
+      "«Please» сөзін ұмытпа: «Can I have a coffee, please?»"
+    ]
+  },
+  {
+    "id": "describing-people",
+    "slug": "describing-people",
+    "title": "Describing People",
+    "titleKk": "Адамды сипаттау",
+    "topic": "adjectives",
+    "level": "A1",
+    "order": 19,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Tall",
+        "kk": "Бойшаң",
+        "example": "My brother is tall."
+      },
+      {
+        "en": "Short",
+        "kk": "Аласа бойлы / қысқа",
+        "example": "She is short."
+      },
+      {
+        "en": "Young",
+        "kk": "Жас",
+        "example": "My sister is young."
+      },
+      {
+        "en": "Old",
+        "kk": "Қарт / ескі",
+        "example": "My grandfather is old."
+      },
+      {
+        "en": "Beautiful",
+        "kk": "Әдемі",
+        "example": "She is a beautiful girl."
+      },
+      {
+        "en": "Handsome",
+        "kk": "Келбетті (ер адам)",
+        "example": "He is a handsome man."
+      },
+      {
+        "en": "Funny",
+        "kk": "Күлкілі",
+        "example": "My friend is funny."
+      },
+      {
+        "en": "Kind",
+        "kk": "Мейірімді",
+        "example": "Our teacher is kind."
+      },
+      {
+        "en": "Clever",
+        "kk": "Ақылды",
+        "example": "He is a clever boy."
+      },
+      {
+        "en": "Strong",
+        "kk": "Күшті",
+        "example": "My father is strong."
+      },
+      {
+        "en": "Quiet",
+        "kk": "Томаға-тұйық / тыныш",
+        "example": "She is quiet in class."
+      },
+      {
+        "en": "Hair",
+        "kk": "Шаш",
+        "example": "She has long dark hair."
+      },
+      {
+        "en": "Have got",
+        "kk": "Бар (меншік)",
+        "example": "I have got brown eyes."
+      },
+      {
+        "en": "Look like",
+        "kk": "Ұқсау / көрінісі",
+        "example": "What does he look like?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "describing-people-1",
+        "type": "choice",
+        "prompt": "How do you say «Әдемі» in English?",
+        "promptKk": "«Әдемі» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Strong",
+          "Quiet",
+          "Beautiful"
+        ],
+        "answer": "Beautiful"
+      },
+      {
+        "id": "describing-people-2",
+        "type": "fill",
+        "prompt": "She ___ tall.",
+        "promptKk": "Ол бойшаң.",
+        "options": [
+          "is",
+          "are",
+          "has"
+        ],
+        "answer": "is",
+        "explanationKk": "Сын есімнің алдында «is/am/are» қажет."
+      },
+      {
+        "id": "describing-people-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Tall",
+            "right": "Бойшаң"
+          },
+          {
+            "left": "Short",
+            "right": "Аласа бойлы / қысқа"
+          },
+          {
+            "left": "Young",
+            "right": "Жас"
+          },
+          {
+            "left": "Old",
+            "right": "Қарт / ескі"
+          },
+          {
+            "left": "Handsome",
+            "right": "Келбетті (ер адам)"
+          }
+        ],
+        "answer": {
+          "Tall": "Бойшаң",
+          "Short": "Аласа бойлы / қысқа",
+          "Young": "Жас",
+          "Old": "Қарт / ескі",
+          "Handsome": "Келбетті (ер адам)"
+        }
+      },
+      {
+        "id": "describing-people-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "He kind a man.",
+          "He is a kind man.",
+          "He is kind man."
+        ],
+        "answer": "He is a kind man.",
+        "explanationKk": "Адам туралы айтқанда «a» артикльді ұмытпа: a kind man."
+      },
+      {
+        "id": "describing-people-5",
+        "type": "fill",
+        "prompt": "He has ___ hair.",
+        "promptKk": "Оның шашы қара және қысқа.",
+        "options": [
+          "black short",
+          "shorts black",
+          "short black"
+        ],
+        "answer": "short black",
+        "explanationKk": "Ағылшын тілінде сын есімдер зат есімнің алдында тұрады және көпше болмайды."
+      },
+      {
+        "id": "describing-people-6",
+        "type": "choice",
+        "prompt": "What does «Hair» mean?",
+        "promptKk": "«Hair» қазақша не білдіреді?",
+        "options": [
+          "Келбетті (ер адам)",
+          "Шаш",
+          "Қарт / ескі"
+        ],
+        "answer": "Шаш"
+      }
+    ],
+    "tips": [
+      "Қазақша «Ол бойшаң» деп айтамыз. Ағылшынша «He is tall» — «is» қосу міндетті. Бұл жерде «to be» ұмытылмасын.",
+      "Сын есім зат есімнің алдында: «a tall man», «a kind teacher». Артикльді де ұмытпа: «He is a kind man».",
+      "Сыртқы келбетін сұрау: «What does he look like?» — «Ол қандай көрінеді?». «What is he like?» — мінезі қандай екенін сұрайды."
+    ]
+  },
+  {
+    "id": "friends",
+    "slug": "friends",
+    "title": "Friends",
+    "titleKk": "Достар",
+    "topic": "friends",
+    "level": "A1",
+    "order": 20,
+    "durationMin": 9,
+    "vocabulary": [
+      {
+        "en": "Friend",
+        "kk": "Дос",
+        "example": "Ali is my friend."
+      },
+      {
+        "en": "Play",
+        "kk": "Ойнау",
+        "example": "We play football."
+      },
+      {
+        "en": "Share",
+        "kk": "Бөлісу",
+        "example": "I share my lunch."
+      },
+      {
+        "en": "Help",
+        "kk": "Көмектесу",
+        "example": "I help my friend."
+      },
+      {
+        "en": "Happy",
+        "kk": "Қуанышты",
+        "example": "I am happy today."
+      },
+      {
+        "en": "Kind",
+        "kk": "Мейірімді",
+        "example": "She is kind."
+      },
+      {
+        "en": "Like",
+        "kk": "Ұнату",
+        "example": "I like my friends."
+      },
+      {
+        "en": "Love",
+        "kk": "Жақсы көру",
+        "example": "I love my family."
+      },
+      {
+        "en": "Can",
+        "kk": "Істей алу",
+        "example": "I can swim."
+      },
+      {
+        "en": "Talk",
+        "kk": "Сөйлесу",
+        "example": "We talk every day."
+      },
+      {
+        "en": "Together",
+        "kk": "Бірге",
+        "example": "We study together."
+      },
+      {
+        "en": "Visit",
+        "kk": "Қонаққа бару",
+        "example": "I visit my friend on Sunday."
+      },
+      {
+        "en": "Laugh",
+        "kk": "Күлу",
+        "example": "We laugh a lot."
+      },
+      {
+        "en": "Best friend",
+        "kk": "Ең жақын дос",
+        "example": "She is my best friend."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "friends-1",
+        "type": "choice",
+        "prompt": "How do you say «Мейірімді» in English?",
+        "promptKk": "«Мейірімді» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Laugh",
+          "Kind",
+          "Visit"
+        ],
+        "answer": "Kind"
+      },
+      {
+        "id": "friends-2",
+        "type": "fill",
+        "prompt": "She is my best ___.",
+        "promptKk": "Ол менің ең жақын досым.",
+        "options": [
+          "play",
+          "cold",
+          "friend"
+        ],
+        "answer": "friend"
+      },
+      {
+        "id": "friends-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Play",
+            "right": "Ойнау"
+          },
+          {
+            "left": "Share",
+            "right": "Бөлісу"
+          },
+          {
+            "left": "Help",
+            "right": "Көмектесу"
+          },
+          {
+            "left": "Happy",
+            "right": "Қуанышты"
+          },
+          {
+            "left": "Like",
+            "right": "Ұнату"
+          }
+        ],
+        "answer": {
+          "Play": "Ойнау",
+          "Share": "Бөлісу",
+          "Help": "Көмектесу",
+          "Happy": "Қуанышты",
+          "Like": "Ұнату"
+        }
+      },
+      {
+        "id": "friends-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "She does not like tea.",
+          "She does not likes tea.",
+          "She not like tea."
+        ],
+        "answer": "She does not like tea.",
+        "explanationKk": "«Does» болса, негізгі етістік бастапқы түрінде тұрады: like."
+      },
+      {
+        "id": "friends-5",
+        "type": "fill",
+        "prompt": "He ___ swim.",
+        "promptKk": "Ол жүзе алады.",
+        "options": [
+          "is can",
+          "can",
+          "cans"
+        ],
+        "answer": "can",
+        "explanationKk": "«Can» барлық жақта өзгермейді: he can, she can."
+      },
+      {
+        "id": "friends-6",
+        "type": "choice",
+        "prompt": "What does «Laugh» mean?",
+        "promptKk": "«Laugh» қазақша не білдіреді?",
+        "options": [
+          "Күлу",
+          "Мейірімді",
+          "Жақсы көру"
+        ],
+        "answer": "Күлу"
+      }
+    ],
+    "tips": [
+      "«Can» — істей алу. «Can» сөзінен кейін етістік өзгермейді, «to» қосылмайды: «I can swim», «She can swim» («cans» емес).",
+      "«Like + етістік-ing»: «I like playing football». Қазақшада «Мен футбол ойнағанды ұнатамын».",
+      "Болымсыз түрі: «I do not like…» немесе «She does not like…». «Does» болғанда етістікке «-s» қосылмайды: «She does not like», «She does not likes» емес."
+    ]
+  },
+  {
+    "id": "hobbies",
+    "slug": "hobbies",
+    "title": "Hobbies and Free Time",
+    "titleKk": "Хобби және бос уақыт",
+    "topic": "hobbies",
+    "level": "A1",
+    "order": 21,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Hobby",
+        "kk": "Хобби",
+        "example": "My hobby is drawing."
+      },
+      {
+        "en": "Free time",
+        "kk": "Бос уақыт",
+        "example": "I read in my free time."
+      },
+      {
+        "en": "Football",
+        "kk": "Футбол",
+        "example": "We play football on Saturday."
+      },
+      {
+        "en": "Music",
+        "kk": "Музыка",
+        "example": "I listen to music."
+      },
+      {
+        "en": "Draw",
+        "kk": "Сурет салу",
+        "example": "I like to draw."
+      },
+      {
+        "en": "Swim",
+        "kk": "Жүзу",
+        "example": "They swim in the lake."
+      },
+      {
+        "en": "Read",
+        "kk": "Оқу",
+        "example": "I read before bed."
+      },
+      {
+        "en": "Sing",
+        "kk": "Ән айту",
+        "example": "She sings very well."
+      },
+      {
+        "en": "Dance",
+        "kk": "Билеу",
+        "example": "We dance at parties."
+      },
+      {
+        "en": "Cook",
+        "kk": "Тамақ әзірлеу",
+        "example": "My dad likes to cook."
+      },
+      {
+        "en": "Walk",
+        "kk": "Серуендеу",
+        "example": "I walk in the park."
+      },
+      {
+        "en": "Cycle",
+        "kk": "Велосипед тебу",
+        "example": "He cycles to work."
+      },
+      {
+        "en": "Chess",
+        "kk": "Шахмат",
+        "example": "I play chess with my uncle."
+      },
+      {
+        "en": "Photo",
+        "kk": "Фото",
+        "example": "I take photos."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hobbies-1",
+        "type": "choice",
+        "prompt": "How do you say «Оқу» in English?",
+        "promptKk": "«Оқу» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Read",
+          "Photo",
+          "Hobby"
+        ],
+        "answer": "Read"
+      },
+      {
+        "id": "hobbies-2",
+        "type": "fill",
+        "prompt": "I like ___ football.",
+        "promptKk": "Мен футбол ойнағанды ұнатамын.",
+        "options": [
+          "plays",
+          "playing",
+          "play"
+        ],
+        "answer": "playing",
+        "explanationKk": "«Like» сөзінен кейін «-ing» түрі тұрады: like playing."
+      },
+      {
+        "id": "hobbies-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Football",
+            "right": "Футбол"
+          },
+          {
+            "left": "Music",
+            "right": "Музыка"
+          },
+          {
+            "left": "Draw",
+            "right": "Сурет салу"
+          },
+          {
+            "left": "Swim",
+            "right": "Жүзу"
+          },
+          {
+            "left": "Sing",
+            "right": "Ән айту"
+          }
+        ],
+        "answer": {
+          "Football": "Футбол",
+          "Music": "Музыка",
+          "Draw": "Сурет салу",
+          "Swim": "Жүзу",
+          "Sing": "Ән айту"
+        }
+      },
+      {
+        "id": "hobbies-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "I play on chess Sunday.",
+          "I chess play on Sunday.",
+          "I play chess on Sunday."
+        ],
+        "answer": "I play chess on Sunday.",
+        "explanationKk": "Ағылшын тілінде тәртіп: бастауыш — етістік — толықтауыш — уақыт."
+      },
+      {
+        "id": "hobbies-5",
+        "type": "fill",
+        "prompt": "She ___ very well.",
+        "promptKk": "Ол өте жақсы ән айтады.",
+        "options": [
+          "sings",
+          "sing",
+          "singing"
+        ],
+        "answer": "sings",
+        "explanationKk": "«She» болғандықтан «-s» қосылады."
+      },
+      {
+        "id": "hobbies-6",
+        "type": "choice",
+        "prompt": "What does «Photo» mean?",
+        "promptKk": "«Photo» қазақша не білдіреді?",
+        "options": [
+          "Ән айту",
+          "Тамақ әзірлеу",
+          "Фото"
+        ],
+        "answer": "Фото"
+      }
+    ],
+    "tips": [
+      "Қазақшада «Мен футбол ойнағанды жақсы көремін». Ағылшынша: «I like playing football» немесе «I like to play football». «Like» сөзінен кейін «-ing» немесе «to + етістік» тұрады.",
+      "Ойындарға «play» (play football, play chess), ал музыкалық аспаптарға «play the» (play the guitar) қолданылады. «Dance», «sing», «swim» — өзі жеткілікті.",
+      "Сұрақ: «What do you do in your free time?» Жауап: «I read and play chess.»"
+    ]
+  },
+  {
+    "id": "town-places",
+    "slug": "town-places",
+    "title": "Places in Town",
+    "titleKk": "Қаладағы орындар",
+    "topic": "town",
+    "level": "A1",
+    "order": 22,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Town",
+        "kk": "Қала (шағын)",
+        "example": "My town is small."
+      },
+      {
+        "en": "Street",
+        "kk": "Көше",
+        "example": "The shop is on Main Street."
+      },
+      {
+        "en": "Shop",
+        "kk": "Дүкен",
+        "example": "There is a shop near my house."
+      },
+      {
+        "en": "Supermarket",
+        "kk": "Супермаркет",
+        "example": "We buy food at the supermarket."
+      },
+      {
+        "en": "Bank",
+        "kk": "Банк",
+        "example": "The bank is next to the post office."
+      },
+      {
+        "en": "Hospital",
+        "kk": "Аурухана",
+        "example": "The hospital is far from here."
+      },
+      {
+        "en": "School",
+        "kk": "Мектеп",
+        "example": "My school is big."
+      },
+      {
+        "en": "Park",
+        "kk": "Саябақ",
+        "example": "We walk in the park."
+      },
+      {
+        "en": "Library",
+        "kk": "Кітапхана",
+        "example": "I read in the library."
+      },
+      {
+        "en": "Post office",
+        "kk": "Пошта",
+        "example": "The post office is open."
+      },
+      {
+        "en": "Market",
+        "kk": "Базар",
+        "example": "We buy fruit at the market."
+      },
+      {
+        "en": "Bus stop",
+        "kk": "Аялдама",
+        "example": "The bus stop is near the school."
+      },
+      {
+        "en": "Next to",
+        "kk": "Қасында",
+        "example": "The bank is next to the shop."
+      },
+      {
+        "en": "Opposite",
+        "kk": "Қарама-қарсы",
+        "example": "The park is opposite the school."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "town-places-1",
+        "type": "choice",
+        "prompt": "How do you say «Саябақ» in English?",
+        "promptKk": "«Саябақ» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Street",
+          "Shop",
+          "Park"
+        ],
+        "answer": "Park"
+      },
+      {
+        "id": "town-places-2",
+        "type": "fill",
+        "prompt": "The bank is ___ to the shop.",
+        "promptKk": "Банк дүкеннің қасында.",
+        "options": [
+          "next",
+          "near",
+          "between"
+        ],
+        "answer": "next",
+        "explanationKk": "«Next to» — тіркес, бөлек айтылмайды."
+      },
+      {
+        "id": "town-places-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Street",
+            "right": "Көше"
+          },
+          {
+            "left": "Shop",
+            "right": "Дүкен"
+          },
+          {
+            "left": "Supermarket",
+            "right": "Супермаркет"
+          },
+          {
+            "left": "Bank",
+            "right": "Банк"
+          },
+          {
+            "left": "Hospital",
+            "right": "Аурухана"
+          }
+        ],
+        "answer": {
+          "Street": "Көше",
+          "Shop": "Дүкен",
+          "Supermarket": "Супермаркет",
+          "Bank": "Банк",
+          "Hospital": "Аурухана"
+        }
+      },
+      {
+        "id": "town-places-4",
+        "type": "choice",
+        "prompt": "Where do you borrow books?",
+        "promptKk": "Кітапты қайдан алуға болады?",
+        "options": [
+          "at the bus stop",
+          "at the library",
+          "at the bank"
+        ],
+        "answer": "at the library"
+      },
+      {
+        "id": "town-places-5",
+        "type": "fill",
+        "prompt": "We go ___ the market on Saturday.",
+        "promptKk": "Біз сенбіде базарға барамыз.",
+        "options": [
+          "in",
+          "at",
+          "to"
+        ],
+        "answer": "to",
+        "explanationKk": "Бағыт болса, «to» қолданылады."
+      },
+      {
+        "id": "town-places-6",
+        "type": "choice",
+        "prompt": "What does «Town» mean?",
+        "promptKk": "«Town» қазақша не білдіреді?",
+        "options": [
+          "Аялдама",
+          "Қала (шағын)",
+          "Пошта"
+        ],
+        "answer": "Қала (шағын)"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде орын мен бағытты септік жалғаулары береді: «мектепте» (-те), «мектепке» (-ке). Ағылшын тілінде олардың орнына предлогтар қолданылады: «at school», «to school», «in the park».",
+      "«In» — ішінде (in the park, in the city), «at» — белгілі бір нүктеде (at the bus stop, at school), «to» — бағытқа қарай (go to the market).",
+      "«Next to» — қасында, «opposite» — қарсы жағында, «near» — жақын, «between» — арасында."
+    ]
+  },
+  {
+    "id": "directions",
+    "slug": "directions",
+    "title": "Asking for Directions",
+    "titleKk": "Жол сұрау",
+    "topic": "directions",
+    "level": "A1",
+    "order": 23,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Turn left",
+        "kk": "Солға бұрыл",
+        "example": "Turn left at the bank."
+      },
+      {
+        "en": "Turn right",
+        "kk": "Оңға бұрыл",
+        "example": "Turn right at the corner."
+      },
+      {
+        "en": "Go straight",
+        "kk": "Тура жүр",
+        "example": "Go straight for two minutes."
+      },
+      {
+        "en": "Corner",
+        "kk": "Бұрыш",
+        "example": "The cafe is on the corner."
+      },
+      {
+        "en": "Traffic lights",
+        "kk": "Бағдаршам",
+        "example": "Turn left at the traffic lights."
+      },
+      {
+        "en": "Crossroads",
+        "kk": "Төрт жол қиылысы",
+        "example": "Go to the crossroads."
+      },
+      {
+        "en": "Bridge",
+        "kk": "Көпір",
+        "example": "Cross the bridge."
+      },
+      {
+        "en": "Far",
+        "kk": "Алыс",
+        "example": "Is it far from here?"
+      },
+      {
+        "en": "Near",
+        "kk": "Жақын",
+        "example": "The park is near."
+      },
+      {
+        "en": "Behind",
+        "kk": "Артында",
+        "example": "The shop is behind the school."
+      },
+      {
+        "en": "In front of",
+        "kk": "Алдында",
+        "example": "The bus stop is in front of the bank."
+      },
+      {
+        "en": "Between",
+        "kk": "Арасында",
+        "example": "It is between the bank and the shop."
+      },
+      {
+        "en": "Lost",
+        "kk": "Адасқан",
+        "example": "Excuse me, I am lost."
+      },
+      {
+        "en": "Map",
+        "kk": "Карта",
+        "example": "Can you show me on the map?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "directions-1",
+        "type": "choice",
+        "prompt": "How do you say «Жақын» in English?",
+        "promptKk": "«Жақын» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Traffic lights",
+          "Near",
+          "Corner"
+        ],
+        "answer": "Near"
+      },
+      {
+        "id": "directions-2",
+        "type": "fill",
+        "prompt": "Excuse me, where ___ the bank?",
+        "promptKk": "Кешіріңіз, банк қайда?",
+        "options": [
+          "are",
+          "am",
+          "is"
+        ],
+        "answer": "is",
+        "explanationKk": "Бір орын туралы сұрағанда «where is»."
+      },
+      {
+        "id": "directions-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Go straight",
+            "right": "Тура жүр"
+          },
+          {
+            "left": "Corner",
+            "right": "Бұрыш"
+          },
+          {
+            "left": "Traffic lights",
+            "right": "Бағдаршам"
+          },
+          {
+            "left": "Crossroads",
+            "right": "Төрт жол қиылысы"
+          },
+          {
+            "left": "Bridge",
+            "right": "Көпір"
+          }
+        ],
+        "answer": {
+          "Go straight": "Тура жүр",
+          "Corner": "Бұрыш",
+          "Traffic lights": "Бағдаршам",
+          "Crossroads": "Төрт жол қиылысы",
+          "Bridge": "Көпір"
+        }
+      },
+      {
+        "id": "directions-4",
+        "type": "choice",
+        "prompt": "What does «turn right» mean?",
+        "promptKk": "«Turn right» не білдіреді?",
+        "options": [
+          "Оңға бұрыл",
+          "Солға бұрыл",
+          "Тоқта"
+        ],
+        "answer": "Оңға бұрыл"
+      },
+      {
+        "id": "directions-5",
+        "type": "fill",
+        "prompt": "Go ___ and then turn left.",
+        "promptKk": "Тура жүріп, содан кейін солға бұрыл.",
+        "options": [
+          "opposite",
+          "straight",
+          "right"
+        ],
+        "answer": "straight"
+      },
+      {
+        "id": "directions-6",
+        "type": "choice",
+        "prompt": "What does «Turn right» mean?",
+        "promptKk": "«Turn right» қазақша не білдіреді?",
+        "options": [
+          "Оңға бұрыл",
+          "Арасында",
+          "Карта"
+        ],
+        "answer": "Оңға бұрыл"
+      }
+    ],
+    "tips": [
+      "Сыпайы сұрау: «Excuse me, where is the bank, please?» — «Кешіріңіз, банк қайда?». Қазақша «қайда» сұрағы ағылшынша «where» сөзінен басталады және «is» қосылады.",
+      "«Turn left / right» — бұйрық райы, бастауыш керек емес. Қазақ тілінде де «Солға бұрылыңыз». Етістік тура осылай бастапқы түрінде тұрады.",
+      "«Is it far?» — «Алыс па?». Жауап: «No, it's five minutes on foot.» («Жаяу бес минут»)."
+    ]
+  },
+  {
+    "id": "review",
+    "slug": "review",
+    "title": "Review",
+    "titleKk": "Қайталау",
+    "topic": "review",
+    "level": "A1",
+    "order": 24,
+    "durationMin": 12,
+    "vocabulary": [
+      {
+        "en": "Hello",
+        "kk": "Сәлем",
+        "example": "Hello, friend!"
+      },
+      {
+        "en": "Mother",
+        "kk": "Ана",
+        "example": "I love my mother."
+      },
+      {
+        "en": "Red",
+        "kk": "Қызыл",
+        "example": "I have a red bag."
+      },
+      {
+        "en": "Cat",
+        "kk": "Мысық",
+        "example": "The cat is on the bed."
+      },
+      {
+        "en": "Apple",
+        "kk": "Алма",
+        "example": "I eat an apple."
+      },
+      {
+        "en": "Happy",
+        "kk": "Қуанышты",
+        "example": "I am happy!"
+      },
+      {
+        "en": "Monday",
+        "kk": "Дүйсенбі",
+        "example": "I work on Monday."
+      },
+      {
+        "en": "Breakfast",
+        "kk": "Таңғы ас",
+        "example": "I eat breakfast at seven."
+      },
+      {
+        "en": "Window",
+        "kk": "Терезе",
+        "example": "Open the window, please."
+      },
+      {
+        "en": "Cold",
+        "kk": "Суық",
+        "example": "It is cold today."
+      },
+      {
+        "en": "Shoes",
+        "kk": "Аяқ киім",
+        "example": "My shoes are new."
+      },
+      {
+        "en": "Library",
+        "kk": "Кітапхана",
+        "example": "I read in the library."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "review-1",
+        "type": "choice",
+        "prompt": "How do you say «Кітапхана» in English?",
+        "promptKk": "«Кітапхана» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Library",
+          "Hello",
+          "Mother"
+        ],
+        "answer": "Library"
+      },
+      {
+        "id": "review-2",
+        "type": "fill",
+        "prompt": "I ___ a red apple.",
+        "promptKk": "Менде қызыл алма бар.",
+        "options": [
+          "is",
+          "have",
+          "has"
+        ],
+        "answer": "have",
+        "explanationKk": "«I» сөзімен «have» қолданылады."
+      },
+      {
+        "id": "review-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Red",
+            "right": "Қызыл"
+          },
+          {
+            "left": "Cat",
+            "right": "Мысық"
+          },
+          {
+            "left": "Apple",
+            "right": "Алма"
+          },
+          {
+            "left": "Monday",
+            "right": "Дүйсенбі"
+          },
+          {
+            "left": "Breakfast",
+            "right": "Таңғы ас"
+          }
+        ],
+        "answer": {
+          "Red": "Қызыл",
+          "Cat": "Мысық",
+          "Apple": "Алма",
+          "Monday": "Дүйсенбі",
+          "Breakfast": "Таңғы ас"
+        }
+      },
+      {
+        "id": "review-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "She a teacher.",
+          "She are teacher.",
+          "She is a teacher."
+        ],
+        "answer": "She is a teacher.",
+        "explanationKk": "«Is» және «a» екеуі де қажет."
+      },
+      {
+        "id": "review-5",
+        "type": "fill",
+        "prompt": "He ___ to school every day.",
+        "promptKk": "Ол күн сайын мектепке барады.",
+        "options": [
+          "goes",
+          "go",
+          "going"
+        ],
+        "answer": "goes"
+      },
+      {
+        "id": "review-6",
+        "type": "choice",
+        "prompt": "What does «Happy» mean?",
+        "promptKk": "«Happy» қазақша не білдіреді?",
+        "options": [
+          "Дүйсенбі",
+          "Терезе",
+          "Қуанышты"
+        ],
+        "answer": "Қуанышты"
+      }
+    ],
+    "tips": [
+      "Қайталау: «I am / you are / he is». Қазақ тілінде «болу» көмекші етістігі жоқ, ағылшын тілінде әрқашан бар.",
+      "Қайталау: «He works», «She goes» — үшінші жақта «-s». Көпше: «cats», «boxes».",
+      "Қайталау: тәртіп SVO («I eat bread»), «a / an / the» артикльдері, «in / on / at» предлогтары."
+    ]
+  },
+  {
+    "id": "shopping",
+    "slug": "shopping",
+    "title": "Shopping",
+    "titleKk": "Дүкенде",
+    "topic": "shopping",
+    "level": "A2",
+    "order": 25,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Buy",
+        "kk": "Сатып алу",
+        "example": "I want to buy a shirt."
+      },
+      {
+        "en": "Sell",
+        "kk": "Сату",
+        "example": "They sell fresh bread."
+      },
+      {
+        "en": "Price",
+        "kk": "Баға",
+        "example": "What is the price?"
+      },
+      {
+        "en": "Cheap",
+        "kk": "Арзан",
+        "example": "This bag is cheap."
+      },
+      {
+        "en": "Expensive",
+        "kk": "Қымбат",
+        "example": "The phone is expensive."
+      },
+      {
+        "en": "Money",
+        "kk": "Ақша",
+        "example": "I have no money today."
+      },
+      {
+        "en": "Change",
+        "kk": "Қайтарым ақша",
+        "example": "Here is your change."
+      },
+      {
+        "en": "Cash",
+        "kk": "Қолма-қол ақша",
+        "example": "Can I pay in cash?"
+      },
+      {
+        "en": "Card",
+        "kk": "Банк картасы",
+        "example": "I pay by card."
+      },
+      {
+        "en": "Discount",
+        "kk": "Жеңілдік",
+        "example": "There is a ten percent discount."
+      },
+      {
+        "en": "Try on",
+        "kk": "Киіп көру",
+        "example": "Can I try on this jacket?"
+      },
+      {
+        "en": "Receipt",
+        "kk": "Чек",
+        "example": "Keep your receipt."
+      },
+      {
+        "en": "Customer",
+        "kk": "Сатып алушы",
+        "example": "The customer is waiting."
+      },
+      {
+        "en": "Shop assistant",
+        "kk": "Сатушы",
+        "example": "The shop assistant helps me."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "shopping-1",
+        "type": "choice",
+        "prompt": "How do you say «Киіп көру» in English?",
+        "promptKk": "«Киіп көру» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Cash",
+          "Card",
+          "Try on"
+        ],
+        "answer": "Try on"
+      },
+      {
+        "id": "shopping-2",
+        "type": "fill",
+        "prompt": "How ___ is this bag?",
+        "promptKk": "Бұл сөмке қанша тұрады?",
+        "options": [
+          "much",
+          "many",
+          "long"
+        ],
+        "answer": "much",
+        "explanationKk": "Баға туралы «how much» деп сұраймыз."
+      },
+      {
+        "id": "shopping-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Buy",
+            "right": "Сатып алу"
+          },
+          {
+            "left": "Sell",
+            "right": "Сату"
+          },
+          {
+            "left": "Price",
+            "right": "Баға"
+          },
+          {
+            "left": "Expensive",
+            "right": "Қымбат"
+          },
+          {
+            "left": "Money",
+            "right": "Ақша"
+          }
+        ],
+        "answer": {
+          "Buy": "Сатып алу",
+          "Sell": "Сату",
+          "Price": "Баға",
+          "Expensive": "Қымбат",
+          "Money": "Ақша"
+        }
+      },
+      {
+        "id": "shopping-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "How many is these shoes?",
+          "How much are these shoes?",
+          "How much is these shoes?"
+        ],
+        "answer": "How much are these shoes?",
+        "explanationKk": "«Shoes» көпше, сондықтан «are» және «these»."
+      },
+      {
+        "id": "shopping-5",
+        "type": "fill",
+        "prompt": "Can I ___ on this jacket?",
+        "promptKk": "Бұл күртешені киіп көруге бола ма?",
+        "options": [
+          "put",
+          "wear",
+          "try"
+        ],
+        "answer": "try"
+      },
+      {
+        "id": "shopping-6",
+        "type": "choice",
+        "prompt": "What does «Cheap» mean?",
+        "promptKk": "«Cheap» қазақша не білдіреді?",
+        "options": [
+          "Ақша",
+          "Арзан",
+          "Сату"
+        ],
+        "answer": "Арзан"
+      }
+    ],
+    "tips": [
+      "Бағаны сұрау: «How much is this?» (бір зат), «How much are these?» (көп зат). Қазақша «Бұл қанша тұрады?» дегенмен бірдей.",
+      "«How much» — саналмайтын заттарға мен бағаға, «how many» — саналатын заттарға: «How many apples?»",
+      "«This/these» — жақын, «that/those» — алыс. «This shirt», «these shoes»."
+    ]
+  },
+  {
+    "id": "jobs-work",
+    "slug": "jobs-work",
+    "title": "Jobs and Work",
+    "titleKk": "Мамандықтар және жұмыс",
+    "topic": "work",
+    "level": "A2",
+    "order": 26,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Job",
+        "kk": "Жұмыс / мамандық",
+        "example": "What is your job?"
+      },
+      {
+        "en": "Work",
+        "kk": "Жұмыс істеу",
+        "example": "I work in a hospital."
+      },
+      {
+        "en": "Doctor",
+        "kk": "Дәрігер",
+        "example": "My aunt is a doctor."
+      },
+      {
+        "en": "Nurse",
+        "kk": "Мейірбике",
+        "example": "The nurse is kind."
+      },
+      {
+        "en": "Engineer",
+        "kk": "Инженер",
+        "example": "He is an engineer."
+      },
+      {
+        "en": "Driver",
+        "kk": "Жүргізуші",
+        "example": "My uncle is a taxi driver."
+      },
+      {
+        "en": "Cook",
+        "kk": "Аспаз",
+        "example": "The cook makes delicious plov."
+      },
+      {
+        "en": "Farmer",
+        "kk": "Фермер",
+        "example": "The farmer has many sheep."
+      },
+      {
+        "en": "Manager",
+        "kk": "Басшы / менеджер",
+        "example": "She is a manager at a bank."
+      },
+      {
+        "en": "Office",
+        "kk": "Кеңсе",
+        "example": "I work in an office."
+      },
+      {
+        "en": "Boss",
+        "kk": "Бастық",
+        "example": "My boss is friendly."
+      },
+      {
+        "en": "Colleague",
+        "kk": "Әріптес",
+        "example": "My colleague helps me."
+      },
+      {
+        "en": "Salary",
+        "kk": "Жалақы",
+        "example": "The salary is good."
+      },
+      {
+        "en": "Interview",
+        "kk": "Сұхбат",
+        "example": "I have a job interview tomorrow."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "jobs-work-1",
+        "type": "choice",
+        "prompt": "How do you say «Әріптес» in English?",
+        "promptKk": "«Әріптес» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Boss",
+          "Colleague",
+          "Office"
+        ],
+        "answer": "Colleague"
+      },
+      {
+        "id": "jobs-work-2",
+        "type": "fill",
+        "prompt": "She is ___ engineer.",
+        "promptKk": "Ол — инженер.",
+        "options": [
+          "a",
+          "the",
+          "an"
+        ],
+        "answer": "an",
+        "explanationKk": "«Engineer» дауыстыдан басталады, сондықтан «an»."
+      },
+      {
+        "id": "jobs-work-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Work",
+            "right": "Жұмыс істеу"
+          },
+          {
+            "left": "Doctor",
+            "right": "Дәрігер"
+          },
+          {
+            "left": "Nurse",
+            "right": "Мейірбике"
+          },
+          {
+            "left": "Driver",
+            "right": "Жүргізуші"
+          },
+          {
+            "left": "Cook",
+            "right": "Аспаз"
+          }
+        ],
+        "answer": {
+          "Work": "Жұмыс істеу",
+          "Doctor": "Дәрігер",
+          "Nurse": "Мейірбике",
+          "Driver": "Жүргізуші",
+          "Cook": "Аспаз"
+        }
+      },
+      {
+        "id": "jobs-work-4",
+        "type": "choice",
+        "prompt": "How do you ask about someone's job?",
+        "promptKk": "Біреудің мамандығын қалай сұрайсың?",
+        "options": [
+          "What do you do?",
+          "Who do you do?",
+          "Where is your job?"
+        ],
+        "answer": "What do you do?",
+        "explanationKk": "«What do you do?» — «Не жұмыс істейсің?» дегенді білдіреді."
+      },
+      {
+        "id": "jobs-work-5",
+        "type": "fill",
+        "prompt": "I work ___ a hospital.",
+        "promptKk": "Мен ауруханада жұмыс істеймін.",
+        "options": [
+          "to",
+          "in",
+          "on"
+        ],
+        "answer": "in"
+      },
+      {
+        "id": "jobs-work-6",
+        "type": "choice",
+        "prompt": "What does «Engineer» mean?",
+        "promptKk": "«Engineer» қазақша не білдіреді?",
+        "options": [
+          "Инженер",
+          "Мейірбике",
+          "Жүргізуші"
+        ],
+        "answer": "Инженер"
+      }
+    ],
+    "tips": [
+      "Мамандықты айтқанда «a/an» қояды: «I am a doctor», «He is an engineer». Қазақша «Мен дәрігермін» дегенде артикль жоқ, сондықтан оны ұмытпа.",
+      "Жұмыс орнында: «I work in a bank / at a school / for a company». Қазақ тілінде «банкте жұмыс істеймін» — септік жалғауы, ағылшынша — предлог.",
+      "Сұрақ: «What do you do?» немесе «What is your job?» — «Сіз немен айналысасыз?». «Do you do?» деп айтпа."
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "slug": "present-continuous",
+    "title": "What Are You Doing?",
+    "titleKk": "Қазір не істеп жатырсың?",
+    "topic": "present continuous",
+    "level": "A2",
+    "order": 27,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Now",
+        "kk": "Қазір",
+        "example": "I am busy now."
+      },
+      {
+        "en": "Right now",
+        "kk": "Дәл қазір",
+        "example": "He is sleeping right now."
+      },
+      {
+        "en": "Eat",
+        "kk": "Жеу",
+        "example": "We are eating lunch."
+      },
+      {
+        "en": "Drink",
+        "kk": "Ішу",
+        "example": "She is drinking tea."
+      },
+      {
+        "en": "Run",
+        "kk": "Жүгіру",
+        "example": "They are running in the park."
+      },
+      {
+        "en": "Sleep",
+        "kk": "Ұйықтау",
+        "example": "The baby is sleeping."
+      },
+      {
+        "en": "Write",
+        "kk": "Жазу",
+        "example": "I am writing a letter."
+      },
+      {
+        "en": "Listen",
+        "kk": "Тыңдау",
+        "example": "He is listening to music."
+      },
+      {
+        "en": "Watch",
+        "kk": "Көру (бақылау)",
+        "example": "We are watching a film."
+      },
+      {
+        "en": "Talk",
+        "kk": "Сөйлесу",
+        "example": "They are talking on the phone."
+      },
+      {
+        "en": "Cook",
+        "kk": "Тамақ дайындау",
+        "example": "Mom is cooking dinner."
+      },
+      {
+        "en": "Wait",
+        "kk": "Күту",
+        "example": "I am waiting for the bus."
+      },
+      {
+        "en": "Busy",
+        "kk": "Бос емес",
+        "example": "She is busy at the moment."
+      },
+      {
+        "en": "At the moment",
+        "kk": "Осы сәтте",
+        "example": "He is working at the moment."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "present-continuous-1",
+        "type": "choice",
+        "prompt": "How do you say «Бос емес» in English?",
+        "promptKk": "«Бос емес» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Busy",
+          "Wait",
+          "At the moment"
+        ],
+        "answer": "Busy"
+      },
+      {
+        "id": "present-continuous-2",
+        "type": "fill",
+        "prompt": "I ___ reading a book now.",
+        "promptKk": "Мен қазір кітап оқып отырмын.",
+        "options": [
+          "are",
+          "am",
+          "is"
+        ],
+        "answer": "am"
+      },
+      {
+        "id": "present-continuous-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Eat",
+            "right": "Жеу"
+          },
+          {
+            "left": "Drink",
+            "right": "Ішу"
+          },
+          {
+            "left": "Run",
+            "right": "Жүгіру"
+          },
+          {
+            "left": "Write",
+            "right": "Жазу"
+          },
+          {
+            "left": "Listen",
+            "right": "Тыңдау"
+          }
+        ],
+        "answer": {
+          "Eat": "Жеу",
+          "Drink": "Ішу",
+          "Run": "Жүгіру",
+          "Write": "Жазу",
+          "Listen": "Тыңдау"
+        }
+      },
+      {
+        "id": "present-continuous-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "They watching TV.",
+          "They are watch TV.",
+          "They are watching TV."
+        ],
+        "answer": "They are watching TV.",
+        "explanationKk": "«Are» және «-ing» екеуі де қажет."
+      },
+      {
+        "id": "present-continuous-5",
+        "type": "fill",
+        "prompt": "She is ___ tea.",
+        "promptKk": "Ол шай ішіп отыр.",
+        "options": [
+          "drinking",
+          "drink",
+          "drinks"
+        ],
+        "answer": "drinking",
+        "explanationKk": "Қазір болып жатқан әрекет үшін «-ing» түрі қажет."
+      },
+      {
+        "id": "present-continuous-6",
+        "type": "choice",
+        "prompt": "What does «Sleep» mean?",
+        "promptKk": "«Sleep» қазақша не білдіреді?",
+        "options": [
+          "Тыңдау",
+          "Сөйлесу",
+          "Ұйықтау"
+        ],
+        "answer": "Ұйықтау"
+      }
+    ],
+    "tips": [
+      "Қазір болып жатқан әрекет: «to be» + етістік + -ing. «I am reading», «She is reading», «They are reading». Қазақша «Мен оқып жатырмын» (-ып жатыр) құрылымына ұқсас.",
+      "«Am/is/are» міндетті. «I reading» деп айтуға болмайды.",
+      "Емле: write — writing (e түседі), run — running (n екі есе), sit — sitting."
+    ]
+  },
+  {
+    "id": "past-regular",
+    "slug": "past-regular",
+    "title": "Yesterday: Regular Verbs",
+    "titleKk": "Кеше: ережелі етістіктер",
+    "topic": "past simple",
+    "level": "A2",
+    "order": 28,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Yesterday",
+        "kk": "Кеше",
+        "example": "I worked yesterday."
+      },
+      {
+        "en": "Last week",
+        "kk": "Өткен аптада",
+        "example": "We visited Almaty last week."
+      },
+      {
+        "en": "Ago",
+        "kk": "Бұрын (қанша уақыт бұрын)",
+        "example": "I came here two days ago."
+      },
+      {
+        "en": "Walk",
+        "kk": "Серуендеу",
+        "example": "We walked to the park."
+      },
+      {
+        "en": "Watch",
+        "kk": "Көру",
+        "example": "I watched a film yesterday."
+      },
+      {
+        "en": "Play",
+        "kk": "Ойнау",
+        "example": "They played football."
+      },
+      {
+        "en": "Clean",
+        "kk": "Тазалау",
+        "example": "I cleaned my room."
+      },
+      {
+        "en": "Cook",
+        "kk": "Тамақ жасау",
+        "example": "She cooked soup."
+      },
+      {
+        "en": "Visit",
+        "kk": "Қонаққа бару",
+        "example": "He visited his grandmother."
+      },
+      {
+        "en": "Call",
+        "kk": "Қоңырау шалу",
+        "example": "I called my friend."
+      },
+      {
+        "en": "Study",
+        "kk": "Оқу",
+        "example": "We studied English."
+      },
+      {
+        "en": "Stay",
+        "kk": "Тұру / қалу",
+        "example": "I stayed at home."
+      },
+      {
+        "en": "Want",
+        "kk": "Қалау",
+        "example": "I wanted tea."
+      },
+      {
+        "en": "Start",
+        "kk": "Бастау",
+        "example": "The lesson started at nine."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "past-regular-1",
+        "type": "choice",
+        "prompt": "How do you say «Бастау» in English?",
+        "promptKk": "«Бастау» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Yesterday",
+          "Last week",
+          "Start"
+        ],
+        "answer": "Start"
+      },
+      {
+        "id": "past-regular-2",
+        "type": "fill",
+        "prompt": "I ___ my room yesterday.",
+        "promptKk": "Мен кеше бөлмемді тазаладым.",
+        "options": [
+          "cleaned",
+          "clean",
+          "cleans"
+        ],
+        "answer": "cleaned",
+        "explanationKk": "Кеше — өткен шақ, сондықтан «-ed»."
+      },
+      {
+        "id": "past-regular-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Yesterday",
+            "right": "Кеше"
+          },
+          {
+            "left": "Last week",
+            "right": "Өткен аптада"
+          },
+          {
+            "left": "Ago",
+            "right": "Бұрын (қанша уақыт бұрын)"
+          },
+          {
+            "left": "Walk",
+            "right": "Серуендеу"
+          },
+          {
+            "left": "Watch",
+            "right": "Көру"
+          }
+        ],
+        "answer": {
+          "Yesterday": "Кеше",
+          "Last week": "Өткен аптада",
+          "Ago": "Бұрын (қанша уақыт бұрын)",
+          "Walk": "Серуендеу",
+          "Watch": "Көру"
+        }
+      },
+      {
+        "id": "past-regular-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "You did play football?",
+          "Did you play football?",
+          "Did you played football?"
+        ],
+        "answer": "Did you play football?",
+        "explanationKk": "«Did» болса, негізгі етістік бастапқы түрінде тұрады: play."
+      },
+      {
+        "id": "past-regular-5",
+        "type": "fill",
+        "prompt": "She ___ English last year.",
+        "promptKk": "Ол былтыр ағылшын тілін оқыды.",
+        "options": [
+          "studyed",
+          "studies",
+          "studied"
+        ],
+        "answer": "studied",
+        "explanationKk": "«Y» әрпі «-ied» болып өзгереді."
+      },
+      {
+        "id": "past-regular-6",
+        "type": "choice",
+        "prompt": "What does «Clean» mean?",
+        "promptKk": "«Clean» қазақша не білдіреді?",
+        "options": [
+          "Қоңырау шалу",
+          "Тазалау",
+          "Тамақ жасау"
+        ],
+        "answer": "Тазалау"
+      }
+    ],
+    "tips": [
+      "Өткен шақты жасау үшін ережелі етістікке «-ed» қосамыз: «walk — walked», «play — played». Барлық жақта бірдей: «I walked», «he walked», «they walked». Яғни өткен шақта үшінші жақтағы «-s» жоқ.",
+      "Емле: «-e» мен біткен сөзге тек «-d»: «live — lived». Дауыссызға біткен «-y» → «-ied»: «study — studied».",
+      "Сұрақ пен болымсыз: «did» көмектесіп, етістік бастапқы түрге оралады: «Did you walk?», «I did not walk»."
+    ]
+  },
+  {
+    "id": "past-irregular",
+    "slug": "past-irregular",
+    "title": "Yesterday: Irregular Verbs",
+    "titleKk": "Кеше: ерекше етістіктер",
+    "topic": "past simple",
+    "level": "A2",
+    "order": 29,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Go — went",
+        "kk": "Бару",
+        "example": "We went to the cinema."
+      },
+      {
+        "en": "Eat — ate",
+        "kk": "Жеу",
+        "example": "I ate rice for lunch."
+      },
+      {
+        "en": "See — saw",
+        "kk": "Көру",
+        "example": "I saw my teacher."
+      },
+      {
+        "en": "Have — had",
+        "kk": "Болу / бар болу",
+        "example": "We had a good time."
+      },
+      {
+        "en": "Buy — bought",
+        "kk": "Сатып алу",
+        "example": "She bought a dress."
+      },
+      {
+        "en": "Come — came",
+        "kk": "Келу",
+        "example": "He came home late."
+      },
+      {
+        "en": "Make — made",
+        "kk": "Жасау",
+        "example": "Mom made a cake."
+      },
+      {
+        "en": "Take — took",
+        "kk": "Алу",
+        "example": "I took a taxi."
+      },
+      {
+        "en": "Write — wrote",
+        "kk": "Жазу",
+        "example": "He wrote a message."
+      },
+      {
+        "en": "Drink — drank",
+        "kk": "Ішу",
+        "example": "I drank water."
+      },
+      {
+        "en": "Give — gave",
+        "kk": "Беру",
+        "example": "She gave me a book."
+      },
+      {
+        "en": "Get — got",
+        "kk": "Алу / жету",
+        "example": "I got a letter."
+      },
+      {
+        "en": "Be — was/were",
+        "kk": "Болу",
+        "example": "I was at home."
+      },
+      {
+        "en": "Sleep — slept",
+        "kk": "Ұйықтау",
+        "example": "The baby slept well."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "past-irregular-1",
+        "type": "choice",
+        "prompt": "How do you say «Бару» in English?",
+        "promptKk": "«Бару» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "See — saw",
+          "Go — went",
+          "Eat — ate"
+        ],
+        "answer": "Go — went"
+      },
+      {
+        "id": "past-irregular-2",
+        "type": "fill",
+        "prompt": "Yesterday we ___ to the cinema.",
+        "promptKk": "Кеше біз киноға бардық.",
+        "options": [
+          "go",
+          "goed",
+          "went"
+        ],
+        "answer": "went",
+        "explanationKk": "«Go» етістігінің өткен шағы — «went»."
+      },
+      {
+        "id": "past-irregular-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "See — saw",
+            "right": "Көру"
+          },
+          {
+            "left": "Have — had",
+            "right": "Болу / бар болу"
+          },
+          {
+            "left": "Buy — bought",
+            "right": "Сатып алу"
+          },
+          {
+            "left": "Come — came",
+            "right": "Келу"
+          },
+          {
+            "left": "Make — made",
+            "right": "Жасау"
+          }
+        ],
+        "answer": {
+          "See — saw": "Көру",
+          "Have — had": "Болу / бар болу",
+          "Buy — bought": "Сатып алу",
+          "Come — came": "Келу",
+          "Make — made": "Жасау"
+        }
+      },
+      {
+        "id": "past-irregular-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "I did not go to school.",
+          "I did not went to school.",
+          "I not went to school."
+        ],
+        "answer": "I did not go to school.",
+        "explanationKk": "«Did not» кейін етістік бастапқы түрінде: go."
+      },
+      {
+        "id": "past-irregular-5",
+        "type": "fill",
+        "prompt": "I ___ a new phone last week.",
+        "promptKk": "Мен өткен аптада жаңа телефон сатып алдым.",
+        "options": [
+          "buy",
+          "bought",
+          "buyed"
+        ],
+        "answer": "bought"
+      },
+      {
+        "id": "past-irregular-6",
+        "type": "choice",
+        "prompt": "What does «Take — took» mean?",
+        "promptKk": "«Take — took» қазақша не білдіреді?",
+        "options": [
+          "Алу",
+          "Ішу",
+          "Алу / жету"
+        ],
+        "answer": "Алу"
+      }
+    ],
+    "tips": [
+      "Көптеген жиі қолданылатын етістіктердің өткен шағы ерекше: «go — went», «eat — ate». Оларды жаттап алу керек.",
+      "«Was» — «I, he, she, it» үшін, «were» — «you, we, they» үшін: «I was at home», «They were at school».",
+      "Өткен шақта сұрақ/болымсыз «did» арқылы: «I didn't go», «Did you go?» — «went» емес, «go»."
+    ]
+  },
+  {
+    "id": "travel-airport",
+    "slug": "travel-airport",
+    "title": "At the Airport",
+    "titleKk": "Әуежайда",
+    "topic": "travel",
+    "level": "A2",
+    "order": 30,
+    "durationMin": 11,
+    "vocabulary": [
+      {
+        "en": "Airport",
+        "kk": "Әуежай",
+        "example": "We are at the airport."
+      },
+      {
+        "en": "Flight",
+        "kk": "Рейс",
+        "example": "My flight is at ten."
+      },
+      {
+        "en": "Ticket",
+        "kk": "Билет",
+        "example": "I have a plane ticket."
+      },
+      {
+        "en": "Passport",
+        "kk": "Төлқұжат",
+        "example": "Show your passport, please."
+      },
+      {
+        "en": "Luggage",
+        "kk": "Жүк",
+        "example": "My luggage is heavy."
+      },
+      {
+        "en": "Suitcase",
+        "kk": "Чемодан",
+        "example": "I packed my suitcase."
+      },
+      {
+        "en": "Gate",
+        "kk": "Шығу қақпасы",
+        "example": "Go to gate number five."
+      },
+      {
+        "en": "Boarding pass",
+        "kk": "Отырғызу талоны",
+        "example": "Here is my boarding pass."
+      },
+      {
+        "en": "Check in",
+        "kk": "Тіркелу",
+        "example": "We check in at nine."
+      },
+      {
+        "en": "Departure",
+        "kk": "Ұшып шығу",
+        "example": "The departure is at noon."
+      },
+      {
+        "en": "Arrival",
+        "kk": "Келу / жету",
+        "example": "Arrival time is two o'clock."
+      },
+      {
+        "en": "Delayed",
+        "kk": "Кешіктірілген",
+        "example": "The flight is delayed."
+      },
+      {
+        "en": "Passenger",
+        "kk": "Жолаушы",
+        "example": "All passengers must wait."
+      },
+      {
+        "en": "Customs",
+        "kk": "Кеден",
+        "example": "We went through customs."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "travel-airport-1",
+        "type": "choice",
+        "prompt": "How do you say «Рейс» in English?",
+        "promptKk": "«Рейс» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Flight",
+          "Passport",
+          "Luggage"
+        ],
+        "answer": "Flight"
+      },
+      {
+        "id": "travel-airport-2",
+        "type": "fill",
+        "prompt": "My ___ is heavy.",
+        "promptKk": "Менің жүгім ауыр.",
+        "options": [
+          "a luggage",
+          "luggage",
+          "luggages"
+        ],
+        "answer": "luggage",
+        "explanationKk": "«Luggage» саналмайды: «-s» қосылмайды, «a» қойылмайды."
+      },
+      {
+        "id": "travel-airport-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Passport",
+            "right": "Төлқұжат"
+          },
+          {
+            "left": "Luggage",
+            "right": "Жүк"
+          },
+          {
+            "left": "Suitcase",
+            "right": "Чемодан"
+          },
+          {
+            "left": "Gate",
+            "right": "Шығу қақпасы"
+          },
+          {
+            "left": "Boarding pass",
+            "right": "Отырғызу талоны"
+          }
+        ],
+        "answer": {
+          "Passport": "Төлқұжат",
+          "Luggage": "Жүк",
+          "Suitcase": "Чемодан",
+          "Gate": "Шығу қақпасы",
+          "Boarding pass": "Отырғызу талоны"
+        }
+      },
+      {
+        "id": "travel-airport-4",
+        "type": "choice",
+        "prompt": "What do you need to board a plane?",
+        "promptKk": "Ұшаққа отыру үшін не керек?",
+        "options": [
+          "a menu",
+          "a map",
+          "a boarding pass"
+        ],
+        "answer": "a boarding pass"
+      },
+      {
+        "id": "travel-airport-5",
+        "type": "fill",
+        "prompt": "Please show your ___.",
+        "promptKk": "Төлқұжатыңызды көрсетіңіз.",
+        "options": [
+          "passport",
+          "gate",
+          "arrival"
+        ],
+        "answer": "passport"
+      },
+      {
+        "id": "travel-airport-6",
+        "type": "choice",
+        "prompt": "What does «Check in» mean?",
+        "promptKk": "«Check in» қазақша не білдіреді?",
+        "options": [
+          "Кешіктірілген",
+          "Кеден",
+          "Тіркелу"
+        ],
+        "answer": "Тіркелу"
+      }
+    ],
+    "tips": [
+      "«Luggage» және «baggage» — саналмайтын зат есім: «my luggage is heavy», «luggages» деп айтпа. «A piece of luggage» немесе «two suitcases» дейміз.",
+      "Сұрақтар: «Where is gate 5?», «What time is the flight?» — қазақша «қайда», «қашан» сұрақтары жасалады, бірақ ағылшынша «is» қосылады.",
+      "Алдағы сапар: «I am flying to London tomorrow» — Present Continuous жақын болашақ үшін қолданылады."
+    ]
+  },
+  {
+    "id": "hotel-booking",
+    "slug": "hotel-booking",
+    "title": "At the Hotel",
+    "titleKk": "Қонақүйде",
+    "topic": "hotel",
+    "level": "A2",
+    "order": 31,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Hotel",
+        "kk": "Қонақүй",
+        "example": "The hotel is near the sea."
+      },
+      {
+        "en": "Reservation",
+        "kk": "Брондау",
+        "example": "I have a reservation."
+      },
+      {
+        "en": "Book",
+        "kk": "Брондау (етістік)",
+        "example": "I want to book a room."
+      },
+      {
+        "en": "Single room",
+        "kk": "Бір кісілік бөлме",
+        "example": "A single room, please."
+      },
+      {
+        "en": "Double room",
+        "kk": "Екі кісілік бөлме",
+        "example": "We need a double room."
+      },
+      {
+        "en": "Night",
+        "kk": "Түн (қонақүйде)",
+        "example": "I want to stay for three nights."
+      },
+      {
+        "en": "Key",
+        "kk": "Кілт",
+        "example": "Here is your key."
+      },
+      {
+        "en": "Reception",
+        "kk": "Қабылдау бөлмесі",
+        "example": "Ask at reception."
+      },
+      {
+        "en": "Breakfast included",
+        "kk": "Таңғы ас бағаға кіреді",
+        "example": "Is breakfast included?"
+      },
+      {
+        "en": "Check out",
+        "kk": "Шығу (қонақүйден)",
+        "example": "Check out is at noon."
+      },
+      {
+        "en": "Wi-Fi",
+        "kk": "Wi-Fi",
+        "example": "Is there free Wi-Fi?"
+      },
+      {
+        "en": "Floor",
+        "kk": "Қабат",
+        "example": "Your room is on the third floor."
+      },
+      {
+        "en": "Towel",
+        "kk": "Орамал (сүлгі)",
+        "example": "Can I have another towel?"
+      },
+      {
+        "en": "Available",
+        "kk": "Бос / қолжетімді",
+        "example": "Is a room available?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "hotel-booking-1",
+        "type": "choice",
+        "prompt": "How do you say «Брондау (етістік)» in English?",
+        "promptKk": "«Брондау (етістік)» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Night",
+          "Key",
+          "Book"
+        ],
+        "answer": "Book"
+      },
+      {
+        "id": "hotel-booking-2",
+        "type": "fill",
+        "prompt": "I have a ___ for two nights.",
+        "promptKk": "Менде екі түнге брондау бар.",
+        "options": [
+          "reservation",
+          "receipt",
+          "passport"
+        ],
+        "answer": "reservation"
+      },
+      {
+        "id": "hotel-booking-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Hotel",
+            "right": "Қонақүй"
+          },
+          {
+            "left": "Reservation",
+            "right": "Брондау"
+          },
+          {
+            "left": "Single room",
+            "right": "Бір кісілік бөлме"
+          },
+          {
+            "left": "Double room",
+            "right": "Екі кісілік бөлме"
+          },
+          {
+            "left": "Night",
+            "right": "Түн (қонақүйде)"
+          }
+        ],
+        "answer": {
+          "Hotel": "Қонақүй",
+          "Reservation": "Брондау",
+          "Single room": "Бір кісілік бөлме",
+          "Double room": "Екі кісілік бөлме",
+          "Night": "Түн (қонақүйде)"
+        }
+      },
+      {
+        "id": "hotel-booking-4",
+        "type": "choice",
+        "prompt": "How do you ask for an empty room?",
+        "promptKk": "Бос бөлмені қалай сұрайсың?",
+        "options": [
+          "I room is want.",
+          "Do you have a room available?",
+          "Where is the room food?"
+        ],
+        "answer": "Do you have a room available?"
+      },
+      {
+        "id": "hotel-booking-5",
+        "type": "fill",
+        "prompt": "Is there free Wi-Fi? — Yes, there ___.",
+        "promptKk": "Тегін Wi-Fi бар ма? — Иә, бар.",
+        "options": [
+          "are",
+          "does",
+          "is"
+        ],
+        "answer": "is",
+        "explanationKk": "Қысқа жауапта да «there is» қолданылады."
+      },
+      {
+        "id": "hotel-booking-6",
+        "type": "choice",
+        "prompt": "What does «Check out» mean?",
+        "promptKk": "«Check out» қазақша не білдіреді?",
+        "options": [
+          "Брондау",
+          "Шығу (қонақүйден)",
+          "Бос / қолжетімді"
+        ],
+        "answer": "Шығу (қонақүйден)"
+      }
+    ],
+    "tips": [
+      "Сыпайы сұрау: «Do you have a room available?» — «Бос бөлмеңіз бар ма?». Қазақ тілінде «бар ма?» — ағылшынша «do you have…?».",
+      "«Stay for three nights» — «for» уақыт ұзақтығын көрсетеді. «At the hotel» — қонақүйде.",
+      "«There is» / «Is there…?»: «Is there a pool?» — «Бассейн бар ма?». Жауап: «Yes, there is» / «No, there isn't»."
+    ]
+  },
+  {
+    "id": "doctor-health",
+    "slug": "doctor-health",
+    "title": "At the Doctor",
+    "titleKk": "Дәрігерде",
+    "topic": "health",
+    "level": "A2",
+    "order": 32,
+    "durationMin": 11,
+    "vocabulary": [
+      {
+        "en": "Doctor",
+        "kk": "Дәрігер",
+        "example": "I need to see a doctor."
+      },
+      {
+        "en": "Pain",
+        "kk": "Ауру (сыздау)",
+        "example": "I have a pain in my back."
+      },
+      {
+        "en": "Headache",
+        "kk": "Бас ауруы",
+        "example": "I have a bad headache."
+      },
+      {
+        "en": "Stomach ache",
+        "kk": "Іш ауруы",
+        "example": "He has a stomach ache."
+      },
+      {
+        "en": "Toothache",
+        "kk": "Тіс ауруы",
+        "example": "She has a toothache."
+      },
+      {
+        "en": "Fever",
+        "kk": "Қызу (дене қызуы)",
+        "example": "I have a high fever."
+      },
+      {
+        "en": "Cough",
+        "kk": "Жөтел",
+        "example": "I have a cough."
+      },
+      {
+        "en": "Cold",
+        "kk": "Суық тию",
+        "example": "I have a cold."
+      },
+      {
+        "en": "Medicine",
+        "kk": "Дәрі",
+        "example": "Take this medicine twice a day."
+      },
+      {
+        "en": "Pharmacy",
+        "kk": "Дәріхана",
+        "example": "Buy it at the pharmacy."
+      },
+      {
+        "en": "Ill",
+        "kk": "Науқас",
+        "example": "I feel ill."
+      },
+      {
+        "en": "Hurt",
+        "kk": "Ауыру",
+        "example": "My leg hurts."
+      },
+      {
+        "en": "Rest",
+        "kk": "Демалу",
+        "example": "You need to rest."
+      },
+      {
+        "en": "Appointment",
+        "kk": "Қабылдауға жазылу",
+        "example": "I have an appointment at three."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "doctor-health-1",
+        "type": "choice",
+        "prompt": "How do you say «Іш ауруы» in English?",
+        "promptKk": "«Іш ауруы» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Medicine",
+          "Stomach ache",
+          "Cold"
+        ],
+        "answer": "Stomach ache"
+      },
+      {
+        "id": "doctor-health-2",
+        "type": "fill",
+        "prompt": "I have a bad ___.",
+        "promptKk": "Менің басым қатты ауырады.",
+        "options": [
+          "head",
+          "hurts",
+          "headache"
+        ],
+        "answer": "headache"
+      },
+      {
+        "id": "doctor-health-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Pain",
+            "right": "Ауру (сыздау)"
+          },
+          {
+            "left": "Headache",
+            "right": "Бас ауруы"
+          },
+          {
+            "left": "Toothache",
+            "right": "Тіс ауруы"
+          },
+          {
+            "left": "Fever",
+            "right": "Қызу (дене қызуы)"
+          },
+          {
+            "left": "Cough",
+            "right": "Жөтел"
+          }
+        ],
+        "answer": {
+          "Pain": "Ауру (сыздау)",
+          "Headache": "Бас ауруы",
+          "Toothache": "Тіс ауруы",
+          "Fever": "Қызу (дене қызуы)",
+          "Cough": "Жөтел"
+        }
+      },
+      {
+        "id": "doctor-health-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "My leg hurts.",
+          "My leg hurt.",
+          "My leg is hurts."
+        ],
+        "answer": "My leg hurts.",
+        "explanationKk": "«Leg» жекеше, сондықтан «hurts»."
+      },
+      {
+        "id": "doctor-health-5",
+        "type": "fill",
+        "prompt": "You ___ drink more water.",
+        "promptKk": "Сен көбірек су ішуің керек.",
+        "options": [
+          "do",
+          "should",
+          "are"
+        ],
+        "answer": "should",
+        "explanationKk": "«Should» — кеңес бергенде; кейін етістік бастапқы түрінде тұрады."
+      },
+      {
+        "id": "doctor-health-6",
+        "type": "choice",
+        "prompt": "What does «Ill» mean?",
+        "promptKk": "«Ill» қазақша не білдіреді?",
+        "options": [
+          "Науқас",
+          "Ауру (сыздау)",
+          "Іш ауруы"
+        ],
+        "answer": "Науқас"
+      }
+    ],
+    "tips": [
+      "«I have a headache» — «Менің басым ауырады». Қазақша «бас» ауырады, ағылшынша «мен бас ауруына ие боламын» (have a headache). «Have» қолданылады, «to be» емес.",
+      "«My head hurts» (етістік) мен «I have a headache» (зат есім) — екеуі де дұрыс.",
+      "Кеңес беру: «You should rest» («демалуың керек»), «You should drink water». «Should» кейін етістік бастапқы түрінде: «should rest»."
+    ]
+  },
+  {
+    "id": "phone-calls",
+    "slug": "phone-calls",
+    "title": "Phone Calls",
+    "titleKk": "Телефон арқылы сөйлесу",
+    "topic": "phone",
+    "level": "A2",
+    "order": 33,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Call",
+        "kk": "Қоңырау шалу",
+        "example": "I will call you later."
+      },
+      {
+        "en": "Phone number",
+        "kk": "Телефон нөмірі",
+        "example": "What is your phone number?"
+      },
+      {
+        "en": "Message",
+        "kk": "Хабарлама",
+        "example": "I got your message."
+      },
+      {
+        "en": "Text",
+        "kk": "SMS жазу",
+        "example": "Text me when you arrive."
+      },
+      {
+        "en": "Answer",
+        "kk": "Жауап беру / телефонды алу",
+        "example": "Please answer the phone."
+      },
+      {
+        "en": "Hold on",
+        "kk": "Күте тұр",
+        "example": "Hold on, please."
+      },
+      {
+        "en": "Speak to",
+        "kk": "Сөйлесу (біреумен)",
+        "example": "Can I speak to Mr. Ali?"
+      },
+      {
+        "en": "Speaking",
+        "kk": "Тыңдап тұрмын",
+        "example": "Yes, speaking."
+      },
+      {
+        "en": "Busy",
+        "kk": "Бос емес",
+        "example": "The line is busy."
+      },
+      {
+        "en": "Leave a message",
+        "kk": "Хабар қалдыру",
+        "example": "Can I leave a message?"
+      },
+      {
+        "en": "Call back",
+        "kk": "Қайта қоңырау шалу",
+        "example": "I will call you back."
+      },
+      {
+        "en": "Signal",
+        "kk": "Байланыс",
+        "example": "The signal is bad."
+      },
+      {
+        "en": "Charge",
+        "kk": "Зарядтау",
+        "example": "My phone needs charging."
+      },
+      {
+        "en": "Wrong number",
+        "kk": "Қате нөмір",
+        "example": "Sorry, wrong number."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "phone-calls-1",
+        "type": "choice",
+        "prompt": "How do you say «Жауап беру / телефонды алу» in English?",
+        "promptKk": "«Жауап беру / телефонды алу» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Answer",
+          "Leave a message",
+          "Call back"
+        ],
+        "answer": "Answer"
+      },
+      {
+        "id": "phone-calls-2",
+        "type": "fill",
+        "prompt": "Hello, can I ___ to Ali, please?",
+        "promptKk": "Алло, Алимен сөйлесуге бола ма?",
+        "options": [
+          "tell",
+          "speak",
+          "say"
+        ],
+        "answer": "speak",
+        "explanationKk": "«Speak to» — біреумен сөйлесу."
+      },
+      {
+        "id": "phone-calls-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Message",
+            "right": "Хабарлама"
+          },
+          {
+            "left": "Text",
+            "right": "SMS жазу"
+          },
+          {
+            "left": "Hold on",
+            "right": "Күте тұр"
+          },
+          {
+            "left": "Speak to",
+            "right": "Сөйлесу (біреумен)"
+          },
+          {
+            "left": "Speaking",
+            "right": "Тыңдап тұрмын"
+          }
+        ],
+        "answer": {
+          "Message": "Хабарлама",
+          "Text": "SMS жазу",
+          "Hold on": "Күте тұр",
+          "Speak to": "Сөйлесу (біреумен)",
+          "Speaking": "Тыңдап тұрмын"
+        }
+      },
+      {
+        "id": "phone-calls-4",
+        "type": "choice",
+        "prompt": "You answer: «Can I speak to Dana?» You are Dana. What do you say?",
+        "promptKk": "Сені сұрады, сен Данасың. Не дейсің?",
+        "options": [
+          "Goodbye.",
+          "Wrong number.",
+          "Speaking."
+        ],
+        "answer": "Speaking.",
+        "explanationKk": "«Speaking» — «мен тыңдап тұрмын, Данамын»."
+      },
+      {
+        "id": "phone-calls-5",
+        "type": "fill",
+        "prompt": "I ___ call you later.",
+        "promptKk": "Мен саған кейін қоңырау шаламын.",
+        "options": [
+          "will",
+          "am",
+          "do"
+        ],
+        "answer": "will",
+        "explanationKk": "Болашақ үшін «will + етістік»."
+      },
+      {
+        "id": "phone-calls-6",
+        "type": "choice",
+        "prompt": "What does «Signal» mean?",
+        "promptKk": "«Signal» қазақша не білдіреді?",
+        "options": [
+          "SMS жазу",
+          "Күте тұр",
+          "Байланыс"
+        ],
+        "answer": "Байланыс"
+      }
+    ],
+    "tips": [
+      "Қоңырауда: «Hello, can I speak to Dana, please?» Жауап: «Speaking» (мен тыңдап тұрмын). Өзіңді «I am Dana» емес, «This is Dana» деп таныстырасың.",
+      "«Will» — болашақ шақ: «I will call you». Кейін етістік бастапқы түрінде, барлық жақта бірдей: «I will», «he will».",
+      "«Hold on» және «Wait a moment» — «күте тұр». «Can you repeat that, please?» — қайталап жіберіңізші."
+    ]
+  },
+  {
+    "id": "future-plans",
+    "slug": "future-plans",
+    "title": "Future Plans",
+    "titleKk": "Болашақ жоспарлар",
+    "topic": "future",
+    "level": "A2",
+    "order": 34,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Plan",
+        "kk": "Жоспар",
+        "example": "I have a plan for Sunday."
+      },
+      {
+        "en": "Tomorrow",
+        "kk": "Ертең",
+        "example": "I will study tomorrow."
+      },
+      {
+        "en": "Next week",
+        "kk": "Келесі апта",
+        "example": "We are going to travel next week."
+      },
+      {
+        "en": "Next year",
+        "kk": "Келесі жыл",
+        "example": "I will learn English next year."
+      },
+      {
+        "en": "Going to",
+        "kk": "Жоспарлау",
+        "example": "I am going to visit my aunt."
+      },
+      {
+        "en": "Will",
+        "kk": "Болашақ шақ көмекшісі",
+        "example": "It will rain tonight."
+      },
+      {
+        "en": "Maybe",
+        "kk": "Мүмкін",
+        "example": "Maybe I will go."
+      },
+      {
+        "en": "Soon",
+        "kk": "Жақында",
+        "example": "I will see you soon."
+      },
+      {
+        "en": "Travel",
+        "kk": "Саяхаттау",
+        "example": "I want to travel to Turkey."
+      },
+      {
+        "en": "Learn",
+        "kk": "Үйрену",
+        "example": "I am going to learn to drive."
+      },
+      {
+        "en": "Buy",
+        "kk": "Сатып алу",
+        "example": "I am going to buy a car."
+      },
+      {
+        "en": "Move",
+        "kk": "Көшу",
+        "example": "They are going to move to a new flat."
+      },
+      {
+        "en": "Hope",
+        "kk": "Үміттену",
+        "example": "I hope it will be sunny."
+      },
+      {
+        "en": "Decide",
+        "kk": "Шешім қабылдау",
+        "example": "I decided to study English."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "future-plans-1",
+        "type": "choice",
+        "prompt": "How do you say «Болашақ шақ көмекшісі» in English?",
+        "promptKk": "«Болашақ шақ көмекшісі» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Move",
+          "Hope",
+          "Will"
+        ],
+        "answer": "Will"
+      },
+      {
+        "id": "future-plans-2",
+        "type": "fill",
+        "prompt": "I am ___ to visit my aunt.",
+        "promptKk": "Мен нағашы апама барғалы жатырмын.",
+        "options": [
+          "going",
+          "go",
+          "will"
+        ],
+        "answer": "going",
+        "explanationKk": "«Be going to + етістік» құрылымы."
+      },
+      {
+        "id": "future-plans-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Plan",
+            "right": "Жоспар"
+          },
+          {
+            "left": "Tomorrow",
+            "right": "Ертең"
+          },
+          {
+            "left": "Next week",
+            "right": "Келесі апта"
+          },
+          {
+            "left": "Next year",
+            "right": "Келесі жыл"
+          },
+          {
+            "left": "Going to",
+            "right": "Жоспарлау"
+          }
+        ],
+        "answer": {
+          "Plan": "Жоспар",
+          "Tomorrow": "Ертең",
+          "Next week": "Келесі апта",
+          "Next year": "Келесі жыл",
+          "Going to": "Жоспарлау"
+        }
+      },
+      {
+        "id": "future-plans-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "We will goes next week.",
+          "We will go next week.",
+          "We will go in next week."
+        ],
+        "answer": "We will go next week.",
+        "explanationKk": "«Next week» алдына предлог қосылмайды, «will» кейін етістік бастапқы түрінде."
+      },
+      {
+        "id": "future-plans-5",
+        "type": "fill",
+        "prompt": "It ___ rain tonight.",
+        "promptKk": "Бүгін кешке жаңбыр жауады.",
+        "options": [
+          "is",
+          "does",
+          "will"
+        ],
+        "answer": "will"
+      },
+      {
+        "id": "future-plans-6",
+        "type": "choice",
+        "prompt": "What does «Hope» mean?",
+        "promptKk": "«Hope» қазақша не білдіреді?",
+        "options": [
+          "Жақында",
+          "Үміттену",
+          "Болашақ шақ көмекшісі"
+        ],
+        "answer": "Үміттену"
+      }
+    ],
+    "tips": [
+      "«Going to» — алдын ала жоспарланған іс: «I am going to visit my aunt». «Am/is/are» міндетті. Қазақша «барамын» деген «бармақпын» (жоспар) мағынасына ұқсайды.",
+      "«Will» — сол сәтте шешілген іс немесе болжам: «I think it will rain». Кейін етістік бастапқы түрінде: «he will go», «he will goes» емес.",
+      "Уақыт көрсеткіштері: tomorrow, next week, next year, soon. «Next week» алдында предлог қойылмайды: «next week», «in next week» емес."
+    ]
+  },
+  {
+    "id": "comparisons",
+    "slug": "comparisons",
+    "title": "Comparing Things",
+    "titleKk": "Салыстыру",
+    "topic": "comparatives",
+    "level": "A2",
+    "order": 35,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Bigger",
+        "kk": "Үлкенірек",
+        "example": "Astana is bigger than my town."
+      },
+      {
+        "en": "Smaller",
+        "kk": "Кішірек",
+        "example": "My room is smaller than yours."
+      },
+      {
+        "en": "Taller",
+        "kk": "Бойшаңырақ",
+        "example": "He is taller than me."
+      },
+      {
+        "en": "Faster",
+        "kk": "Тезірек",
+        "example": "A car is faster than a bike."
+      },
+      {
+        "en": "Slower",
+        "kk": "Баяуырақ",
+        "example": "A bus is slower than a train."
+      },
+      {
+        "en": "Older",
+        "kk": "Үлкенірек (жас)",
+        "example": "My brother is older than me."
+      },
+      {
+        "en": "Younger",
+        "kk": "Кішірек (жас)",
+        "example": "My sister is younger than me."
+      },
+      {
+        "en": "Cheaper",
+        "kk": "Арзанырақ",
+        "example": "This shop is cheaper."
+      },
+      {
+        "en": "Better",
+        "kk": "Жақсырақ",
+        "example": "This book is better."
+      },
+      {
+        "en": "Worse",
+        "kk": "Нашарырақ",
+        "example": "The weather is worse today."
+      },
+      {
+        "en": "More expensive",
+        "kk": "Қымбатырақ",
+        "example": "This phone is more expensive."
+      },
+      {
+        "en": "Than",
+        "kk": "Қарағанда",
+        "example": "He is taller than me."
+      },
+      {
+        "en": "As … as",
+        "kk": "… сияқты / дәл сондай",
+        "example": "She is as tall as her mother."
+      },
+      {
+        "en": "Different",
+        "kk": "Басқаша",
+        "example": "My city is different from yours."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "comparisons-1",
+        "type": "choice",
+        "prompt": "How do you say «Кішірек (жас)» in English?",
+        "promptKk": "«Кішірек (жас)» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Bigger",
+          "Younger",
+          "Different"
+        ],
+        "answer": "Younger"
+      },
+      {
+        "id": "comparisons-2",
+        "type": "fill",
+        "prompt": "He is ___ than me.",
+        "promptKk": "Ол менен бойшаң.",
+        "options": [
+          "tall",
+          "more tall",
+          "taller"
+        ],
+        "answer": "taller",
+        "explanationKk": "Қысқа сын есімге «-er» қосылады."
+      },
+      {
+        "id": "comparisons-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Smaller",
+            "right": "Кішірек"
+          },
+          {
+            "left": "Taller",
+            "right": "Бойшаңырақ"
+          },
+          {
+            "left": "Faster",
+            "right": "Тезірек"
+          },
+          {
+            "left": "Slower",
+            "right": "Баяуырақ"
+          },
+          {
+            "left": "Older",
+            "right": "Үлкенірек (жас)"
+          }
+        ],
+        "answer": {
+          "Smaller": "Кішірек",
+          "Taller": "Бойшаңырақ",
+          "Faster": "Тезірек",
+          "Slower": "Баяуырақ",
+          "Older": "Үлкенірек (жас)"
+        }
+      },
+      {
+        "id": "comparisons-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "My sister is younger than me.",
+          "My sister is more young than me.",
+          "My sister is young than me."
+        ],
+        "answer": "My sister is younger than me.",
+        "explanationKk": "«Young» қысқа сын есім: young — younger."
+      },
+      {
+        "id": "comparisons-5",
+        "type": "fill",
+        "prompt": "This phone is ___ expensive than that one.",
+        "promptKk": "Бұл телефон анауынан қымбатырақ.",
+        "options": [
+          "much",
+          "more",
+          "most"
+        ],
+        "answer": "more",
+        "explanationKk": "Ұзын сын есімге «more» қосылады."
+      },
+      {
+        "id": "comparisons-6",
+        "type": "choice",
+        "prompt": "What does «Different» mean?",
+        "promptKk": "«Different» қазақша не білдіреді?",
+        "options": [
+          "Басқаша",
+          "Арзанырақ",
+          "Нашарырақ"
+        ],
+        "answer": "Басқаша"
+      }
+    ],
+    "tips": [
+      "Қазақ тілінде салыстыру шығыс септігі арқылы: «Ол менен ұзын». Ағылшынша «than» қолданылады: «He is taller than me».",
+      "Қысқа сын есімге «-er»: tall — taller. Ұзын сын есімге «more»: expensive — more expensive. «More taller» деп айтуға болмайды.",
+      "Ерекше: good — better, bad — worse. Емле: big — bigger, happy — happier."
+    ]
+  },
+  {
+    "id": "superlatives",
+    "slug": "superlatives",
+    "title": "The Best, the Biggest",
+    "titleKk": "Ең … сын есімдері",
+    "topic": "superlatives",
+    "level": "A2",
+    "order": 36,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "The biggest",
+        "kk": "Ең үлкен",
+        "example": "Russia is the biggest country."
+      },
+      {
+        "en": "The smallest",
+        "kk": "Ең кіші",
+        "example": "This is the smallest room."
+      },
+      {
+        "en": "The tallest",
+        "kk": "Ең бойшаң",
+        "example": "He is the tallest boy."
+      },
+      {
+        "en": "The fastest",
+        "kk": "Ең жылдам",
+        "example": "A cheetah is the fastest animal."
+      },
+      {
+        "en": "The best",
+        "kk": "Ең жақсы",
+        "example": "She is the best student."
+      },
+      {
+        "en": "The worst",
+        "kk": "Ең жаман",
+        "example": "That was the worst day."
+      },
+      {
+        "en": "The most beautiful",
+        "kk": "Ең әдемі",
+        "example": "It is the most beautiful city."
+      },
+      {
+        "en": "The most interesting",
+        "kk": "Ең қызықты",
+        "example": "This is the most interesting book."
+      },
+      {
+        "en": "The cheapest",
+        "kk": "Ең арзан",
+        "example": "Which is the cheapest?"
+      },
+      {
+        "en": "The oldest",
+        "kk": "Ең ескі / ең үлкен",
+        "example": "This is the oldest building."
+      },
+      {
+        "en": "In the world",
+        "kk": "Әлемде",
+        "example": "Mount Everest is the highest mountain in the world."
+      },
+      {
+        "en": "Of all",
+        "kk": "Бәрінің ішінде",
+        "example": "He is the best of all."
+      },
+      {
+        "en": "Favourite",
+        "kk": "Таңдаулы",
+        "example": "Pizza is my favourite food."
+      },
+      {
+        "en": "Country",
+        "kk": "Ел",
+        "example": "Kazakhstan is a big country."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "superlatives-1",
+        "type": "choice",
+        "prompt": "How do you say «Ең қызықты» in English?",
+        "promptKk": "«Ең қызықты» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "The most interesting",
+          "The smallest",
+          "The tallest"
+        ],
+        "answer": "The most interesting"
+      },
+      {
+        "id": "superlatives-2",
+        "type": "fill",
+        "prompt": "Everest is ___ highest mountain in the world.",
+        "promptKk": "Эверест — әлемдегі ең биік тау.",
+        "options": [
+          "an",
+          "the",
+          "a"
+        ],
+        "answer": "the",
+        "explanationKk": "Салыстырмалы ең жоғары дәрежеде «the» қолданылады."
+      },
+      {
+        "id": "superlatives-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "The fastest",
+            "right": "Ең жылдам"
+          },
+          {
+            "left": "The best",
+            "right": "Ең жақсы"
+          },
+          {
+            "left": "The worst",
+            "right": "Ең жаман"
+          },
+          {
+            "left": "The most beautiful",
+            "right": "Ең әдемі"
+          },
+          {
+            "left": "The cheapest",
+            "right": "Ең арзан"
+          }
+        ],
+        "answer": {
+          "The fastest": "Ең жылдам",
+          "The best": "Ең жақсы",
+          "The worst": "Ең жаман",
+          "The most beautiful": "Ең әдемі",
+          "The cheapest": "Ең арзан"
+        }
+      },
+      {
+        "id": "superlatives-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "This is the interestingest book.",
+          "This is most interesting book.",
+          "This is the most interesting book."
+        ],
+        "answer": "This is the most interesting book.",
+        "explanationKk": "Ұзын сын есімге «the most» қосылады."
+      },
+      {
+        "id": "superlatives-5",
+        "type": "fill",
+        "prompt": "She is the ___ student in our class.",
+        "promptKk": "Ол — сыныптағы ең жақсы оқушы.",
+        "options": [
+          "best",
+          "better",
+          "good"
+        ],
+        "answer": "best",
+        "explanationKk": "«Good» — «better» — «the best»."
+      },
+      {
+        "id": "superlatives-6",
+        "type": "choice",
+        "prompt": "What does «The biggest» mean?",
+        "promptKk": "«The biggest» қазақша не білдіреді?",
+        "options": [
+          "Ең ескі / ең үлкен",
+          "Бәрінің ішінде",
+          "Ең үлкен"
+        ],
+        "answer": "Ең үлкен"
+      }
+    ],
+    "tips": [
+      "«Ең» дегенді қазақша сын есімнің алдына қосамыз. Ағылшынша «the + сын есім + -est»: «the tallest». «The» міндетті.",
+      "Ұзын сын есімге «the most»: «the most beautiful». Ерекше: good — the best, bad — the worst.",
+      "«In» + орын, «of» + топ: «the biggest city in Kazakhstan», «the best of all»."
+    ]
+  },
+  {
+    "id": "polite-requests",
+    "slug": "polite-requests",
+    "title": "Polite Requests and Offers",
+    "titleKk": "Сыпайы өтініштер және ұсыныстар",
+    "topic": "requests",
+    "level": "A2",
+    "order": 37,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Can I…?",
+        "kk": "…ма (рұқсат)?",
+        "example": "Can I sit here?"
+      },
+      {
+        "en": "Could you…?",
+        "kk": "…ма едіңіз?",
+        "example": "Could you help me, please?"
+      },
+      {
+        "en": "Would you like…?",
+        "kk": "…қалайсыз ба?",
+        "example": "Would you like some tea?"
+      },
+      {
+        "en": "I'd like",
+        "kk": "Мен … алғым келеді",
+        "example": "I'd like a glass of water."
+      },
+      {
+        "en": "Of course",
+        "kk": "Әрине",
+        "example": "Of course, here you are."
+      },
+      {
+        "en": "Sure",
+        "kk": "Әрине / жарайды",
+        "example": "Sure, no problem."
+      },
+      {
+        "en": "No problem",
+        "kk": "Ештеңе етпейді",
+        "example": "No problem, I can help."
+      },
+      {
+        "en": "Excuse me",
+        "kk": "Кешіріңіз",
+        "example": "Excuse me, where is the toilet?"
+      },
+      {
+        "en": "Sorry",
+        "kk": "Кешіріңіз, түсінбедім",
+        "example": "Sorry, I do not understand."
+      },
+      {
+        "en": "Pardon?",
+        "kk": "Қайталаңызшы?",
+        "example": "Pardon? I did not hear you."
+      },
+      {
+        "en": "Thanks a lot",
+        "kk": "Көп рақмет",
+        "example": "Thanks a lot for your help."
+      },
+      {
+        "en": "Please",
+        "kk": "Өтінемін",
+        "example": "Please, come in."
+      },
+      {
+        "en": "Shall we…?",
+        "kk": "…ейік пе?",
+        "example": "Shall we go?"
+      },
+      {
+        "en": "Let's",
+        "kk": "…айық",
+        "example": "Let's have lunch."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "polite-requests-1",
+        "type": "choice",
+        "prompt": "How do you say «Кешіріңіз, түсінбедім» in English?",
+        "promptKk": "«Кешіріңіз, түсінбедім» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "I'd like",
+          "Of course",
+          "Sorry"
+        ],
+        "answer": "Sorry"
+      },
+      {
+        "id": "polite-requests-2",
+        "type": "fill",
+        "prompt": "___ you help me, please?",
+        "promptKk": "Маған көмектесе аласыз ба?",
+        "options": [
+          "Could",
+          "Do",
+          "Are"
+        ],
+        "answer": "Could",
+        "explanationKk": "«Could you…?» — сыпайы өтініш."
+      },
+      {
+        "id": "polite-requests-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Can I…?",
+            "right": "…ма (рұқсат)?"
+          },
+          {
+            "left": "Would you like…?",
+            "right": "…қалайсыз ба?"
+          },
+          {
+            "left": "I'd like",
+            "right": "Мен … алғым келеді"
+          },
+          {
+            "left": "Of course",
+            "right": "Әрине"
+          },
+          {
+            "left": "Sure",
+            "right": "Әрине / жарайды"
+          }
+        ],
+        "answer": {
+          "Can I…?": "…ма (рұқсат)?",
+          "Would you like…?": "…қалайсыз ба?",
+          "I'd like": "Мен … алғым келеді",
+          "Of course": "Әрине",
+          "Sure": "Әрине / жарайды"
+        }
+      },
+      {
+        "id": "polite-requests-4",
+        "type": "choice",
+        "prompt": "Which is the most polite?",
+        "promptKk": "Қайсысы ең сыпайы?",
+        "options": [
+          "You open window.",
+          "Could you open the window, please?",
+          "Open the window."
+        ],
+        "answer": "Could you open the window, please?"
+      },
+      {
+        "id": "polite-requests-5",
+        "type": "fill",
+        "prompt": "Would you ___ some tea?",
+        "promptKk": "Шай ішесіз бе?",
+        "options": [
+          "want",
+          "to like",
+          "like"
+        ],
+        "answer": "like",
+        "explanationKk": "«Would you like…?» — ұсыныс."
+      },
+      {
+        "id": "polite-requests-6",
+        "type": "choice",
+        "prompt": "What does «Could you…?» mean?",
+        "promptKk": "«Could you…?» қазақша не білдіреді?",
+        "options": [
+          "…айық",
+          "…ма едіңіз?",
+          "Өтінемін"
+        ],
+        "answer": "…ма едіңіз?"
+      }
+    ],
+    "tips": [
+      "«Can I…?» — рұқсат сұрау, «Could you…?» — сыпайырақ өтініш. Қазақша «…ма едіңіз?» сияқты.",
+      "Бұл құрылымдардан кейін етістік бастапқы түрінде тұрады: «Can I sit», «Could you help». «To» қосылмайды.",
+      "«Let's» — бірге істейік деген ұсыныс: «Let's go!». Қысқасы «let us»."
+    ]
+  },
+  {
+    "id": "quantities",
+    "slug": "quantities",
+    "title": "How Much, How Many",
+    "titleKk": "Қанша? Мөлшер",
+    "topic": "quantities",
+    "level": "A2",
+    "order": 38,
+    "durationMin": 10,
+    "vocabulary": [
+      {
+        "en": "Some",
+        "kk": "Біраз",
+        "example": "I have some bread."
+      },
+      {
+        "en": "Any",
+        "kk": "Ешқандай / қандай да бір",
+        "example": "Do you have any milk?"
+      },
+      {
+        "en": "Many",
+        "kk": "Көп (саналатын)",
+        "example": "There are many people here."
+      },
+      {
+        "en": "Much",
+        "kk": "Көп (саналмайтын)",
+        "example": "I do not have much time."
+      },
+      {
+        "en": "A lot of",
+        "kk": "Көп",
+        "example": "We have a lot of friends."
+      },
+      {
+        "en": "A little",
+        "kk": "Аздап",
+        "example": "I speak a little English."
+      },
+      {
+        "en": "A few",
+        "kk": "Бірнеше",
+        "example": "I have a few friends."
+      },
+      {
+        "en": "Bottle",
+        "kk": "Бөтелке",
+        "example": "A bottle of water."
+      },
+      {
+        "en": "Glass",
+        "kk": "Стақан",
+        "example": "A glass of juice."
+      },
+      {
+        "en": "Cup",
+        "kk": "Кесе",
+        "example": "A cup of tea."
+      },
+      {
+        "en": "Kilo",
+        "kk": "Келі",
+        "example": "A kilo of apples."
+      },
+      {
+        "en": "Piece",
+        "kk": "Бөлік",
+        "example": "A piece of cake."
+      },
+      {
+        "en": "Enough",
+        "kk": "Жеткілікті",
+        "example": "We have enough food."
+      },
+      {
+        "en": "Too much",
+        "kk": "Тым көп",
+        "example": "There is too much sugar."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "quantities-1",
+        "type": "choice",
+        "prompt": "How do you say «Кесе» in English?",
+        "promptKk": "«Кесе» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "A few",
+          "Cup",
+          "A little"
+        ],
+        "answer": "Cup"
+      },
+      {
+        "id": "quantities-2",
+        "type": "fill",
+        "prompt": "How ___ apples do you want?",
+        "promptKk": "Сіз қанша алма алғыңыз келеді?",
+        "options": [
+          "much",
+          "any",
+          "many"
+        ],
+        "answer": "many",
+        "explanationKk": "Алма — саналады, сондықтан «many»."
+      },
+      {
+        "id": "quantities-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Any",
+            "right": "Ешқандай / қандай да бір"
+          },
+          {
+            "left": "Much",
+            "right": "Көп (саналмайтын)"
+          },
+          {
+            "left": "A lot of",
+            "right": "Көп"
+          },
+          {
+            "left": "A little",
+            "right": "Аздап"
+          },
+          {
+            "left": "A few",
+            "right": "Бірнеше"
+          }
+        ],
+        "answer": {
+          "Any": "Ешқандай / қандай да бір",
+          "Much": "Көп (саналмайтын)",
+          "A lot of": "Көп",
+          "A little": "Аздап",
+          "A few": "Бірнеше"
+        }
+      },
+      {
+        "id": "quantities-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "I need a glass of water.",
+          "I need a water.",
+          "I need waters."
+        ],
+        "answer": "I need a glass of water.",
+        "explanationKk": "Су саналмайды, сондықтан «a glass of water»."
+      },
+      {
+        "id": "quantities-5",
+        "type": "fill",
+        "prompt": "I don't have ___ money.",
+        "promptKk": "Менде ақша жоқ.",
+        "options": [
+          "many",
+          "any",
+          "some"
+        ],
+        "answer": "any",
+        "explanationKk": "Болымсыз сөйлемде «any» қолданылады."
+      },
+      {
+        "id": "quantities-6",
+        "type": "choice",
+        "prompt": "What does «Many» mean?",
+        "promptKk": "«Many» қазақша не білдіреді?",
+        "options": [
+          "Көп (саналатын)",
+          "Тым көп",
+          "Ешқандай / қандай да бір"
+        ],
+        "answer": "Көп (саналатын)"
+      }
+    ],
+    "tips": [
+      "Ағылшын тілінде зат есім саналатын (apple — apples) және саналмайтын (water, bread, money) болып бөлінеді. Қазақ тілінде мұндай бөліну жоқ.",
+      "«Many» — саналатынға: «many apples». «Much» — саналмайтынға: «much water». Сұрақ: «How many apples?», «How much water?»",
+      "Сұрақта және болымсызда «any»: «Do you have any milk?», «I don't have any money». Бекітуде «some»: «I have some milk»."
+    ]
+  },
+  {
+    "id": "life-experiences",
+    "slug": "life-experiences",
+    "title": "Have You Ever…?",
+    "titleKk": "Өмірден тәжірибе",
+    "topic": "present perfect",
+    "level": "A2",
+    "order": 39,
+    "durationMin": 11,
+    "vocabulary": [
+      {
+        "en": "Ever",
+        "kk": "Қашан да болса",
+        "example": "Have you ever been to Almaty?"
+      },
+      {
+        "en": "Never",
+        "kk": "Ешқашан",
+        "example": "I have never eaten sushi."
+      },
+      {
+        "en": "Already",
+        "kk": "Әлдеқашан",
+        "example": "I have already eaten."
+      },
+      {
+        "en": "Yet",
+        "kk": "Әлі (сұрақта/болымсызда)",
+        "example": "I have not finished yet."
+      },
+      {
+        "en": "Just",
+        "kk": "Жаңа ғана",
+        "example": "I have just arrived."
+      },
+      {
+        "en": "Been",
+        "kk": "Болу (бару)",
+        "example": "I have been to Paris."
+      },
+      {
+        "en": "Seen",
+        "kk": "Көрген",
+        "example": "I have seen that film."
+      },
+      {
+        "en": "Eaten",
+        "kk": "Жеген",
+        "example": "He has eaten plov."
+      },
+      {
+        "en": "Visited",
+        "kk": "Барған",
+        "example": "We have visited many cities."
+      },
+      {
+        "en": "Tried",
+        "kk": "Байқап көрген",
+        "example": "I have tried skiing."
+      },
+      {
+        "en": "Lived",
+        "kk": "Тұрған",
+        "example": "She has lived here for five years."
+      },
+      {
+        "en": "Experience",
+        "kk": "Тәжірибе",
+        "example": "It was a great experience."
+      },
+      {
+        "en": "Once",
+        "kk": "Бір рет",
+        "example": "I have been there once."
+      },
+      {
+        "en": "Twice",
+        "kk": "Екі рет",
+        "example": "I have seen it twice."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "life-experiences-1",
+        "type": "choice",
+        "prompt": "How do you say «Тұрған» in English?",
+        "promptKk": "«Тұрған» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Lived",
+          "Eaten",
+          "Visited"
+        ],
+        "answer": "Lived"
+      },
+      {
+        "id": "life-experiences-2",
+        "type": "fill",
+        "prompt": "I have ___ been to Paris.",
+        "promptKk": "Мен ешқашан Парижде болмағанмын.",
+        "options": [
+          "yet",
+          "never",
+          "ever"
+        ],
+        "answer": "never"
+      },
+      {
+        "id": "life-experiences-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Already",
+            "right": "Әлдеқашан"
+          },
+          {
+            "left": "Just",
+            "right": "Жаңа ғана"
+          },
+          {
+            "left": "Been",
+            "right": "Болу (бару)"
+          },
+          {
+            "left": "Seen",
+            "right": "Көрген"
+          },
+          {
+            "left": "Eaten",
+            "right": "Жеген"
+          }
+        ],
+        "answer": {
+          "Already": "Әлдеқашан",
+          "Just": "Жаңа ғана",
+          "Been": "Болу (бару)",
+          "Seen": "Көрген",
+          "Eaten": "Жеген"
+        }
+      },
+      {
+        "id": "life-experiences-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "I have visited Turkey in 2019.",
+          "I visit Turkey in 2019.",
+          "I visited Turkey in 2019."
+        ],
+        "answer": "I visited Turkey in 2019.",
+        "explanationKk": "Нақты жыл айтылса, өткен шақ қолданылады."
+      },
+      {
+        "id": "life-experiences-5",
+        "type": "fill",
+        "prompt": "She ___ visited many countries.",
+        "promptKk": "Ол көптеген елге барған.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": "has",
+        "explanationKk": "«She» болғандықтан «has»."
+      },
+      {
+        "id": "life-experiences-6",
+        "type": "choice",
+        "prompt": "What does «Yet» mean?",
+        "promptKk": "«Yet» қазақша не білдіреді?",
+        "options": [
+          "Ешқашан",
+          "Болу (бару)",
+          "Әлі (сұрақта/болымсызда)"
+        ],
+        "answer": "Әлі (сұрақта/болымсызда)"
+      }
+    ],
+    "tips": [
+      "Present Perfect: «have/has + III форма» (been, seen, eaten). Бұл өмірдегі тәжірибені көрсетеді, нақты уақытты емес: «I have visited Turkey» (қашан екені маңызды емес).",
+      "«He, she, it» үшін «has»: «She has visited Almaty». «Have» мен «has» қысқарады: «I've», «she's».",
+      "Нақты уақыт айтылса, өткен шақ қолданылады: «I visited Turkey in 2019», «I have visited Turkey in 2019» емес."
+    ]
+  },
+  {
+    "id": "review-2",
+    "slug": "review-2",
+    "title": "Review: Everyday English",
+    "titleKk": "Қайталау: күнделікті ағылшын",
+    "topic": "review",
+    "level": "A2",
+    "order": 40,
+    "durationMin": 12,
+    "vocabulary": [
+      {
+        "en": "Always",
+        "kk": "Әрдайым",
+        "example": "I always drink tea."
+      },
+      {
+        "en": "Yesterday",
+        "kk": "Кеше",
+        "example": "I called her yesterday."
+      },
+      {
+        "en": "Tomorrow",
+        "kk": "Ертең",
+        "example": "I will study tomorrow."
+      },
+      {
+        "en": "Cheap",
+        "kk": "Арзан",
+        "example": "This bag is cheap."
+      },
+      {
+        "en": "Expensive",
+        "kk": "Қымбат",
+        "example": "The hotel is expensive."
+      },
+      {
+        "en": "Ticket",
+        "kk": "Билет",
+        "example": "I bought a ticket."
+      },
+      {
+        "en": "Doctor",
+        "kk": "Дәрігер",
+        "example": "I saw a doctor."
+      },
+      {
+        "en": "Headache",
+        "kk": "Бас ауруы",
+        "example": "I have a headache."
+      },
+      {
+        "en": "Phone number",
+        "kk": "Телефон нөмірі",
+        "example": "What is your phone number?"
+      },
+      {
+        "en": "Plan",
+        "kk": "Жоспар",
+        "example": "My plan is simple."
+      },
+      {
+        "en": "Better",
+        "kk": "Жақсырақ",
+        "example": "This is better."
+      },
+      {
+        "en": "Never",
+        "kk": "Ешқашан",
+        "example": "I have never been late."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "review-2-1",
+        "type": "choice",
+        "prompt": "How do you say «Арзан» in English?",
+        "promptKk": "«Арзан» дегенді ағылшынша қалай айтады?",
+        "options": [
+          "Headache",
+          "Phone number",
+          "Cheap"
+        ],
+        "answer": "Cheap"
+      },
+      {
+        "id": "review-2-2",
+        "type": "fill",
+        "prompt": "She ___ to work every day.",
+        "promptKk": "Ол күн сайын жұмысқа барады.",
+        "options": [
+          "goes",
+          "go",
+          "going"
+        ],
+        "answer": "goes"
+      },
+      {
+        "id": "review-2-3",
+        "type": "match",
+        "prompt": "Match the words with their translation",
+        "promptKk": "Сөздерді аудармасымен сәйкестендір",
+        "pairs": [
+          {
+            "left": "Always",
+            "right": "Әрдайым"
+          },
+          {
+            "left": "Yesterday",
+            "right": "Кеше"
+          },
+          {
+            "left": "Tomorrow",
+            "right": "Ертең"
+          },
+          {
+            "left": "Expensive",
+            "right": "Қымбат"
+          },
+          {
+            "left": "Ticket",
+            "right": "Билет"
+          }
+        ],
+        "answer": {
+          "Always": "Әрдайым",
+          "Yesterday": "Кеше",
+          "Tomorrow": "Ертең",
+          "Expensive": "Қымбат",
+          "Ticket": "Билет"
+        }
+      },
+      {
+        "id": "review-2-4",
+        "type": "choice",
+        "prompt": "Which sentence is correct?",
+        "promptKk": "Қай сөйлем дұрыс?",
+        "options": [
+          "She tall than her brother.",
+          "She is taller than her brother.",
+          "She is more tall than her brother."
+        ],
+        "answer": "She is taller than her brother.",
+        "explanationKk": "Қысқа сын есім + -er + than."
+      },
+      {
+        "id": "review-2-5",
+        "type": "fill",
+        "prompt": "Yesterday I ___ a film.",
+        "promptKk": "Кеше мен фильм көрдім.",
+        "options": [
+          "watch",
+          "watches",
+          "watched"
+        ],
+        "answer": "watched"
+      },
+      {
+        "id": "review-2-6",
+        "type": "choice",
+        "prompt": "What does «Plan» mean?",
+        "promptKk": "«Plan» қазақша не білдіреді?",
+        "options": [
+          "Қымбат",
+          "Жоспар",
+          "Ертең"
+        ],
+        "answer": "Жоспар"
+      }
+    ],
+    "tips": [
+      "Қайталау: «to be» (I am, he is), «he works» (-s), көпше (-s), артикльдер (a/an/the), предлогтар (in/on/at).",
+      "Қайталау: өткен шақ (-ed, went), болашақ (will, going to), салыстыру (-er, more, the -est).",
+      "Қайталау: сөйлем тәртібі — SVO («I eat bread»), «did» болса етістік бастапқы түрінде."
+    ]
+  }
+]

@@ -1,0 +1,251 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String    @id @default(cuid())
+  name         String
+  email        String    @unique
+  passwordHash String
+  grade        Int       @default(1)
+  level        String    @default("A1")
+  xp           Int       @default(0)
+  streak       Int       @default(0)
+  lastActiveAt DateTime?
+  createdAt    DateTime  @default(now())
+
+  role          String    @default("student") // student | teacher | admin
+  plan          String    @default("free") // free | pro
+  proUntil      DateTime?
+  weeklyGoalMin Int       @default(60)
+  referralCode  String?   @unique // also used as the friend code
+  leagueTier    Int       @default(0)
+
+  lessonProgress   LessonProgress[]
+  activities       Activity[]
+  sessions         TutorSession[]
+  mistakes         Mistake[]
+  resumes          LessonResume[]
+  aiUsages         AiUsage[]
+  events           Event[]
+  leagueMembers    LeagueMember[]
+  friendsSent      Friendship[]     @relation("FriendRequester")
+  friendsReceived  Friendship[]     @relation("FriendAddressee")
+  referralsMade    Referral[]       @relation("Referrer")
+  referralReceived Referral?        @relation("Invitee")
+  classesOwned     Classroom[]
+  classMemberships ClassMember[]
+}
+
+model LessonResume {
+  userId    String
+  lessonId  String
+  stepIndex Int
+  answers   Json?
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, lessonId])
+}
+
+model AiCache {
+  key       String   @id
+  provider  String
+  value     Json
+  hits      Int      @default(0)
+  createdAt DateTime @default(now())
+}
+
+model AiUsage {
+  id           String   @id @default(cuid())
+  userId       String?
+  kind         String // tutor | pronunciation | report
+  provider     String
+  model        String
+  inputTokens  Int      @default(0)
+  outputTokens Int      @default(0)
+  estCostUsd   Float    @default(0)
+  cacheHit     Boolean  @default(false)
+  ruleHit      Boolean  @default(false)
+  createdAt    DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+  @@index([userId, createdAt])
+}
+
+model Event {
+  id        String   @id @default(cuid())
+  userId    String?
+  name      String
+  props     Json?
+  createdAt DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([name, createdAt])
+  @@index([userId, createdAt])
+}
+
+model LeagueBucket {
+  id        String   @id @default(cuid())
+  tier      Int
+  weekStart DateTime
+  createdAt DateTime @default(now())
+  closedAt  DateTime?
+
+  members LeagueMember[]
+
+  @@index([weekStart, tier])
+}
+
+model LeagueMember {
+  id        String   @id @default(cuid())
+  bucketId  String
+  userId    String
+  weekStart DateTime
+
+  bucket LeagueBucket @relation(fields: [bucketId], references: [id], onDelete: Cascade)
+  user   User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, weekStart])
+  @@index([bucketId])
+}
+
+model Friendship {
+  id          String   @id @default(cuid())
+  requesterId String
+  addresseeId String
+  status      String   @default("pending") // pending | accepted
+  createdAt   DateTime @default(now())
+
+  requester User @relation("FriendRequester", fields: [requesterId], references: [id], onDelete: Cascade)
+  addressee User @relation("FriendAddressee", fields: [addresseeId], references: [id], onDelete: Cascade)
+
+  @@unique([requesterId, addresseeId])
+}
+
+model Referral {
+  id         String   @id @default(cuid())
+  referrerId String
+  inviteeId  String   @unique
+  createdAt  DateTime @default(now())
+
+  referrer User @relation("Referrer", fields: [referrerId], references: [id], onDelete: Cascade)
+  invitee  User @relation("Invitee", fields: [inviteeId], references: [id], onDelete: Cascade)
+}
+
+model Classroom {
+  id        String   @id @default(cuid())
+  name      String
+  joinCode  String   @unique
+  teacherId String
+  createdAt DateTime @default(now())
+
+  teacher User          @relation(fields: [teacherId], references: [id], onDelete: Cascade)
+  members ClassMember[]
+}
+
+model ClassMember {
+  classId  String
+  userId   String
+  joinedAt DateTime @default(now())
+
+  classroom Classroom @relation(fields: [classId], references: [id], onDelete: Cascade)
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([classId, userId])
+}
+
+model Lesson {
+  id          String  @id
+  title       String
+  titleKk     String
+  topic       String
+  level       String
+  order       Int     @unique
+  durationMin Int
+  videoUrl    String?
+  vocabulary  Json
+  exercises   Json
+
+  progress LessonProgress[]
+}
+
+model LessonProgress {
+  id          String   @id @default(cuid())
+  userId      String
+  lessonId    String
+  score       Int
+  completedAt DateTime @default(now())
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lesson Lesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, lessonId])
+}
+
+model Activity {
+  id        String   @id @default(cuid())
+  userId    String
+  kind      String // lesson | tutor | pronunciation
+  topic     String?
+  seconds   Int
+  xp        Int      @default(0)
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model TestQuestion {
+  id      Int    @id
+  prompt  String
+  options Json
+  answer  Int
+  level   String
+}
+
+model TutorSession {
+  id        String   @id @default(cuid())
+  userId    String
+  topic     String
+  createdAt DateTime @default(now())
+
+  user     User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages TutorMessage[]
+}
+
+model TutorMessage {
+  id                String   @id @default(cuid())
+  sessionId         String
+  role              String // assistant | user
+  text              String
+  correction        Json?
+  pronunciationTips Json?
+  createdAt         DateTime @default(now())
+
+  session TutorSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+}
+
+model Mistake {
+  id            String   @id @default(cuid())
+  userId        String
+  pattern       String
+  explanationKk String
+  createdAt     DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}

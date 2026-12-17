@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is your name?",
+    "options": [
+      "I am a teacher.",
+      "My name is Aruzhan.",
+      "I like apples."
+    ],
+    "answer": 1,
+    "level": "A1"
+  },
+  {
+    "id": 2,
+    "prompt": "I ___ a student.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "answer": 2,
+    "level": "A1"
+  },
+  {
+    "id": 3,
+    "prompt": "Which word is a colour?",
+    "options": [
+      "red",
+      "table",
+      "run"
+    ],
+    "answer": 0,
+    "level": "A1"
+  },
+  {
+    "id": 4,
+    "prompt": "The plural of «box» is …",
+    "options": [
+      "boxs",
+      "boxes",
+      "boxies"
+    ],
+    "answer": 1,
+    "level": "A1"
+  },
+  {
+    "id": 5,
+    "prompt": "This is ___ umbrella.",
+    "options": [
+      "a",
+      "two",
+      "an"
+    ],
+    "answer": 2,
+    "level": "A1"
+  },
+  {
+    "id": 6,
+    "prompt": "She ___ my sister.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "answer": 0,
+    "level": "A1"
+  },
+  {
+    "id": 7,
+    "prompt": "There ___ two books on the table.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "answer": 1,
+    "level": "A1"
+  },
+  {
+    "id": 8,
+    "prompt": "Where ___ you from?",
+    "options": [
+      "is",
+      "do",
+      "are"
+    ],
+    "answer": 2,
+    "level": "A1"
+  },
+  {
+    "id": 9,
+    "prompt": "She ___ to work every day.",
+    "options": [
+      "goes",
+      "go",
+      "going"
+    ],
+    "answer": 0,
+    "level": "A2"
+  },
+  {
+    "id": 10,
+    "prompt": "I have two ___.",
+    "options": [
+      "cat",
+      "cats",
+      "cates"
+    ],
+    "answer": 1,
+    "level": "A2"
+  },
+  {
+    "id": 11,
+    "prompt": "___ you like tea?",
+    "options": [
+      "Does",
+      "Are",
+      "Do"
+    ],
+    "answer": 2,
+    "level": "A2"
+  },
+  {
+    "id": 12,
+    "prompt": "The bank is ___ the post office.",
+    "options": [
+      "next to",
+      "next at",
+      "in next"
+    ],
+    "answer": 0,
+    "level": "A2"
+  },
+  {
+    "id": 13,
+    "prompt": "I am ___ a book now.",
+    "options": [
+      "read",
+      "reading",
+      "reads"
+    ],
+    "answer": 1,
+    "level": "A2"
+  },
+  {
+    "id": 14,
+    "prompt": "How ___ water do you want?",
+    "options": [
+      "many",
+      "few",
+      "much"
+    ],
+    "answer": 2,
+    "level": "A2"
+  },
+  {
+    "id": 15,
+    "prompt": "Yesterday I ___ to the market.",
+    "options": [
+      "went",
+      "go",
+      "goed"
+    ],
+    "answer": 0,
+    "level": "A2"
+  },
+  {
+    "id": 16,
+    "prompt": "This bag is ___ than that one.",
+    "options": [
+      "more cheap",
+      "cheaper",
+      "cheapest"
+    ],
+    "answer": 1,
+    "level": "A2"
+  },
+  {
+    "id": 17,
+    "prompt": "Choose the correct question.",
+    "options": [
+      "Where you live?",
+      "Where does you live?",
+      "Where do you live?"
+    ],
+    "answer": 2,
+    "level": "B1"
+  },
+  {
+    "id": 18,
+    "prompt": "He is taller ___ his brother.",
+    "options": [
+      "than",
+      "then",
+      "that"
+    ],
+    "answer": 0,
+    "level": "B1"
+  },
+  {
+    "id": 19,
+    "prompt": "If it ___ tomorrow, we will stay at home.",
+    "options": [
+      "rain",
+      "rains",
+      "will rain"
+    ],
+    "answer": 1,
+    "level": "B1"
+  },
+  {
+    "id": 20,
+    "prompt": "I ___ to Almaty three times.",
+    "options": [
+      "have went",
+      "was been",
+      "have been"
+    ],
+    "answer": 2,
+    "level": "B1"
+  },
+  {
+    "id": 21,
+    "prompt": "She asked me ___ I wanted tea.",
+    "options": [
+      "if",
+      "that",
+      "to"
+    ],
+    "answer": 0,
+    "level": "B1"
+  },
+  {
+    "id": 22,
+    "prompt": "You look ill. You ___ see a doctor.",
+    "options": [
+      "are",
+      "should",
+      "to"
+    ],
+    "answer": 1,
+    "level": "B1"
+  },
+  {
+    "id": 23,
+    "prompt": "We ___ dinner when the phone rang.",
+    "options": [
+      "have",
+      "are having",
+      "were having"
+    ],
+    "answer": 2,
+    "level": "B1"
+  },
+  {
+    "id": 24,
+    "prompt": "I have lived here ___ 2019.",
+    "options": [
+      "since",
+      "for",
+      "from"
+    ],
+    "answer": 0,
+    "level": "B2"
+  },
+  {
+    "id": 25,
+    "prompt": "The film was so ___ that I fell asleep.",
+    "options": [
+      "bored",
+      "boring",
+      "bore"
+    ],
+    "answer": 1,
+    "level": "B2"
+  },
+  {
+    "id": 26,
+    "prompt": "By the time we arrived, the lesson ___.",
+    "options": [
+      "has started",
+      "starts",
+      "had started"
+    ],
+    "answer": 2,
+    "level": "B2"
+  },
+  {
+    "id": 27,
+    "prompt": "If I ___ more money, I would buy a bigger flat.",
+    "options": [
+      "had",
+      "have",
+      "will have"
+    ],
+    "answer": 0,
+    "level": "B2"
+  },
+  {
+    "id": 28,
+    "prompt": "The report ___ by the manager yesterday.",
+    "options": [
+      "written was",
+      "was written",
+      "was wrote"
+    ],
+    "answer": 1,
+    "level": "B2"
+  },
+  {
+    "id": 29,
+    "prompt": "She suggested ___ a taxi.",
+    "options": [
+      "to take",
+      "for take",
+      "taking"
+    ],
+    "answer": 2,
+    "level": "B2"
+  },
+  {
+    "id": 30,
+    "prompt": "I wish I ___ speak English better.",
+    "options": [
+      "could",
+      "can",
+      "will"
+    ],
+    "answer": 0,
+    "level": "B2"
+  }
+]

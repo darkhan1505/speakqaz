@@ -1,0 +1,1 @@
+ALTER TABLE "LeagueBucket" ADD COLUMN "closedAt" TIMESTAMP(3);
