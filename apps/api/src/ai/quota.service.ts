@@ -7,8 +7,9 @@ import { PrismaService } from '../prisma/prisma.service.js';
 export class QuotaService {
   constructor(private readonly prisma: PrismaService) {}
 
-  limitFor(plan: 'free' | 'pro'): number {
-    return plan === 'pro' ? Number(process.env.PRO_TUTOR_MSGS_PER_DAY) || 200 : Number(process.env.FREE_TUTOR_MSGS_PER_DAY) || 15;
+  /** Pilot: everyone is free and has the same daily limit (AI_DAILY_LIMIT, default 15 messages). */
+  limitFor(_plan: 'free' | 'pro'): number {
+    return Number(process.env.AI_DAILY_LIMIT) || Number(process.env.FREE_TUTOR_MSGS_PER_DAY) || 15;
   }
 
   async status(userId: string) {

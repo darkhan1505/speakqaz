@@ -111,14 +111,6 @@ export default function ResultsPage() {
         <ChevronRight className="h-5 w-5 text-muted-foreground" />
       </Link>
 
-      <Link href="/app/results/report" className="card-soft flex min-h-[72px] items-center gap-3.5 rounded-2xl p-3.5 active:bg-secondary">
-        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground"><Users className="h-6 w-6" /></span>
-        <span className="min-w-0 flex-1">
-          <span className="block text-[16px] font-semibold">{t("m.parentReport")}</span>
-          <span className="block text-[13px] leading-snug text-muted-foreground">{t("m.parentReportSub")}</span>
-        </span>
-        <ChevronRight className="h-5 w-5 text-muted-foreground" />
-      </Link>
     </div>
   );
 }

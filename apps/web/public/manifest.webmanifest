@@ -1,7 +1,7 @@
 {
   "name": "SpeakQaz AI",
   "short_name": "SpeakQaz",
-  "description": "Ағылшынша сөйле, қазақша түсін - AI тәлімгер",
+  "description": "Қазақша түсініп, ағылшынша сөйле - AI тәлімгер",
   "lang": "kk",
   "start_url": "/app",
   "scope": "/",

@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
+import { BadRequestException, ForbiddenException, Injectable, NotFoundException } from '@nestjs/common';
 import { EventsService } from '../events/events.service.js';
 import { PrismaService } from '../prisma/prisma.service.js';
 import { levelFromXp, maxLevel, dayDiff } from '../common/levels.js';
@@ -56,6 +56,13 @@ export class LessonsService {
   async get(id: string, userId?: string) {
     const l = await this.prisma.lesson.findUnique({ where: { id } });
     if (!l) throw new NotFoundException('Lesson not found');
+    if (userId) {
+      const user = await this.prisma.user.findUniqueOrThrow({ where: { id: userId }, select: { level: true, role: true } });
+      if (user.role === 'student') {
+        const { upTo, completed } = await this.unlockedUpTo(userId, user.level);
+        if (l.order > upTo && !completed.has(id)) throw new ForbiddenException('Lesson is locked');
+      }
+    }
     let resume: { stepIndex: number; answers: unknown; updatedAt: string } | null = null;
     if (userId) {
       const r = await this.prisma.lessonResume.findUnique({ where: { userId_lessonId: { userId, lessonId: id } } });
@@ -79,7 +86,8 @@ export class LessonsService {
       throw new BadRequestException('Lesson is locked');
     }
 
-    const xpGained = 10 + Math.round(score / 5);
+    // XP only for the first completion of a lesson; replays earn 0 XP.
+    const xpGained = completed.has(lessonId) ? 0 : 10 + Math.round(score / 5);
     const now = new Date();
     let streak = user.streak;
     if (!user.lastActiveAt) streak = 1;
@@ -97,7 +105,7 @@ export class LessonsService {
       this.prisma.lessonProgress.upsert({
         where: { userId_lessonId: { userId, lessonId } },
         create: { userId, lessonId, score },
-        update: { score: Math.max(score, 0), completedAt: now },
+        update: { score: Math.max(score, 0), completedAt: now }, // replay: keep progress row, no XP
       }),
       this.prisma.activity.create({
         data: { userId, kind: 'lesson', topic: lesson.topic, seconds: lesson.durationMin * 60, xp: xpGained },

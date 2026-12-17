@@ -153,6 +153,7 @@ export const api = {
     request<AuthResponse>("POST", "/auth/register", body),
   login: (body: { email: string; password: string }) => request<AuthResponse>("POST", "/auth/login", body),
   me: () => request<User>("GET", "/me"),
+  updateName: (name: string) => request<User>("PATCH", "/me", { name }),
   lessons: () => request<LessonSummary[]>("GET", "/lessons"),
   lesson: (id: string | number) => request<LessonDetail>("GET", `/lessons/${id}`),
   /** Offline-tolerant: on a network failure the result is queued and flushed when back online. */

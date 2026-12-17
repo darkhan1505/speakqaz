@@ -37,6 +37,11 @@ export class UsersService {
     };
   }
 
+  async updateName(id: string, name: string): Promise<PublicUser> {
+    const u = await this.prisma.user.update({ where: { id }, data: { name } });
+    return this.toPublic(u);
+  }
+
   async me(id: string): Promise<PublicUser> {
     const u = await this.prisma.user.findUniqueOrThrow({ where: { id } });
     return this.toPublic(u);

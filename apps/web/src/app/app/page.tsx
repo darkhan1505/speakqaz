@@ -8,6 +8,7 @@ import { useI18n } from "@/i18n";
 import { api } from "@/lib/api";
 import { formatNumber, lessonTitle, withStatus } from "@/lib/format";
 import { queryKeys, useMe } from "@/lib/session";
+import { currentLevel, levelStats } from "@/lib/level";
 import { ProgressRing } from "@/components/progress-ring";
 import { AidosBadge, AidosFull } from "@/components/aidos";
 import { AIDOS_LINES } from "@/lib/aidos";
@@ -35,7 +36,9 @@ export default function HomePage() {
   const p = progress.data;
   const list = withStatus(lessons.data);
   const current = list.find((l) => l.status === "current") ?? list.find((l) => l.status === "open");
-  const pct = p.lessonsTotal ? Math.round((p.lessonsCompleted / p.lessonsTotal) * 100) : 0;
+  // level, counts and ring all come from the same source as the certificate page
+  const lvl = currentLevel(levelStats(lessons.data));
+  const pct = lvl.total ? Math.round((lvl.done / lvl.total) * 100) : 0;
 
   const tiles = [
     { v: String(p.streak), l: t("m.streakDays"), icon: Flame, tint: "bg-fox/15 text-fox" },
@@ -73,9 +76,9 @@ export default function HomePage() {
         <div className="flex items-center gap-4">
           <ProgressRing value={pct} size={84} stroke={9} label={`${pct}%`} tone="invert" />
           <div className="min-w-0">
-            <p className="text-[12px] font-extrabold uppercase tracking-[0.08em] text-[hsl(42_100%_68%)]">{t("m.levelCaption", { level: p.level })}</p>
-            <h2 className="mt-0.5 text-[21px] font-black leading-snug">{t("m.courseTitle", { level: p.level })}</h2>
-            <p className="mt-0.5 text-[14px] font-bold opacity-80">{t("m.lessonsOf", { done: p.lessonsCompleted, total: p.lessonsTotal })}</p>
+            <p className="text-[12px] font-extrabold uppercase tracking-[0.08em] text-[hsl(42_100%_68%)]">{t("m.levelCaption", { level: lvl.level })}</p>
+            <h2 className="mt-0.5 text-[21px] font-black leading-snug">{t("m.courseTitle", { level: lvl.level })}</h2>
+            <p className="mt-0.5 text-[14px] font-bold opacity-80">{t("m.lessonsOf", { done: lvl.done, total: lvl.total })}</p>
           </div>
         </div>
         {current ? (

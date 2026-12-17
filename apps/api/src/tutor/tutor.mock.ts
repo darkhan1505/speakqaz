@@ -11,6 +11,10 @@ export interface TutorTurn {
   reply: string;
   correction: Correction | null;
   pronunciationTips?: string[];
+  /** Kazakh translation of `reply` (LLM only). */
+  replyKk?: string;
+  /** How to say the learner's Kazakh sentence in simple English (LLM only). */
+  hintEn?: string;
 }
 
 export const TOPICS = ['intro', 'cafe', 'travel', 'university', 'school', 'family'] as const;

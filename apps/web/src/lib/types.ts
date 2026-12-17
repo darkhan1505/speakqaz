@@ -125,6 +125,10 @@ export interface TutorReply {
   reply: string;
   correction: Correction | null;
   pronunciationTips?: string[] | string | null;
+  /** Kazakh translation of `reply` */
+  replyKk?: string;
+  /** How to say the learner's Kazakh sentence in English */
+  hintEn?: string;
   source?: "rule" | "cache" | "llm";
 }
 

@@ -9,11 +9,19 @@ import { scorePronunciation, WordFeedback } from './pronunciation.js';
 import { Correction, GREETINGS, ruleTutorTurn, Topic, TutorTurn } from './tutor.mock.js';
 import { checkEnglish } from './rules.js';
 
-function tutorSystem(topic: string, level: string): string {
-  return `Aidos, a kind 9-year-old boy from Kokshetau, is the English helper of an adult Kazakh-speaking beginner (age 40+, CEFR ${level}). Be like a warm grandson: friendly, a little clumsy, curious, never scold. Topic: ${topic}.
-Reply in very simple English, max 2 short sentences, end with one easy question. Use only simple, common words.
-If the learner's sentence has a mistake, set correction {original, corrected, explanationKk (short, in Kazakh, polite "Сіз" form, supportive, no long dash), pattern (short English label)}, else null.
-JSON: {"reply":string,"correction":object|null,"pronunciationTips":string[] (max 1, Kazakh, usually empty)}`;
+const BASIC_WORDS = 'hello, hi, yes, no, please, thank you, my name is, I am, you are, how are you, fine, good, what, where, who, how old, I like, I have';
+
+function tutorSystem(topic: string, level: string, allowed: string[]): string {
+  const words = allowed.length ? allowed.join(', ') : BASIC_WORDS;
+  return `You are Aidos, a kind 9-year-old boy from Kokshetau, the English conversation partner of an adult Kazakh-speaking beginner (age 40+, level ${level}, between A0 and A2). Be like a warm grandson: friendly, a little clumsy, curious, never scold. Topic: ${topic}.
+The learner writes in Kazakh or in English. Follow these rules:
+1. "reply": 1-2 very short, simple English sentences, ending with one easy question. Use ONLY words from the ALLOWED WORDS list below, plus basic function words (a, the, is, are, am, I, you, my, your, do, does, and, or, not, what, how). Never use rare words.
+2. "replyKk": the Kazakh translation of "reply", polite "Сіз" form.
+3. If the learner's English has a mistake, set "correction" {original, corrected, explanationKk, pattern}: the corrected sentence and ONE short Kazakh explanation (polite "Сіз" form, supportive). Otherwise correction is null.
+4. If the learner wrote in Kazakh, never refuse and never scold. Set "hintEn" to how to say it in simple English (one short sentence), keep correction null, and in "reply" kindly ask them to say it in English, then ask one easy question.
+5. Otherwise hintEn is null. Do not use long dashes; use a hyphen.
+ALLOWED WORDS (from the learner's finished lessons): ${words}
+JSON: {"reply":string,"replyKk":string,"correction":object|null,"hintEn":string|null,"pronunciationTips":string[] (max 1, Kazakh, usually empty)}`;
 }
 
 function isStr(v: unknown): v is string {
@@ -36,7 +44,26 @@ export function validateTurn(v: unknown): TutorTurn | null {
     };
   }
   const tips = Array.isArray(o.pronunciationTips) ? o.pronunciationTips.filter(isStr) : [];
-  return { reply: o.reply, correction, ...(tips.length ? { pronunciationTips: tips.slice(0, 2) } : {}) };
+  return {
+    reply: o.reply,
+    correction,
+    ...(isStr(o.replyKk) ? { replyKk: o.replyKk } : {}),
+    ...(isStr(o.hintEn) ? { hintEn: o.hintEn } : {}),
+    ...(tips.length ? { pronunciationTips: tips.slice(0, 2) } : {}),
+  };
+}
+
+/** English words/phrases of the lessons the learner has finished (capped), used to limit the tutor's vocabulary. */
+export function allowedWordsFrom(rows: { vocabulary: unknown }[], cap = 160): string[] {
+  const seen = new Set<string>();
+  for (const r of rows) {
+    if (!Array.isArray(r.vocabulary)) continue;
+    for (const v of r.vocabulary as Record<string, unknown>[]) {
+      const en = typeof v?.en === 'string' ? v.en.trim() : '';
+      if (en && seen.size < cap) seen.add(en);
+    }
+  }
+  return [...seen];
 }
 
 @Injectable()
@@ -81,12 +108,18 @@ export class TutorService {
     });
     return {
       id: s.id, topic: s.topic, createdAt: s.createdAt.toISOString(),
-      messages: s.messages.map((m) => ({
+      messages: s.messages.map((m) => {
+        // assistant rows keep their Kazakh translation / English hint in the (otherwise unused) correction column
+        const extra = m.role === 'assistant' && m.correction && typeof m.correction === 'object' ? (m.correction as { replyKk?: string; hintEn?: string }) : null;
+        return {
         id: m.id, role: m.role, text: m.text,
-        correction: m.correction ?? null,
+        correction: extra ? null : m.correction ?? null,
+        ...(extra?.replyKk ? { replyKk: extra.replyKk } : {}),
+        ...(extra?.hintEn ? { hintEn: extra.hintEn } : {}),
         ...(m.pronunciationTips ? { pronunciationTips: m.pronunciationTips } : {}),
         createdAt: m.createdAt.toISOString(),
-      })),
+        };
+      }),
     };
   }
 
@@ -106,31 +139,31 @@ export class TutorService {
 
     const topic = session.topic as Topic;
     const check = checkEnglish(text);
-    const cleanMax = Number(process.env.AI_RULE_CLEAN_MAX_WORDS) || 5;
-    const rulesHandle =
-      check.status === 'corrected' || check.status === 'non-english' || (check.status === 'clean' && check.words <= cleanMax);
 
+    // With a live model every turn goes to the LLM (it translates, corrects and hints in Kazakh).
+    // Rules are only the free fallback when there is no key, or a budget/limit is used up, or the call fails.
     let turn: TutorTurn;
     let source: 'rule' | 'cache' | 'llm' = 'rule';
-    if (rulesHandle) {
+    const live = await this.ai.llmAllowed();
+    const res = live
+      ? await (async () => {
+          const done = await this.prisma.lessonProgress.findMany({ where: { userId }, select: { lesson: { select: { vocabulary: true } } } });
+          const allowed = allowedWordsFrom(done.map((d) => d.lesson));
+          return this.ai.json({
+            userId, kind: 'tutor',
+            system: tutorSystem(session.topic, user.level, allowed),
+            messages: [{ role: 'user', content: `Tutor said: ${lastAssistant?.text ?? ''}\nLearner: ${text}` }],
+            validate: validateTurn,
+            cacheText: `${user.level}|${session.topic}|${allowed.length}|${text}`,
+          });
+        })()
+      : null;
+    if (!res) {
       turn = ruleTutorTurn(topic, text, userMsgCount, check);
       await this.ai.logUsage({ userId, kind: 'tutor', provider: 'rules', model: 'rules', ruleHit: true });
     } else {
-      const res = await this.ai.json({
-        userId, kind: 'tutor',
-        system: tutorSystem(session.topic, user.level),
-        messages: [{ role: 'user', content: `Tutor said: ${lastAssistant?.text ?? ''}\nLearner: ${text}` }],
-        validate: validateTurn,
-        cacheText: `${user.level}|${session.topic}|${text}`,
-      });
-      if (res) {
-        turn = res.value;
-        source = res.cacheHit ? 'cache' : 'llm';
-      } else {
-        // provider is mock / budget exhausted / call failed: free deterministic fallback
-        turn = ruleTutorTurn(topic, text, userMsgCount, check);
-        await this.ai.logUsage({ userId, kind: 'tutor', ruleHit: true });
-      }
+      turn = res.value;
+      source = res.cacheHit ? 'cache' : 'llm';
     }
 
     const { pattern, ...publicCorrection } = turn.correction ?? ({} as Correction);
@@ -145,13 +178,21 @@ export class TutorService {
     await this.prisma.$transaction([
       this.prisma.tutorMessage.create({ data: { sessionId, role: 'user', text, correction: correction ?? undefined } }),
       this.prisma.tutorMessage.create({
-        data: { sessionId, role: 'assistant', text: turn.reply, pronunciationTips: turn.pronunciationTips ?? undefined },
+        data: {
+          sessionId, role: 'assistant', text: turn.reply, pronunciationTips: turn.pronunciationTips ?? undefined,
+          correction: turn.replyKk || turn.hintEn ? { replyKk: turn.replyKk ?? null, hintEn: turn.hintEn ?? null } : undefined,
+        },
       }),
       this.prisma.activity.create({ data: { userId, kind: 'tutor', topic: session.topic, seconds: 45, xp: 0 } }),
       ...(mistakes.length ? [this.prisma.mistake.createMany({ data: mistakes })] : []),
     ]);
     void this.events.emit('tutor_message', userId, { source, corrected: !!correction });
-    return { reply: turn.reply, correction, source, ...(turn.pronunciationTips ? { pronunciationTips: turn.pronunciationTips } : {}) };
+    return {
+      reply: turn.reply, correction, source,
+      ...(turn.replyKk ? { replyKk: turn.replyKk } : {}),
+      ...(turn.hintEn ? { hintEn: turn.hintEn } : {}),
+      ...(turn.pronunciationTips ? { pronunciationTips: turn.pronunciationTips } : {}),
+    };
   }
 
   async pronunciation(userId: string, target: string, transcript: string) {

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import Link from "next/link";
 import { Bell, BookOpen, Check, ChevronRight, Clock, Crown, Flame, Gift, GraduationCap, LogOut, Pencil, ShieldCheck, Target, Users, X, Zap } from "lucide-react";
 import { toast } from "sonner";
@@ -23,14 +23,32 @@ function ProfileCard({ user }: { user: User }) {
   const { t } = useI18n();
   const [editing, setEditing] = useState(false);
   const [name, setName] = useState(user.name);
+  const [saving, setSaving] = useState(false);
+  const qc = useQueryClient();
+  const save = async () => {
+    const next = name.trim();
+    if (!next || next === user.name) { setName(user.name); setEditing(false); return; }
+    setSaving(true);
+    try {
+      const updated = await api.updateName(next);
+      qc.setQueryData(queryKeys.me, updated);
+      setName(updated.name);
+      setEditing(false);
+      toast.success(t("profile.saved"));
+    } catch {
+      toast.error(t("common.errorText"));
+    } finally {
+      setSaving(false);
+    }
+  };
   return (
     <section className="card-ink flex items-center gap-4 rounded-3xl p-5">
       <AidosBadge size={72} mood="happy" />
       <div className="min-w-0 flex-1">
         {editing ? (
-          <form className="flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); setEditing(false); toast.success(t("profile.saved")); }}>
+          <form className="flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); void save(); }}>
             <Input value={name} onChange={(e) => setName(e.target.value)} aria-label={t("auth.name")} className="h-11 rounded-xl border-white/20 bg-white/10 text-[16px] text-ink-foreground" />
-            <button type="submit" aria-label={t("profile.save")} className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-card text-foreground"><Check className="h-5 w-5" /></button>
+            <button type="submit" disabled={saving} aria-label={t("profile.save")} className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-card text-foreground"><Check className="h-5 w-5" /></button>
             <button type="button" onClick={() => setEditing(false)} aria-label={t("profile.cancel")} className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10"><X className="h-5 w-5" /></button>
           </form>
         ) : (
@@ -42,11 +60,6 @@ function ProfileCard({ user }: { user: User }) {
         <p className="truncate text-[13.5px] opacity-80">{user.email}</p>
         <div className="mt-2 flex flex-wrap items-center gap-1.5">
           <span className="rounded-full bg-white/10 px-3 py-1 text-[12px] font-semibold">{t("common.level")}: {user.level}</span>
-          {user.plan === "pro" && (
-            <span className="inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-[12px] font-bold text-accent-foreground">
-              <Crown className="h-3.5 w-3.5" /> {user.proUntil ? t("plan.proUntil", { date: shortDate(user.proUntil) }) : t("plan.pro")}
-            </span>
-          )}
         </div>
       </div>
     </section>

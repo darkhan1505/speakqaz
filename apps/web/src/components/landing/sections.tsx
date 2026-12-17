@@ -255,6 +255,7 @@ export function Footer() {
       <Wordmark className="justify-center" />
       <p className="mx-auto mt-3 max-w-xs text-[13px] leading-relaxed text-muted-foreground">{t("landing.footer.tagline")}</p>
       <p className="mt-4 text-[12px] text-muted-foreground">{t("landing.footer.rights")}</p>
+      <p className="mt-2 text-[12px]"><Link href="/privacy" className="font-semibold text-primary underline underline-offset-2">{t("landing.footer.privacy")}</Link></p>
     </footer>
   );
 }

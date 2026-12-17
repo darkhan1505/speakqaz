@@ -113,7 +113,7 @@ function AuthForm() {
             {loading ? (<><Loader2 className="h-5 w-5 animate-spin" /> {t("auth.loading")}</>) : t(mode === "login" ? "auth.submitLogin" : "auth.submitSignup")}
           </button>
         </form>
-        <p className="mt-5 pb-2 text-center text-[13px] font-semibold leading-relaxed text-muted-foreground">{t("auth.terms")}</p>
+        <p className="mt-5 pb-2 text-center text-[13px] font-semibold leading-relaxed text-muted-foreground">{t("auth.termsPre")} <Link href="/privacy" className="underline underline-offset-2">{t("auth.termsLink")}</Link> {t("auth.termsPost")}</p>
       </div>
     </div>
   );

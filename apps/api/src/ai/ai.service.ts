@@ -47,11 +47,14 @@ export interface JsonResult<T> {
 export class AiService {
   private readonly log = new Logger('AI');
   readonly provider: AiProvider = buildProvider();
-  private readonly maxOut = Number(process.env.AI_MAX_OUTPUT_TOKENS) || 350;
+  private readonly maxOut = Number(process.env.AI_MAX_OUTPUT_TOKENS) || 450;
   private readonly priceIn = Number(process.env.AI_PRICE_IN_PER_MTOK) || 1;
   private readonly priceOut = Number(process.env.AI_PRICE_OUT_PER_MTOK) || 5;
   private readonly dailyBudget = Number(process.env.AI_DAILY_BUDGET_USD) || 0; // 0 = unlimited
+  /** Total budget for the whole pilot in USD (AI_BUDGET_USD); 0 = unlimited. */
+  private readonly totalBudget = Number(process.env.AI_BUDGET_USD) || 0;
   private spentCache = { at: 0, usd: 0 };
+  private totalCache = { at: 0, usd: 0 };
 
   constructor(private readonly prisma: PrismaService) {
     if (!this.provider.live) this.log.warn('No AI provider key configured; using rules/mock only (zero LLM cost)');
@@ -73,10 +76,18 @@ export class AiService {
     return this.spentCache.usd;
   }
 
-  /** True when the LLM may be called now (live provider and global daily budget not exhausted). */
+  async spentTotal(): Promise<number> {
+    if (Date.now() - this.totalCache.at < 15000) return this.totalCache.usd;
+    const r = await this.prisma.aiUsage.aggregate({ _sum: { estCostUsd: true } });
+    this.totalCache = { at: Date.now(), usd: r._sum.estCostUsd ?? 0 };
+    return this.totalCache.usd;
+  }
+
+  /** True when the LLM may be called now (live provider, daily and total budgets not exhausted). */
   async llmAllowed(): Promise<boolean> {
     if (!this.provider.live) return false;
     if (this.dailyBudget > 0 && (await this.spentToday()) >= this.dailyBudget) return false;
+    if (this.totalBudget > 0 && (await this.spentTotal()) >= this.totalBudget) return false;
     return true;
   }
 
@@ -101,6 +112,12 @@ export class AiService {
         },
       });
       this.spentCache.at = 0;
+      this.totalCache.at = 0;
+      if (inputTokens || outputTokens) {
+        this.log.log(
+          `usage kind=${p.kind} model=${p.model ?? this.provider.model} in=${inputTokens} out=${outputTokens} cost=$${this.estCost(inputTokens, outputTokens).toFixed(5)}`,
+        );
+      }
     } catch (e) {
       this.log.warn(`usage log failed: ${(e as Error).message}`);
     }

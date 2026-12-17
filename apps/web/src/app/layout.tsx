@@ -11,9 +11,9 @@ const inter = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "SpeakQaz AI - ағылшынша сөйле, қазақша түсін",
+  title: "SpeakQaz AI - Қазақша түсініп, ағылшынша сөйле",
   description:
-    "1-4 сынып оқушыларына арналған ағылшын тілін үйрететін AI тәлімгер: дауыспен сөйлесу, қазақша түсіндірме және мектеп бағдарламасына көмек.",
+    "Қазақша түсініп, ағылшынша сөйле. Қазақша сөйлейтін бастаушыларға арналған AI тәлімгер: дауыспен сөйлесу, қателерді қазақша түсіндіру және қадамдық сабақтар.",
   applicationName: "SpeakQaz AI",
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, title: "SpeakQaz", statusBarStyle: "default" },

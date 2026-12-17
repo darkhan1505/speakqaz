@@ -25,6 +25,8 @@ interface Message {
   text: string;
   correction?: Correction | null;
   tips?: string[];
+  kk?: string;
+  hint?: string;
 }
 
 const topics = ["intro", "family", "school", "cafe", "travel"] as const;
@@ -96,6 +98,13 @@ function Bubble({ message, onCorrection }: { message: Message; onCorrection: (m:
   return (
     <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.3 }} className={cn("flex flex-col gap-1.5", user ? "items-end" : "items-start")}>
       <div className={cn("max-w-[82%] rounded-3xl px-4 py-3 text-[17px] leading-snug", user ? "rounded-br-lg bg-primary font-bold text-primary-foreground shadow-soft" : "card-soft rounded-bl-lg font-bold")}>{message.text}</div>
+      {message.kk && <p className="max-w-[82%] px-2 text-[14px] leading-snug text-muted-foreground">{message.kk}</p>}
+      {message.hint && (
+        <div className="max-w-[82%] rounded-2xl border border-primary/30 bg-primary-soft px-3.5 py-2.5">
+          <p className="text-[11px] font-bold uppercase tracking-wide text-primary">{t("tutor.sayItLikeThis")}</p>
+          <p className="mt-0.5 text-[16px] font-bold">{message.hint}</p>
+        </div>
+      )}
       {message.correction && (
         <button type="button" onClick={() => onCorrection(message)} className="inline-flex h-9 items-center gap-1.5 rounded-full border border-accent/50 bg-accent-soft px-3 text-[12.5px] font-semibold text-accent-foreground">
           <Sparkles className="h-3.5 w-3.5" /> {t("m.correctionOpen")}
@@ -198,7 +207,7 @@ function SpeakInner() {
         const tips = Array.isArray(res.pronunciationTips) ? res.pronunciationTips : res.pronunciationTips ? [res.pronunciationTips] : [];
         const userMsg: Message = { id: userId, role: "user", text, correction: res.correction };
         setMessages((prev) => prev.map((m) => (m.id === userId ? { ...m, correction: res.correction } : m)));
-        push({ role: "ai", text: res.reply, tips });
+        push({ role: "ai", text: res.reply, tips, kk: res.replyKk, hint: res.hintEn });
         if (res.correction) setSheet(userMsg);
         else if (voiceRef.current) speak(res.reply);
       } catch (e) {

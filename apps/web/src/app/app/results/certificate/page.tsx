@@ -6,6 +6,7 @@ import { useI18n } from "@/i18n";
 import { api } from "@/lib/api";
 import { AIDOS_LINES } from "@/lib/aidos";
 import { queryKeys, useMe } from "@/lib/session";
+import { currentLevel, earnedLevel, levelStats } from "@/lib/level";
 import { AidosHead, AidosSay } from "@/components/aidos";
 import { Bar, BigButton, SubHeader } from "@/components/m/ui";
 import { Skeleton } from "@/components/states";
@@ -22,14 +23,9 @@ export default function CertificatePage() {
   if (lessons.isLoading || me.isLoading) return <div className="px-5 pt-20"><Skeleton className="h-96" /></div>;
 
   const list = lessons.data ?? [];
-  const levels = Array.from(new Set(list.map((l) => String(l.level))));
-  const stats = levels.map((level) => {
-    const items = list.filter((l) => String(l.level) === level);
-    const done = items.filter((l) => l.completed).length;
-    return { level, total: items.length, done };
-  });
-  const earned = stats.filter((s) => s.total > 0 && s.done === s.total).at(-1);
-  const target = earned ?? stats.find((s) => s.done < s.total) ?? stats[0];
+  const stats = levelStats(list);
+  const earned = earnedLevel(stats);
+  const target = earned ?? currentLevel(stats);
   const now = new Date();
   const date = `${now.getDate()} ${MONTHS[now.getMonth()]} ${now.getFullYear()}`;
 
